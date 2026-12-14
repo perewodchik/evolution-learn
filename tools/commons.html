@@ -1,8 +1,8 @@
 <!doctype html><meta charset="utf-8"><title>commons sheet</title>
-<style>body{font:11px/1.2 sans-serif;margin:6px;background:#222;color:#ddd}h2{font-size:14px;margin:10px 0 4px;color:#fc6}.g{display:flex;flex-wrap:wrap;gap:4px}.c{width:170px}.c img{width:170px;height:128px;object-fit:cover;display:block;background:#000}.c b{color:#9cf}</style>
+<style>body{font:11px/1.2 sans-serif;margin:6px;background:#222;color:#ddd}h2{font-size:14px;margin:10px 0 4px;color:#fc6}.g{display:flex;flex-wrap:wrap;gap:4px}.c{width:140px}.c i{width:140px;height:105px;display:block;background:#000 center/cover no-repeat}.c b{color:#9cf}</style>
 <div id=o></div>
 <script type=module>
-const qs=new URLSearchParams(location.search);const Q=(qs.get('q')||'').split(';').filter(Boolean);const L=qs.get('n')||14;
+const qs=new URLSearchParams(location.search);const Q=(qs.get('q')||'').split(';').filter(Boolean);const L=qs.get('n')||14;const ONLY=(qs.get('only')||'').split(',').filter(Boolean);
 const o=document.getElementById('o');const txt=[];
 for(const [i,q] of Q.entries()){
   const tag=String.fromCharCode(65+i);
@@ -10,9 +10,9 @@ for(const [i,q] of Q.entries()){
   const j=await (await fetch(u)).json();const ps=(j.query?.pages||[]).sort((a,b)=>a.index-b.index);
   const h=document.createElement('h2');h.textContent=tag+': '+q;o.append(h);const g=document.createElement('div');g.className='g';o.append(g);
   ps.forEach((p,k)=>{const ii=p.imageinfo[0];const m=ii.extmetadata||{};const id=tag+(k+1);
-    const d=document.createElement('div');d.className='c';d.innerHTML='<img src="'+ii.thumburl+'"><b>'+id+'</b> '+ii.width+'×'+ii.height;g.append(d);
+    const d=document.createElement('div');d.className='c';d.innerHTML='<i style="background-image:url(\''+ii.thumburl+'\')"></i><b>'+id+'</b>';g.append(d);
     const art=(m.Artist?.value||'').replace(/<[^>]*>/g,'').trim();
-    txt.push(id+' | '+p.title.slice(5)+' | '+ii.width+' | '+art+' | '+(m.LicenseShortName?.value||''));});
+    if(ONLY.includes(id))txt.push(id+' | '+p.title.slice(5)+' | '+ii.width+' | '+art+' | '+(m.LicenseShortName?.value||''));});
 }
-const pre=document.createElement('pre');pre.textContent=txt.join('\n');pre.style.cssText='white-space:pre-wrap;font-size:10px;color:#888';document.body.append(pre);
+if(ONLY.length){o.innerHTML='';}for(const t of txt){const d=document.createElement('div');d.textContent=t;d.style.cssText='font-size:10px;color:#888';document.body.append(d);}
 </script>
