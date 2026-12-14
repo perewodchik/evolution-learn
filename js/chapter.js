@@ -84,6 +84,10 @@ async function start3D() {
     document.body.classList.add('nogl');
     box.querySelector('.nogl').hidden = false;
     view = null;
+    // nothing to animate: show where the chapter ends and drop the playback controls
+    u = 1; started = true;
+    const ctl = box.querySelector('.stage-ctl');
+    if (ctl) ctl.hidden = true;
   }
 }
 let vw = 0, vh = 0;
