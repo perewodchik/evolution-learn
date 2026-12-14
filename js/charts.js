@@ -27,11 +27,11 @@ const EVENTS = [
   { ma: 0.01, short: 'Земледелие', text: '<b>около 10 тысяч лет назад.</b> Люди одомашнивают пшеницу, рис, кукурузу: начинается совместная эволюция растений и человека.' },
 ];
 const ERAS = [
-  { from: 4000, to: 2500, name: 'Архей', color: '#d9cfe0' },
-  { from: 2500, to: 539, name: 'Протерозой', color: '#cdd9e4' },
-  { from: 539, to: 252, name: 'Палеозой', color: '#cfe0cf' },
-  { from: 252, to: 66, name: 'Мезозой', color: '#e6dfbf' },
-  { from: 66, to: 0.003, name: 'Кайнозой', color: '#ead2cf' },
+  { from: 4000, to: 2500, name: 'Архей', color: '#4a3d5a' },
+  { from: 2500, to: 539, name: 'Протерозой', color: '#2f4a5e' },
+  { from: 539, to: 252, name: 'Палеозой', color: '#30513a' },
+  { from: 252, to: 66, name: 'Мезозой', color: '#5a5030' },
+  { from: 66, to: 0.003, name: 'Кайнозой', color: '#5e3a36' },
 ];
 
 function eraOf(ma) { return ERAS.find((e) => ma <= e.from && ma > e.to) || ERAS[ERAS.length - 1]; }
@@ -65,10 +65,10 @@ function timeline() {
     const cx = x(i);
     const up = i % 2 === 0;
     const ly = up ? axisY - 30 : axisY + 40;
-    svg.append(el('line', { x1: cx, x2: cx, y1: axisY, y2: up ? ly + 8 : ly - 22, stroke: '#7b7669', 'stroke-opacity': 0.45 }));
+    svg.append(el('line', { x1: cx, x2: cx, y1: axisY, y2: up ? ly + 8 : ly - 22, stroke: '#8e8a7d', 'stroke-opacity': 0.45 }));
     svg.append(el('text', { x: cx, y: ly, 'text-anchor': 'middle', class: 't-strong', style: 'font-size:12px' }, ev.short));
-    svg.append(el('text', { x: cx, y: up ? ly - 16 : ly + 15, 'text-anchor': 'middle', style: 'font-size:11px; fill:#8c5a1e' }, fmtMa(ev.ma)));
-    const dot = el('circle', { cx, cy: axisY, r: 6.5, fill: '#2f6a3d', stroke: '#f5f1e8', 'stroke-width': 2, class: 'tl-dot', tabindex: 0 });
+    svg.append(el('text', { x: cx, y: up ? ly - 16 : ly + 15, 'text-anchor': 'middle', style: 'font-size:11px; fill:#d8a25a' }, fmtMa(ev.ma)));
+    const dot = el('circle', { cx, cy: axisY, r: 6.5, fill: '#8fc28a', stroke: '#121815', 'stroke-width': 2, class: 'tl-dot', tabindex: 0 });
     dot.addEventListener('mouseenter', () => select(dot, ev));
     dot.addEventListener('click', () => select(dot, ev));
     dot.addEventListener('focus', () => select(dot, ev));
@@ -84,10 +84,10 @@ function timeline() {
     const w = lx(Math.max(e.to, 0)) - lx(e.from);
     if (w > 90) svg.append(el('text', { x: lx(e.from) + w / 2, y: by + 4, 'text-anchor': 'middle', class: 't-strong', style: 'font-size:11.5px' }, e.name));
   });
-  EVENTS.forEach((ev) => svg.append(el('line', { x1: lx(ev.ma), x2: lx(ev.ma), y1: by - 14, y2: by + 14, stroke: '#2f6a3d', 'stroke-width': 1.5 })));
+  EVENTS.forEach((ev) => svg.append(el('line', { x1: lx(ev.ma), x2: lx(ev.ma), y1: by - 14, y2: by + 14, stroke: '#8fc28a', 'stroke-width': 1.5 })));
   const land = lx(470);
-  svg.append(el('path', { d: `M${land},${by + 22} V${by + 30} H${R} V${by + 22}`, fill: 'none', stroke: '#8c5a1e', 'stroke-width': 1.5 }));
-  svg.append(el('text', { x: R, y: by + 48, 'text-anchor': 'end', style: 'font-size:12px; fill:#8c5a1e' }, 'растения на суше: последние около 12% истории'));
+  svg.append(el('path', { d: `M${land},${by + 22} V${by + 30} H${R} V${by + 22}`, fill: 'none', stroke: '#d8a25a', 'stroke-width': 1.5 }));
+  svg.append(el('text', { x: R, y: by + 48, 'text-anchor': 'end', style: 'font-size:12px; fill:#d8a25a' }, 'растения на суше: последние около 12% истории'));
   [4000, 3000, 2000].forEach((ma) => svg.append(el('text', { x: lx(ma), y: by + 48, 'text-anchor': 'middle' }, `${ma / 1000} млрд`)));
   host.append(svg);
 }
@@ -169,7 +169,7 @@ function tree() {
   const draw = (n) => {
     if (!n.children) return;
     n.children.forEach((c) => {
-      const color = c.leaf ? c.color : '#2f6a3d';
+      const color = c.leaf ? c.color : '#8fc28a';
       svg.append(el('path', { d: `M${n.x},${n.y} V${c.y} H${c.x}`, class: 'tree-branch', stroke: color, 'stroke-opacity': c.leaf ? 0.95 : 0.55 }));
       draw(c);
     });
@@ -181,7 +181,7 @@ function tree() {
     }
   };
   // root stem
-  svg.append(el('path', { d: `M0,${TREE.y} H${TREE.x}`, class: 'tree-branch', stroke: '#2f6a3d', 'stroke-opacity': 0.55 }));
+  svg.append(el('path', { d: `M0,${TREE.y} H${TREE.x}`, class: 'tree-branch', stroke: '#8fc28a', 'stroke-opacity': 0.55 }));
   draw(TREE);
   leaves.forEach((l) => {
     svg.append(el('circle', { cx: l.x, cy: l.y, r: 6, fill: l.color }));
@@ -242,7 +242,7 @@ function species() {
   const svg = el('svg', { viewBox: `0 0 ${W} ${H}` });
   [100, 1000, 10000, 100000, 1000000].forEach((v) => {
     const xx = labelW + w(v);
-    svg.append(el('line', { x1: xx, x2: xx, y1: 0, y2: rows.length * rowH, stroke: '#7b7669', 'stroke-opacity': 0.25 }));
+    svg.append(el('line', { x1: xx, x2: xx, y1: 0, y2: rows.length * rowH, stroke: '#8e8a7d', 'stroke-opacity': 0.25 }));
     svg.append(el('text', { x: xx, y: rows.length * rowH + 18, 'text-anchor': 'middle' }, v.toLocaleString('ru-RU')));
   });
   rows.forEach((r, i) => {

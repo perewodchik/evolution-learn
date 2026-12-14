@@ -1,10 +1,12 @@
 // A chapter page: the 3D model plays the change from the previous chapter's form to this one.
 import { initNav } from './nav.js';
 import { initDiagrams } from './diagrams.js';
+import { initSliders } from './slider.js';
 import { fmtYear, fmtSize } from './format.js';
 
 initNav();
 initDiagrams();
+initSliders();
 
 const $ = (q) => document.querySelector(q);
 const clamp01 = (x) => Math.min(1, Math.max(0, x));

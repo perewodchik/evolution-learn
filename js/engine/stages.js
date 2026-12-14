@@ -11,36 +11,36 @@ const BASE = {
 };
 
 const UNDERWATER = {
-  skyTop: [0.03, 0.2, 0.26], skyBottom: [0.06, 0.32, 0.36], fogColor: [0.04, 0.27, 0.31], fog: 0.04,
-  water: 30, shafts: 1, groundColor: [0.78, 0.72, 0.55], rockColor: [0.5, 0.48, 0.42],
-  hemiSky: [0.55, 0.9, 0.9], hemiGround: [0.12, 0.22, 0.2], hemi: 1.3, sunI: 1.3, sunColor: [0.85, 1, 0.95],
+  skyTop: [0.017, 0.11, 0.143], skyBottom: [0.042, 0.224, 0.252], fogColor: [0.028, 0.189, 0.217], fog: 0.04,
+  water: 30, shafts: 1, groundColor: [0.546, 0.504, 0.385], rockColor: [0.5, 0.48, 0.42],
+  hemiSky: [0.55, 0.9, 0.9], hemiGround: [0.12, 0.22, 0.2], hemi: 1.1, sunI: 1.2, sunColor: [0.85, 1, 0.95],
   partColor: [0.7, 1, 0.9], partOpacity: 0.55, partSize: 0.06, partSpeed: 0.3,
 };
 const BARREN = {
-  skyTop: [0.3, 0.5, 0.72], skyBottom: [0.86, 0.78, 0.66], fogColor: [0.82, 0.74, 0.64], fog: 0.022, sunGlow: 1,
-  water: -3, shafts: 0, groundColor: [0.66, 0.44, 0.32], rockColor: [0.52, 0.38, 0.3], mossColor: [0.26, 0.42, 0.16],
-  hemiSky: [0.85, 0.85, 0.95], hemiGround: [0.35, 0.22, 0.15], hemi: 1.0, sunI: 2.6, sunColor: [1, 0.92, 0.8],
+  skyTop: [0.083, 0.138, 0.198], skyBottom: [0.271, 0.246, 0.208], fogColor: [0.258, 0.233, 0.202], fog: 0.022, sunGlow: 1,
+  water: -3, shafts: 0, groundColor: [0.528, 0.352, 0.256], rockColor: [0.52, 0.38, 0.3], mossColor: [0.26, 0.42, 0.16],
+  hemiSky: [0.85, 0.85, 0.95], hemiGround: [0.35, 0.22, 0.15], hemi: 0.85, sunI: 2.6, sunColor: [1, 0.86, 0.7],
   partColor: [1, 0.9, 0.7], partOpacity: 0.3, partSize: 0.05, partSpeed: 0.8,
 };
 const DEVONIAN = {
-  ...BARREN, skyBottom: [0.8, 0.82, 0.72], fogColor: [0.72, 0.76, 0.66], groundColor: [0.52, 0.42, 0.3], coverMoss: 0.75,
+  ...BARREN, skyBottom: [0.252, 0.258, 0.227], fogColor: [0.227, 0.239, 0.208], groundColor: [0.416, 0.336, 0.24], coverMoss: 0.75,
   partColor: [0.95, 1, 0.7],
 };
 const SWAMP = {
-  ...BARREN, skyTop: [0.35, 0.55, 0.6], skyBottom: [0.72, 0.8, 0.66], fogColor: [0.55, 0.65, 0.5], fog: 0.026,
-  groundColor: [0.34, 0.32, 0.2], coverMoss: 0.9, mossColor: [0.2, 0.36, 0.12], partColor: [0.9, 1, 0.65], partOpacity: 0.35,
+  ...BARREN, skyTop: [0.097, 0.151, 0.165], skyBottom: [0.227, 0.252, 0.208], fogColor: [0.173, 0.205, 0.158], fog: 0.026,
+  groundColor: [0.272, 0.256, 0.16], coverMoss: 0.9, mossColor: [0.2, 0.36, 0.12], partColor: [0.9, 1, 0.65], partOpacity: 0.35,
 };
 const PERMIAN = {
-  ...BARREN, skyTop: [0.28, 0.5, 0.78], skyBottom: [0.9, 0.78, 0.6], fogColor: [0.85, 0.74, 0.6], fog: 0.015,
-  groundColor: [0.7, 0.45, 0.3], coverMoss: 0.3, mossColor: [0.35, 0.4, 0.18],
+  ...BARREN, skyTop: [0.077, 0.138, 0.214], skyBottom: [0.284, 0.246, 0.189], fogColor: [0.268, 0.233, 0.189], fog: 0.015,
+  groundColor: [0.56, 0.36, 0.24], coverMoss: 0.3, mossColor: [0.35, 0.4, 0.18],
 };
 const CRETACEOUS = {
-  ...BARREN, skyTop: [0.25, 0.5, 0.8], skyBottom: [0.8, 0.85, 0.82], fogColor: [0.75, 0.82, 0.8], fog: 0.016,
-  groundColor: [0.45, 0.4, 0.28], coverMoss: 0.85, mossColor: [0.25, 0.42, 0.18], partColor: [1, 0.95, 0.6], partOpacity: 0.4,
+  ...BARREN, skyTop: [0.069, 0.138, 0.22], skyBottom: [0.252, 0.268, 0.258], fogColor: [0.236, 0.258, 0.252], fog: 0.016,
+  groundColor: [0.36, 0.32, 0.224], coverMoss: 0.85, mossColor: [0.25, 0.42, 0.18], partColor: [1, 0.95, 0.6], partOpacity: 0.4,
 };
 const TODAY = {
-  ...BARREN, skyTop: [0.22, 0.48, 0.85], skyBottom: [0.82, 0.88, 0.92], fogColor: [0.78, 0.85, 0.9], fog: 0.012,
-  groundColor: [0.4, 0.42, 0.26], coverMoss: 0.2, coverGrass: 1, partColor: [1, 0.96, 0.7], partOpacity: 0.45,
+  ...BARREN, skyTop: [0.06, 0.132, 0.234], skyBottom: [0.258, 0.277, 0.29], fogColor: [0.246, 0.268, 0.284], fog: 0.012,
+  groundColor: [0.32, 0.336, 0.208], coverMoss: 0.2, coverGrass: 1, partColor: [1, 0.96, 0.7], partOpacity: 0.45,
 };
 
 const FERN_GREEN = [0.2, 0.5, 0.16];
