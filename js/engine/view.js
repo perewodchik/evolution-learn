@@ -35,6 +35,7 @@ export class View {
     }
     this.look = new THREE.Vector3();
     this.shift = 0; // horizontal shift of the subject, fraction of width
+    this.shiftY = 0; // vertical shift, fraction of height (positive moves the subject up)
     this.angle = 0;
   }
 
@@ -48,7 +49,7 @@ export class View {
 
   applyShift() {
     if (!this.w) return;
-    if (Math.abs(this.shift) > 1e-3) this.camera.setViewOffset(this.w, this.h, -this.shift * this.w, 0, this.w, this.h);
+    if (Math.abs(this.shift) > 1e-3 || Math.abs(this.shiftY) > 1e-3) this.camera.setViewOffset(this.w, this.h, -this.shift * this.w, this.shiftY * this.h, this.w, this.h);
     else this.camera.clearViewOffset();
     this.camera.updateProjectionMatrix();
   }
@@ -79,7 +80,7 @@ export class View {
     sc.updateProjectionMatrix();
     sun.position.set(ext * 0.9, ext * 1.8, ext * 0.6);
     sun.target.position.set(0, 0, 0);
-    if (this.bloomPass) this.bloomPass.strength = P.water > 5 ? 0.45 : 0.22;
+    if (this.bloomPass) this.bloomPass.strength = 0.22 + 0.23 * Math.min(1, Math.max(0, (P.water - 2) / 8));
     if (this.composer) this.composer.render(); else this.renderer.render(this.scene, this.camera);
   }
 }

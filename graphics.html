@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Вся история на одной шкале · Зелёная летопись</title>
+<meta name="description" content="Шкала времени эволюции растений, родословное древо и число видов по группам.">
+<meta name="theme-color" content="#0a0e0d">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-plain">
+<header id="topbar"><a class="brand" href="index.html">Зелёная летопись</a></header>
+<main class="plain">
+<section class="summary">
+  <h2 class="section-title">Вся история на одной шкале</h2>
+  <p class="sub">Наверху события по порядку, внизу та же история в настоящем масштабе. Наведите курсор или нажмите на точку.</p>
+  <div id="timeline" class="chart"></div>
+  <div id="timeline-info" class="timeline-info">Нажмите на точку на шкале.</div>
+
+  <h2 class="section-title">Родословное древо</h2>
+  <p class="sub">Модель шла по одной линии, а на самом деле это куст. Все группы ниже живы и сегодня. Жёлтые точки на развилках отмечают изобретения.</p>
+  <div id="tree" class="chart"></div>
+
+  <h2 class="section-title">Сколько видов в каждой группе</h2>
+  <p class="sub">Описанные виды по сводке 2016 года (Christenhusz и Byng). Шкала логарифмическая, иначе все группы, кроме цветковых, были бы не видны.</p>
+  <div id="species" class="chart"></div>
+</section>
+</main>
+<script type="module" src="js/plain.js"></script>
+</body>
+</html>

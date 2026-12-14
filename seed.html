@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Семя: зародыш с обедом в упаковке · Зелёная летопись</title>
+<meta name="description" content="Спора это одна клетка, брошенная на удачу. Семя это уже маленькое растение с запасом еды и в собственной оболочке.">
+<meta name="theme-color" content="#0a0e0d">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body class="page-chapter" data-ch="12">
+<header id="topbar"><a class="brand" href="index.html">Зелёная летопись</a></header>
+<div class="layout">
+<aside class="stagebox" id="stagebox" data-s0="10" data-s1="11" data-y0="370000000" data-y1="360000000">
+  <canvas id="stage" aria-label="3D-модель: Семя"></canvas>
+  <div class="hud" aria-live="off">
+    <div class="hud-year" id="hud-year"></div>
+    <div class="hud-ago" id="hud-ago">лет назад</div>
+    <div class="hud-scale"><span class="hud-scale-bar"></span><span id="hud-scale-txt"></span></div>
+  </div>
+  <div class="deep" title="Где мы на шкале в 4,6 миллиарда лет: слева рождение Земли, справа сегодня"><span class="deep-fill" id="deep-fill"></span><span class="deep-mark" id="deep-mark"></span></div>
+  <div class="stage-foot">
+    <p class="morph-time" id="morph-time">проходит ≈10 млн лет</p>
+    <p class="morph-what">Ствол укорачивается, ветки превращаются в большие перистые листья. На их концах вместо спорангиев созревают семена.</p>
+    <div class="stage-ctl"><button type="button" id="replay" aria-label="Показать превращение ещё раз">Ещё раз</button><input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Перемотать превращение"></div>
+  </div>
+  <p class="nogl" hidden>Браузер не включил 3D-графику (WebGL). Текст, фотографии и схемы работают и без неё.</p>
+</aside>
+<main class="text">
+<article class="chapter" id="seed">
+  <p class="when"><span class="ch-n">Глава 12 из 15</span> · ≈365 млн лет назад · конец девона</p>
+  <h2>Семя: зародыш с обедом в упаковке</h2>
+  <p class="lede">Спора это одна клетка, брошенная на удачу. Семя это уже маленькое растение с запасом еды и в собственной оболочке.</p>
+  <p>Шаги к семени видны в прошлых главах. Сначала споры стали двух размеров. Потом в спорангии стала созревать всего одна крупная спора, и она перестала его покидать. Женский гаметофит вырастал прямо в этой споре, внутри растения, и там же ждал оплодотворения. Последний шаг: вокруг спорангия срослись защитные покровы, <b>интегументы</b>, и осталось только крошечное отверстие, <b>микропиле</b>. Так получилась семяпочка, а после оплодотворения из неё вырастает семя.</p>
+  <div class="photo-pair">
+    <figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Glossopteris_browniana_255_maf_Transvaal.jpg/960px-Glossopteris_browniana_255_maf_Transvaal.jpg" alt="Лист глоссоптериса, около 255 млн лет, ЮАР" loading="lazy" decoding="async">
+    <figcaption>Лист глоссоптериса, около 255 млн лет, ЮАР. Такие листья находят на всех южных материках.<span class="credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Glossopteris_browniana_255_maf_Transvaal.jpg" target="_blank" rel="noopener">Ghedo, CC BY-SA 4.0, Wikimedia Commons</a></span></figcaption></figure>
+    <figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Joggins_Lepidodendron_bark_imprint.jpg/960px-Joggins_Lepidodendron_bark_imprint.jpg" alt="Отпечаток коры лепидодендрона, Джоггинс, Канада" loading="lazy" decoding="async">
+    <figcaption>Отпечаток коры лепидодендрона, Джоггинс, Канада. Ромбики остались от опавших листьев древовидного плауна.<span class="credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Joggins_Lepidodendron_bark_imprint.jpg" target="_blank" rel="noopener">Graeme Churchard, CC BY 2.0, Wikimedia Commons</a></span></figcaption></figure>
+  </div><!--/ph-->
+  <p>Мужской гаметофит тоже уменьшился и спрятался: это пылинка, <b>пыльца</b>. Её разносит ветер, и для встречи с яйцеклеткой больше не нужна лужа. Правда, первые семенные растения ещё выпускали из пыльцы плывущие сперматозоиды, только уже внутри семяпочки, в капле жидкости. Так до сих пор делают саговники и гинкго. Сперматозоиды гинкго открыл японский ботаник Сакугоро Хиразе в 1896 году, и это стало сенсацией: никто не ждал жгутиков у дерева.</p>
+  <figure class="diagram" id="dg-seed"></figure>
+  <p>Первые семенные растения похожи на папоротники, поэтому их называют <b>семенными папоротниками</b>. Самый ранний известный, <i>Elkinsia polymorpha</i>, найден в Западной Виргинии, ему около 365 млн лет. Его семяпочки сидят в чашевидных обёртках на концах веточек. В модели сейчас как раз такое растение: перистые листья и семена на концах.</p>
+  <div class="evidence">
+    <h3>Глоссоптерис и Антарктида</h3>
+    <p>Через сто миллионов лет окаменелости семенного растения <i>Glossopteris</i> с языковидными листьями будут лежать в Индии, Африке, Южной Америке, Австралии и Антарктиде. Семена у него крупные, через океан их не перенести. Это одно из первых доказательств того, что южные континенты когда-то были одним материком, Гондваной. Образцы глоссоптериса из Антарктиды в 1912 году нашли рядом с телами Роберта Скотта и его спутников: они тащили 16 килограммов камней до самого конца.</p>
+  </div>
+  <div class="specimens">
+    <figure class="spec"><img src="img/medullosa.webp" alt="3D-модель семенного папоротника" loading="lazy" width="280" height="280">
+      <figcaption><h4><i>Medullosa</i>, медуллоза</h4><p>Семенной папоротник каменноугольных болот: невысокий ствол и огромные перистые листья. Её семена бывали длиной больше десяти сантиметров.</p>
+      <dl><dt>Высота</dt><dd>несколько метров</dd></dl></figcaption></figure>
+    <figure class="spec"><img src="img/glossopteris.webp" alt="3D-модель глоссоптериса" loading="lazy" width="280" height="280">
+      <figcaption><h4><i>Glossopteris</i>, глоссоптерис</h4><p>Дерево Гондваны с языковидными листьями. Главное растение южных континентов в пермском периоде.</p>
+      <dl><dt>Возраст</dt><dd>около 300–250 млн лет</dd></dl></figcaption></figure>
+    <figure class="spec noimg"><div class="spec-icon" data-icon="seed"></div>
+      <figcaption><h4><i>Elkinsia polymorpha</i></h4><p>Самое древнее известное семенное растение. Каждую семяпочку окружает чашечка из выростов, как пальцы вокруг ягоды.</p>
+      <dl><dt>Возраст</dt><dd>около 365 млн лет</dd><dt>Где</dt><dd>Западная Виргиния, США</dd></dl></figcaption></figure>
+  </div>
+</article>
+<section class="interlude">
+  <div class="interlude-head">
+    <p class="when">359–299 млн лет назад</p>
+    <h2>Каменноугольный период: леса, которые не сгнили</h2>
+    <p>Пока семенные растения набирают силу, во влажных низинах вдоль экватора растут болотные леса. Их стволы мы сжигаем до сих пор: это каменный уголь.</p>
+  </div>
+  <ol class="ticker">
+    <li data-y="350000000"><b>350 млн</b> Главные деревья болот плауны: лепидодендроны и сигиллярии высотой 30 метров и больше. Кора у них в ромбиках, следах опавших листьев, как чешуя. Древесины в стволе мало, держит его толстая кора.</li>
+    <li data-y="335000000"><b>335 млн</b> Под ними гигантские хвощи-каламиты, древовидные папоротники и семенные папоротники. Нынешние хвощи и плауны это их травянистая родня размером по колено.</li>
+    <li data-y="320000000"><b>320 млн</b> Кислорода в воздухе, по расчётам, около 30%, заметно больше, чем сейчас. Стрекоза меганевра с крыльями около 70 см в размахе и многоножка артроплевра длиной больше двух метров дышат этим воздухом.</li>
+    <li data-y="315000000"><b>315 млн</b> Почему уголь копился так долго? Одна гипотеза: грибы ещё не научились разлагать лигнин, и мёртвые стволы не гнили. Другая: всё решали тектоника и климат, огромные болота в прогибах земной коры быстро заносило осадками. Спор не закрыт.</li>
+    <li data-y="305000000"><b>305 млн</b> Климат сохнет, болотные леса распадаются на островки и гибнут. Сухие возвышенности уже заселяют другие растения.</li>
+  </ol>
+  <div class="specimens wide">
+    <figure class="spec"><img src="img/lepidodendron.webp" alt="3D-модель лепидодендрона" loading="lazy" width="280" height="280">
+      <figcaption><h4><i>Lepidodendron</i>, лепидодендрон</h4><p>Древовидный плаун. Голый ствол, наверху ветвится надвое, на концах ветвей шишки со спорами. Жил, видимо, недолго: быстро вырастал, давал споры и умирал.</p>
+      <dl><dt>Высота</dt><dd>до 30–40 м</dd></dl></figcaption></figure>
+  </div>
+</section>
+<nav class="pager" aria-label="Соседние главы"></nav>
+</main>
+</div>
+<script type="module" src="js/chapter.js"></script>
+</body>
+</html>

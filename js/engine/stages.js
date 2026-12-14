@@ -182,7 +182,9 @@ export function sample(s) {
       const o = out[k];
       for (let i = 0; i < va.length; i++) o[i] = va[i] + (vb[i] - va[i]) * u;
     } else if (typeof va === 'number') {
-      out[k] = va + (vb - va) * u;
+      // draining water slows down near the ground so it does not flash past the rocks
+      const w = k === 'water' && va > vb ? 1 - (1 - u) * (1 - u) : u;
+      out[k] = va + (vb - va) * w;
     } else out[k] = u < 0.5 ? va : vb;
   }
   // camera distance and real size blend in log space so zooms feel even

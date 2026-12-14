@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Лист из веток: папоротники · Зелёная летопись</title>
+<meta name="description" content="Вы только что видели теорию Циммермана на одной модели. Ветки уплостились, обросли зелёной тканью, и получилась вайя, лист папоротника.">
+<meta name="theme-color" content="#0a0e0d">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body class="page-chapter" data-ch="10">
+<header id="topbar"><a class="brand" href="index.html">Зелёная летопись</a></header>
+<div class="layout">
+<aside class="stagebox" id="stagebox" data-s0="8" data-s1="9" data-y0="400000000" data-y1="385000000">
+  <canvas id="stage" aria-label="3D-модель: Папоротники"></canvas>
+  <div class="hud" aria-live="off">
+    <div class="hud-year" id="hud-year"></div>
+    <div class="hud-ago" id="hud-ago">лет назад</div>
+    <div class="hud-scale"><span class="hud-scale-bar"></span><span id="hud-scale-txt"></span></div>
+  </div>
+  <div class="deep" title="Где мы на шкале в 4,6 миллиарда лет: слева рождение Земли, справа сегодня"><span class="deep-fill" id="deep-fill"></span><span class="deep-mark" id="deep-mark"></span></div>
+  <div class="stage-foot">
+    <p class="morph-time" id="morph-time">проходит ≈15 млн лет</p>
+    <p class="morph-what">Боковые веточки ложатся в одну плоскость, а между ними натягивается зелёная пластинка. Ветка становится листом папоротника.</p>
+    <div class="stage-ctl"><button type="button" id="replay" aria-label="Показать превращение ещё раз">Ещё раз</button><input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Перемотать превращение"></div>
+  </div>
+  <p class="nogl" hidden>Браузер не включил 3D-графику (WebGL). Текст, фотографии и схемы работают и без неё.</p>
+</aside>
+<main class="text">
+<article class="chapter" id="fern">
+  <p class="when"><span class="ch-n">Глава 10 из 15</span> · ≈390–360 млн лет назад · средний и поздний девон</p>
+  <h2>Лист из веток: папоротники</h2>
+  <p class="lede">Вы только что видели теорию Циммермана на одной модели. Ветки уплостились, обросли зелёной тканью, и получилась вайя, лист папоротника.</p>
+  <p>Широкие листья появились не сразу. Сосудистые растения жили без них около 40 миллионов лет, хотя света вокруг было сколько угодно. Одно из объяснений связано с воздухом. В начале девона углекислого газа было в разы больше, чем сейчас, и растению хватало немногих устьиц, чтобы его получить. Но устьица заодно и охлаждают лист, испаряя воду. Широкий лист с редкими устьицами на ярком солнце перегревался бы. Когда к концу девона углекислого газа стало меньше, устьиц стало больше, и большие листья перестали быть опасными.</p>
+  <figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Fern_fiddleheads.jpg/960px-Fern_fiddleheads.jpg" alt="Молодые листья папоротника разворачиваются улиткой" loading="lazy" decoding="async">
+    <figcaption>Молодые листья папоротника разворачиваются улиткой. Лист растёт с кончика, как когда-то росла ветка.<span class="credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Fern_fiddleheads.jpg" target="_blank" rel="noopener">Snapdragon66, CC BY-SA 4.0, Wikimedia Commons</a></span></figcaption></figure><!--/ph-->
+  <p>У папоротника жизнь сдвинулась в сторону спорофита. Сам папоротник с вайями это спорофит, большой и долгоживущий. Бурые точки под листьями, сорусы, это скопления спорангиев. Споры падают на землю и прорастают в гаметофит, заросток: зелёное сердечко в несколько миллиметров. Сперматозоиды на нём, как у мхов, плывут к яйцеклетке по воде, поэтому без сырости папоротник не размножится. Молодые вайи разворачиваются из «улиток»: лист закручен спиралью и раскручивается по мере роста.</p>
+  <aside class="margin"><span>На полях</span>Большинство нынешних папоротников вовсе не древние. Основное их разнообразие возникло в мелу, уже в тени цветковых: они приспособились к сумраку под пологом новых лесов, на стволах и в подлеске.</aside>
+  <div class="stat-row">
+    <div class="stat"><span class="num">≈10&nbsp;500</span><span class="unit">видов</span><span class="cap">папоротников живёт сегодня</span></div>
+    <div class="stat"><span class="num">≈385</span><span class="unit">млн лет назад</span><span class="cap">первый известный лес, в Гилбоа, штат Нью-Йорк</span></div>
+  </div>
+  <div class="evidence">
+    <h3>Первый лес</h3>
+    <p>В 1870 году после наводнения у городка Гилбоа в штате Нью-Йорк вода размыла берег, и обнажились окаменевшие пни возрастом около 385 млн лет. Почти полтора века было непонятно, как выглядели эти деревья целиком. В 2007 году нашли кроны: это <i>Wattieza</i>, деревья высотой около 8 метров. Вместо листьев у них на верхушке пучок ветвистых побегов, похожий на метлу. Ближе всего они к предкам папоротников и хвощей.</p>
+  </div>
+  <div class="specimens">
+    <figure class="spec"><img src="img/fern.webp" alt="3D-модель папоротника" loading="lazy" width="280" height="280">
+      <figcaption><h4>Папоротник</h4><p>Модель: перистые вайи из уплощённых систем веток. Каждая жилка листа это бывшая веточка.</p></figcaption></figure>
+    <figure class="spec noimg"><div class="spec-icon" data-icon="osmunda"></div>
+      <figcaption><h4><i>Osmunda</i>, чистоуст</h4><p>Род с очень долгой историей. В Швеции нашли окаменевшее корневище возрастом около 180 млн лет, где сохранились делящиеся клетки вместе с хромосомами. Устроено почти как у живого королевского папоротника.</p></figcaption></figure>
+    <figure class="spec noimg"><div class="spec-icon" data-icon="tree"></div>
+      <figcaption><h4><i>Wattieza</i></h4><p>Дерево первого известного леса. Ствол как у пальмы, наверху пучок ветвистых побегов без настоящих листьев.</p>
+      <dl><dt>Высота</dt><dd>около 8 м</dd><dt>Возраст</dt><dd>около 385 млн лет</dd></dl></figcaption></figure>
+  </div>
+</article>
+
+<nav class="pager" aria-label="Соседние главы"></nav>
+</main>
+</div>
+<script type="module" src="js/chapter.js"></script>
+</body>
+</html>

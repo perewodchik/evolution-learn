@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Цветок · Зелёная летопись</title>
+<meta name="description" content="«Отвратительная загадка», так Чарльз Дарвин в 1879 году назвал в письме другу внезапное появление цветковых. Загадка не решена до конца и сейчас.">
+<meta name="theme-color" content="#0a0e0d">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body class="page-chapter" data-ch="14">
+<header id="topbar"><a class="brand" href="index.html">Зелёная летопись</a></header>
+<div class="layout">
+<aside class="stagebox" id="stagebox" data-s0="12" data-s1="13" data-y0="300000000" data-y1="125000000">
+  <canvas id="stage" aria-label="3D-модель: Цветок"></canvas>
+  <div class="hud" aria-live="off">
+    <div class="hud-year" id="hud-year"></div>
+    <div class="hud-ago" id="hud-ago">лет назад</div>
+    <div class="hud-scale"><span class="hud-scale-bar"></span><span id="hud-scale-txt"></span></div>
+  </div>
+  <div class="deep" title="Где мы на шкале в 4,6 миллиарда лет: слева рождение Земли, справа сегодня"><span class="deep-fill" id="deep-fill"></span><span class="deep-mark" id="deep-mark"></span></div>
+  <div class="stage-foot">
+    <p class="morph-time" id="morph-time">проходит ≈175 млн лет, вся эра динозавров</p>
+    <p class="morph-what">Дерево мельчает до травы. Хвоя расширяется в листья с сетью жилок, а на концах побегов раскрываются первые цветки.</p>
+    <div class="stage-ctl"><button type="button" id="replay" aria-label="Показать превращение ещё раз">Ещё раз</button><input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Перемотать превращение"></div>
+  </div>
+  <p class="nogl" hidden>Браузер не включил 3D-графику (WebGL). Текст, фотографии и схемы работают и без неё.</p>
+</aside>
+<main class="text">
+<article class="chapter" id="flower">
+  <p class="when"><span class="ch-n">Глава 14 из 15</span> · ≈140–125 млн лет назад · ранний мел</p>
+  <h2>Цветок</h2>
+  <p class="lede">«Отвратительная загадка», так Чарльз Дарвин в 1879 году назвал в письме другу внезапное появление цветковых. Загадка не решена до конца и сейчас.</p>
+  <p>Окаменелости говорят, что цветковые появились поздно и быстро. Их пыльца встречается в породах возрастом около 136–130 млн лет, сначала редко. Самые старые цветки, <i>Montsechia</i> из Испании и <i>Archaefructus</i> из Китая, это невзрачные водные травы без лепестков. Через 30–40 миллионов лет цветковые уже растут повсюду, а к концу мела во многих местах их больше, чем всех остальных растений. Молекулярные часы при этом часто дают более раннее начало, в юре или даже в триасе. Почему цветковых так долго не видно в камне, а потом вдруг много, спорят до сих пор.</p>
+  <figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Amborella_trichopoda.jpg/960px-Amborella_trichopoda.jpg" alt="Амборелла (Amborella trichopoda) с Новой Каледонии" loading="lazy" decoding="async">
+    <figcaption>Амборелла (Amborella trichopoda) с Новой Каледонии. Её ветвь отделилась от остальных цветковых раньше всех.<span class="credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Amborella_trichopoda.jpg" target="_blank" rel="noopener">Scott Zona, CC BY 2.0, Wikimedia Commons</a></span></figcaption></figure><!--/ph-->
+  <p>Что они изобрели? <b>Пестик</b>: семяпочки спрятаны в закрытую завязь. Пыльце теперь нужно попасть на рыльце и прорасти к ним трубкой. Отсюда название группы, <b>покрытосеменные</b>. Из завязи вырастает <b>плод</b>, и плоды стали приманкой для животных, которые разносят семена. Сам <b>цветок</b> это укороченный побег, листья которого превратились в чашелистики, лепестки, тычинки и плодолистики. Лепестки и запах зовут опылителей: жуков, мух, позже пчёл и бабочек. Насекомое несёт пыльцу точно к цели, вместо того чтобы сыпать её по ветру тоннами.</p>
+  <p>Ещё одно изобретение, <b>двойное оплодотворение</b>. В семяпочку приходят два спермия. Один сливается с яйцеклеткой, из неё растёт зародыш. Другой сливается с центральной клеткой, и из неё растёт <b>эндосперм</b>, запас еды для зародыша. Растение тратится на запас, только когда оплодотворение уже случилось. Голосеменные готовят запас заранее, даже если семя так и не завяжется. Мука, рис и кукуруза в основном и есть эндосперм.</p>
+  <figure class="diagram" id="dg-flower"></figure>
+  <aside class="margin"><span>На полях</span>Самая древняя живая ветвь цветковых это <i>Amborella trichopoda</i>, кустарник с острова Новая Каледония в Тихом океане. Её цветки мелкие, кремовые. Все остальные цветковые, от кувшинки до подсолнуха, ей одинаково дальняя родня.</aside>
+  <div class="specimens">
+    <figure class="spec"><img src="img/firstflower.webp" alt="3D-модель раннего цветкового растения" loading="lazy" width="280" height="280">
+      <figcaption><h4>Раннее цветковое</h4><p>Модель: невысокое растение с простыми листьями и некрупными бледными цветками.</p></figcaption></figure>
+    <figure class="spec"><img src="img/amborella.webp" alt="3D-модель амбореллы" loading="lazy" width="280" height="280">
+      <figcaption><h4><i>Amborella</i>, амборелла</h4><p>Сестра всех остальных цветковых. Древесина без сосудов, как у хвойных.</p>
+      <dl><dt>Где</dt><dd>только Новая Каледония</dd></dl></figcaption></figure>
+    <figure class="spec noimg"><div class="spec-icon" data-icon="water"></div>
+      <figcaption><h4><i>Archaefructus</i></h4><p>Водная трава из формации Исянь в Китае, где сохранились и пернатые динозавры. Семяпочки уже в закрытых плодолистиках, но лепестков нет.</p>
+      <dl><dt>Возраст</dt><dd>около 125 млн лет</dd></dl></figcaption></figure>
+  </div>
+</article>
+<section class="interlude">
+  <div class="interlude-head">
+    <p class="when">100–8 млн лет назад</p>
+    <h2>Мир цветковых</h2>
+    <p>За последние сто миллионов лет цветковые заняли почти все места, где можно расти. Вместе с ними менялись животные.</p>
+  </div>
+  <ol class="ticker">
+    <li data-y="100000000"><b>100 млн</b> В бирманском янтаре застыла одна из древнейших известных пчёл, с пыльцой на теле.</li>
+    <li data-y="66000000"><b>66 млн</b> Астероид падает у нынешнего Юкатана. Вымирают динозавры, кроме птиц. Сразу над слоем пепла в породах резко больше спор папоротников: на выжженную землю первыми вернулись они.</li>
+    <li data-y="56000000"><b>56 млн</b> Короткое и очень жаркое время. Леса подходят к полюсам, а в Арктике растут растения тёплого климата.</li>
+    <li data-y="34000000"><b>34 млн</b> Похолодание, на Антарктиде нарастает ледяной щит. Тропические леса отступают к экватору.</li>
+    <li data-y="20000000"><b>20 млн</b> Злаки, которые появились ещё при динозаврах, расходятся по сухим равнинам. Возникают степи и саванны. У лошадей зубы становятся выше, чтобы перетирать жёсткую траву с кремнёвыми частицами.</li>
+    <li data-y="8000000"><b>8 млн</b> Распространяются травы с особым, С4-фотосинтезом. Он экономнее тратит воду и лучше работает в жару при малом количестве углекислого газа. Так устроены кукуруза, сахарный тростник и просо.</li>
+  </ol>
+</section>
+<nav class="pager" aria-label="Соседние главы"></nav>
+</main>
+</div>
+<script type="module" src="js/chapter.js"></script>
+</body>
+</html>

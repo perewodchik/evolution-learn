@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Проглоченная и оставленная в живых · Зелёная летопись</title>
+<meta name="description" content="У каждого растения внутри клеток живут бывшие бактерии. Это не метафора: у них свои гены, своя оболочка, и делятся они сами.">
+<meta name="theme-color" content="#0a0e0d">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body class="page-chapter" data-ch="2">
+<header id="topbar"><a class="brand" href="index.html">Зелёная летопись</a></header>
+<div class="layout">
+<aside class="stagebox" id="stagebox" data-s0="0" data-s1="1" data-y0="2400000000" data-y1="1600000000">
+  <canvas id="stage" aria-label="3D-модель: Хлоропласт"></canvas>
+  <div class="hud" aria-live="off">
+    <div class="hud-year" id="hud-year"></div>
+    <div class="hud-ago" id="hud-ago">лет назад</div>
+    <div class="hud-scale"><span class="hud-scale-bar"></span><span id="hud-scale-txt"></span></div>
+  </div>
+  <div class="deep" title="Где мы на шкале в 4,6 миллиарда лет: слева рождение Земли, справа сегодня"><span class="deep-fill" id="deep-fill"></span><span class="deep-mark" id="deep-mark"></span></div>
+  <div class="stage-foot">
+    <p class="morph-time" id="morph-time">проходит ≈800 млн лет</p>
+    <p class="morph-what">Бактерия оказывается внутри другой, большой клетки с ядром. Её не переваривают.</p>
+    <div class="stage-ctl"><button type="button" id="replay" aria-label="Показать превращение ещё раз">Ещё раз</button><input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Перемотать превращение"></div>
+  </div>
+  <p class="nogl" hidden>Браузер не включил 3D-графику (WebGL). Текст, фотографии и схемы работают и без неё.</p>
+</aside>
+<main class="text">
+<article class="chapter" id="endo">
+  <p class="when"><span class="ch-n">Глава 2 из 15</span> · ≈1,9–1,2 млрд лет назад, оценки сильно расходятся</p>
+  <h2>Проглоченная и оставленная в живых</h2>
+  <p class="lede">У каждого растения внутри клеток живут бывшие бактерии. Это не метафора: у них свои гены, своя оболочка, и делятся они сами.</p>
+  <p>К этому времени появились <b>эукариоты</b>: крупные клетки с ядром, внутренними мембранами и скелетом из белковых нитей. Они умели обволакивать добычу и переваривать её. Однажды такая клетка проглотила цианобактерию и не переварила. Бактерия продолжала делать сахар уже внутри хозяина, а хозяин её кормил и защищал. Через много поколений она стала частью клетки, <b>хлоропластом</b>. В модели это зелёные овалы вокруг фиолетового ядра, а одна свободная цианобактерия ещё плавает рядом.</p>
+  <figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Plagiomnium_affine_laminazellen.jpeg" alt="Клетки листа мха под микроскопом" loading="lazy" decoding="async">
+    <figcaption>Клетки листа мха под микроскопом. Зелёные зёрна внутри: хлоропласты, далёкие потомки проглоченной цианобактерии.<span class="credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Plagiomnium_affine_laminazellen.jpeg" target="_blank" rel="noopener">Kristian Peters, CC BY-SA 3.0, Wikimedia Commons</a></span></figcaption></figure><!--/ph-->
+  <p>Хлоропласт до сих пор выдаёт своё происхождение. У него двойная мембрана, как у проглоченной клетки. Он делится перетяжкой, как бактерия, и хозяин не может собрать новый хлоропласт с нуля. У него своя кольцевая ДНК и свои рибосомы бактериального типа. Правда, генов осталось мало: у свободной цианобактерии их несколько тысяч, у хлоропласта обычно около сотни. Остальные за сотни миллионов лет перебрались в ядро хозяина или исчезли.</p>
+  <p>Скорее всего, такое поглощение случилось всего один раз. От той клетки пошли три ветви: <b>глаукофиты</b>, у которых хлоропласт ещё одет в бактериальную стенку, <b>красные водоросли</b> и <b>зелёные</b>. Из зелёных потом выйдут все растения суши.</p>
+  <aside class="margin"><span>На полях</span>Бурые водоросли вроде ламинарии и кремнистые диатомеи тоже делают фотосинтез, но растениям не родня. Их предки проглотили не бактерию, а уже готовую красную водоросль. Это вторичный эндосимбиоз, и от него вокруг хлоропласта остаются три или четыре мембраны.</aside>
+  <figure class="diagram" id="dg-endo"></figure>
+  <div class="specimens">
+    <figure class="spec"><img src="img/host.webp" alt="3D-модель клетки с хлоропластами" loading="lazy" width="280" height="280">
+      <figcaption><h4>Клетка с хлоропластами</h4><p>Схема: ядро, вокруг хлоропласты, бывшие цианобактерии. Хлоропласт наземного растения размером около 5 микрометров.</p></figcaption></figure>
+    <figure class="spec noimg"><div class="spec-icon" data-icon="red"></div>
+      <figcaption><h4><i>Bangiomorpha pubescens</i></h4><p>Самая древняя известная красная водоросль: нити из клеток, очень похожие на нынешнюю порфиру, из которой делают нори для роллов.</p>
+      <dl><dt>Возраст</dt><dd>около 1,05 млрд лет</dd><dt>Где</dt><dd>остров Сомерсет, Канадская Арктика</dd></dl></figcaption></figure>
+    <figure class="spec noimg"><div class="spec-icon" data-icon="glauco"></div>
+      <figcaption><h4><i>Cyanophora paradoxa</i></h4><p>Живой глаукофит. Его хлоропласты голубоватые и ещё окружены тонкой стенкой из того же вещества, что у бактерий. Самый наглядный свидетель того поглощения.</p>
+      <dl><dt>Где</dt><dd>пресные водоёмы</dd></dl></figcaption></figure>
+  </div>
+</article>
+<section class="interlude">
+  <div class="interlude-head">
+    <p class="when">≈1,8–0,8 млрд лет назад</p>
+    <h2>Скучный миллиард</h2>
+    <p>Так геологи в шутку зовут огромный кусок истории, где почти ничего не меняется. Листайте медленно: это самый длинный отрезок нашего рассказа, и он правда длинный.</p>
+  </div>
+  <ol class="ticker">
+    <li data-y="1500000000"><b>1,5 млрд</b> Кислорода в воздухе всё ещё мало, по разным оценкам меньше десятой доли нынешнего. Глубины океана без кислорода.</li>
+    <li data-y="1400000000"><b>1,4 млрд</b> Сутки короче нынешних: Луна ближе, и Земля вращается быстрее. По расчётам по слоям осадочных пород, день длится около 19 часов.</li>
+    <li data-y="1300000000"><b>1,3 млрд</b> Суперконтинент Колумбия распадается на части. Суша голая: камень, песок и, возможно, бактериальные корки в сырых местах.</li>
+    <li data-y="1200000000"><b>1,2 млрд</b> Эукариоты есть, но их мало и они однообразны. Главные постройки жизни по-прежнему строматолиты.</li>
+    <li data-y="1050000000"><b>1,05 млрд</b> Наконец появляется <i>Bangiomorpha</i>: многоклеточная красная водоросль, у которой разные клетки делают разную работу.</li>
+  </ol>
+</section>
+<nav class="pager" aria-label="Соседние главы"></nav>
+</main>
+</div>
+<script type="module" src="js/chapter.js"></script>
+</body>
+</html>

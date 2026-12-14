@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Выход на сушу · Зелёная летопись</title>
+<meta name="description" content="Воздух для водоросли враждебен. Он сушит, жжёт ультрафиолетом, а тяжесть расплющивает тело, которое в воде держалось само.">
+<meta name="theme-color" content="#0a0e0d">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body class="page-chapter" data-ch="5">
+<header id="topbar"><a class="brand" href="index.html">Зелёная летопись</a></header>
+<div class="layout">
+<aside class="stagebox" id="stagebox" data-s0="3" data-s1="4" data-y0="480000000" data-y1="470000000">
+  <canvas id="stage" aria-label="3D-модель: Выход на сушу"></canvas>
+  <div class="hud" aria-live="off">
+    <div class="hud-year" id="hud-year"></div>
+    <div class="hud-ago" id="hud-ago">лет назад</div>
+    <div class="hud-scale"><span class="hud-scale-bar"></span><span id="hud-scale-txt"></span></div>
+  </div>
+  <div class="deep" title="Где мы на шкале в 4,6 миллиарда лет: слева рождение Земли, справа сегодня"><span class="deep-fill" id="deep-fill"></span><span class="deep-mark" id="deep-mark"></span></div>
+  <div class="stage-foot">
+    <p class="morph-time" id="morph-time">проходит ≈10 млн лет</p>
+    <p class="morph-what">Вода уходит. Нити ложатся на сырой грунт, сплющиваются и срастаются в плоскую зелёную ленту.</p>
+    <div class="stage-ctl"><button type="button" id="replay" aria-label="Показать превращение ещё раз">Ещё раз</button><input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Перемотать превращение"></div>
+  </div>
+  <p class="nogl" hidden>Браузер не включил 3D-графику (WebGL). Текст, фотографии и схемы работают и без неё.</p>
+</aside>
+<main class="text">
+<article class="chapter" id="thallus">
+  <p class="when"><span class="ch-n">Глава 5 из 15</span> · ≈470 млн лет назад · ордовик</p>
+  <h2>Выход на сушу</h2>
+  <p class="lede">Воздух для водоросли враждебен. Он сушит, жжёт ультрафиолетом, а тяжесть расплющивает тело, которое в воде держалось само.</p>
+  <p>Первые растения суши решили эти задачи так, что решения дожили до наших дней в каждом листе. Снаружи <b>кутикула</b>, восковая плёнка против высыхания. Под ней пигменты, которые гасят ультрафиолет. Для газообмена появляются поры, а позже <b>устьица</b>: щели, которые растение умеет закрывать. Споры одеты в <b>спорополленин</b>, одно из самых стойких природных веществ. Поэтому споры и пыльца сохраняются в камне сотни миллионов лет, когда от самих растений ничего не остаётся.</p>
+  <figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Marchantia_polymorpha_53920757.jpg/960px-Marchantia_polymorpha_53920757.jpg" alt="Маршанция многообразная (Marchantia polymorpha), печёночник" loading="lazy" decoding="async">
+    <figcaption>Маршанция многообразная (Marchantia polymorpha), печёночник. Плоское слоевище без стебля и листьев прижато к влажной земле.<span class="credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:Marchantia_polymorpha_53920757.jpg" target="_blank" rel="noopener">Alex Abair, CC BY 4.0, Wikimedia Commons</a></span></figcaption></figure><!--/ph-->
+  <p>Главное изобретение спрятано внутри. Оплодотворённая яйцеклетка больше не уходит в мир одна: она развивается в <b>зародыш</b> прямо в теле матери и получает от неё еду. Поэтому все растения суши учёные называют одним словом: эмбриофиты, «растения с зародышем».</p>
+  <p>Как выглядели первые из них, точно никто не знает. Скорее всего, это были низкие зелёные плёнки и ленты на сырой земле, без корней и сосудов, вроде нынешних печёночников. В модели как раз такая лента, она ветвится надвое. Под ней уже были грибы: союз с ними, по-видимому, помог растениям добывать из голого камня фосфор и воду.</p>
+  <div class="evidence">
+    <h3>Откуда мы это знаем</h3>
+    <p><b>Споры раньше растений.</b> Первые свидетельства растений на суше это не стебли, а споры, слипшиеся по четыре. Такие тетрады бывают только у наземных растений. Самые старые найдены в Аргентине, им около 470 млн лет. Отпечатки самих растений появляются на сорок миллионов лет позже: тонкая плёнка без древесины почти никогда не каменеет.</p>
+    <p><b>Молекулярные часы</b> отодвигают выход на сушу ещё дальше, примерно на 500 млн лет назад. Значит, первые десятки миллионов лет растения на суше были, но следов, которые мы нашли, не оставили.</p>
+  </div>
+  <div class="specimens">
+    <figure class="spec"><img src="img/marchantia.webp" alt="3D-модель слоевища печёночника" loading="lazy" width="280" height="280">
+      <figcaption><h4><i>Marchantia</i>, маршанция</h4><p>Живой печёночник: плоское слоевище, которое ветвится надвое. На нём бывают «чашечки» с выводковыми почками и зонтики на ножках.</p>
+      <dl><dt>Размер</dt><dd>лопасти 1–2 см шириной</dd><dt>Где</dt><dd>сырые места, гари, теплицы</dd></dl></figcaption></figure>
+    <figure class="spec noimg"><div class="spec-icon" data-icon="tetrad"></div>
+      <figcaption><h4>Криптоспоры</h4><p>Споры, сидящие по четыре в общей оболочке. Рядом ни одного стебля, только они: так выглядит самое раннее доказательство растений на суше.</p>
+      <dl><dt>Возраст</dt><dd>около 470 млн лет</dd><dt>Где</dt><dd>Аргентина, позже Чехия, Оман и другие</dd></dl></figcaption></figure>
+  </div>
+</article>
+
+<nav class="pager" aria-label="Соседние главы"></nav>
+</main>
+</div>
+<script type="module" src="js/chapter.js"></script>
+</body>
+</html>

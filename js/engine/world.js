@@ -210,7 +210,10 @@ export class World {
     this.rockMat.color.setRGB(...P.rockColor);
     this.mossMat.color.setRGB(...P.mossColor);
     this.water.position.y = P.water;
-    this.water.visible = P.water > -1;
+    // fade the surface out as it drains to the ground instead of switching it off
+    const wo = Math.min(1, Math.max(0, (P.water + 1.5) / 4));
+    this.waterMat.opacity = 0.55 * wo;
+    this.water.visible = wo > 0.005;
     this.waterMat.color.setRGB(...P.waterColor);
     this.shaftMat.opacity = P.shafts * 0.03;
     this.shafts.visible = P.shafts > 0.01;

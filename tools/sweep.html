@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{width:240px;height:160px;display:block}</style>
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js","three/addons/":"../vendor/addons/"}}</script></head>
+<body><canvas id="c"></canvas><script type="module">
+// Renders the morph at fine steps and reports how much each step changes the picture.
+import { View } from '../js/engine/view.js';
+const q = new URLSearchParams(location.search);
+const a = parseFloat(q.get('a') || '0'), b = parseFloat(q.get('b') || '14'), step = parseFloat(q.get('step') || '0.025');
+const c = document.getElementById('c');
+const v = new View(c, { pixelRatio: 1, bloom: false, shadows: false });
+v.resize(240, 160);
+const W = 96, H = 64;
+const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+const g = cv.getContext('2d', { willReadFrequently: true });
+let prev = null; const out = [];
+v.frame(a, 1, 0);
+for (let s = a; s <= b + 1e-6; s += step) {
+  v.frame(s, 1, 0);
+  g.drawImage(c, 0, 0, W, H);
+  const d = g.getImageData(0, 0, W, H).data;
+  if (prev) { let sum = 0; for (let i = 0; i < d.length; i += 4) sum += Math.abs(d[i] - prev[i]) + Math.abs(d[i + 1] - prev[i + 1]) + Math.abs(d[i + 2] - prev[i + 2]); out.push([+s.toFixed(3), +(sum / (W * H * 3)).toFixed(2)]); }
+  prev = d;
+}
+window.__out = out;
+</script></body></html>
