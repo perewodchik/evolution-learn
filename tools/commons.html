@@ -6,7 +6,7 @@ const qs=new URLSearchParams(location.search);const Q=(qs.get('q')||'').split(';
 const o=document.getElementById('o');const txt=[];
 for(const [i,q] of Q.entries()){
   const tag=String.fromCharCode(65+i);
-  const u='https://commons.wikimedia.org/w/api.php?origin=*&action=query&format=json&formatversion=2&generator=search&gsrnamespace=6&gsrlimit='+L+'&gsrsearch='+encodeURIComponent(q+' filetype:bitmap')+'&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=340&iiextmetadatafilter=Artist|LicenseShortName';
+  const u='https://commons.wikimedia.org/w/api.php?origin=*&action=query&format=json&formatversion=2&generator=search&gsrnamespace=6&gsrlimit='+L+'&gsrsearch='+encodeURIComponent(q+' filetype:bitmap')+'&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=330&iiextmetadatafilter=Artist|LicenseShortName';
   const j=await (await fetch(u)).json();const ps=(j.query?.pages||[]).sort((a,b)=>a.index-b.index);
   const h=document.createElement('h2');h.textContent=tag+': '+q;o.append(h);const g=document.createElement('div');g.className='g';o.append(g);
   ps.forEach((p,k)=>{const ii=p.imageinfo[0];const m=ii.extmetadata||{};const id=tag+(k+1);
