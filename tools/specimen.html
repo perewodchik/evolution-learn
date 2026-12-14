@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;height:100%;background:transparent}canvas{width:100%;height:100%;display:block}</style>
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js","three/addons/":"../vendor/addons/"}}</script></head>
+<body><canvas id="c"></canvas><script type="module">
+import * as THREE from 'three';
+import { View } from '../js/engine/view.js';
+import { preset } from '../js/engine/stages.js';
+import { SPECIMENS } from '../js/engine/specimens.js';
+const c = document.getElementById('c');
+const v = new View(c, { pixelRatio: 1, transparent: true, bloom: false, world: false });
+v.renderer.setClearColor(0x000000, 0);
+v.resize(innerWidth, innerHeight);
+window.renderSpec = (id) => {
+const sp = SPECIMENS[id];
+  const P = preset(sp.stage, sp.over || {});
+  P.wind = 0;
+  v.frame(0, 1, 0.016, { x: 0, y: 0 }, P);
+  // frame the subject from its bounding box
+  const box = new THREE.Box3();
+  const tmp = new THREE.Box3();
+  const m = new THREE.Matrix4();
+  const addInst = (mesh) => {
+    if (!mesh.visible) return;
+    mesh.geometry.computeBoundingBox();
+    for (let i = 0; i < mesh.count; i++) {
+      mesh.getMatrixAt(i, m);
+      if (Math.abs(m.elements[0]) + Math.abs(m.elements[5]) + Math.abs(m.elements[10]) < 1e-5) continue;
+      tmp.copy(mesh.geometry.boundingBox).applyMatrix4(m);
+      box.union(tmp);
+    }
+  };
+  if (P.shoots > 0.01) [v.plant.stems, v.plant.leaves, v.plant.pods, v.plant.cones, v.plant.flowers].forEach(addInst);
+  if (P.cells < 4.99) addInst(v.cells.mesh);
+  if (P.wGel > 0.01 || P.wHost > 0.01) box.union(new THREE.Box3().setFromCenterAndSize(new THREE.Vector3(0, 4.2, 0), new THREE.Vector3(6.6, 6.6, 6.6)));
+  const ctr = box.getCenter(new THREE.Vector3()), size = box.getSize(new THREE.Vector3());
+  const rad = Math.max(size.x, size.y, size.z) * 0.62;
+  const dist = rad / Math.sin(THREE.MathUtils.degToRad(20));
+  const dir = new THREE.Vector3(Math.sin(0.6), 0.28, Math.cos(0.6)).normalize();
+  v.camera.position.copy(ctr).addScaledVector(dir, dist);
+  v.camera.lookAt(ctr);
+  v.camera.updateProjectionMatrix();
+  v.world.hemi.intensity = 1.4; v.world.sun.intensity = 2.4; v.world.sun.position.set(ctr.x + 10, ctr.y + 20, ctr.z + 12);
+  const w = v.world; [w.water, w.shafts, w.ground, w.sky].forEach(o => o && (o.visible = false));
+  w.scene.children.forEach(o => { if (o.isPoints) o.visible = false; });
+  if (w.rocks) w.rocks.visible = false; if (w.moss) w.moss.visible = false; if (w.grass) w.grass.visible = false;
+  v.renderer.render(v.scene, v.camera);
+  return c.toDataURL('image/png');
+};
+window.__ready = true;
+</script></body></html>
