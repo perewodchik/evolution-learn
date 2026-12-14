@@ -16,7 +16,7 @@ export function initNav() {
   const prev = CHAPTERS[n - 2], next = n ? CHAPTERS[n] : CHAPTERS[0];
 
   const btn = el('button', { type: 'button', class: 'nav-menu-btn', 'aria-expanded': 'false', 'aria-controls': 'menu' },
-    cur ? `<span class="n">${String(n).padStart(2, '0')}/${CHAPTERS.length}</span><span class="t">${cur.label}</span>` : '<span class="t">Главы</span>');
+    cur ? `<span class="n">${n}.</span><span class="t">${cur.label}</span>` : '<span class="t">Главы</span>');
   const aPrev = el('a', { class: `nav-arrow prev${prev ? '' : ' off'}`, href: prev ? `${prev.id}.html` : '#', 'aria-label': prev ? `Назад: ${prev.label}` : 'Назад' }, '‹');
   const aNext = el('a', { class: `nav-arrow next${next ? '' : ' off'}`, href: next ? `${next.id}.html` : '#', 'aria-label': next ? `Дальше: ${next.label}` : 'Дальше' }, '›');
   bar.append(btn, aPrev, aNext);

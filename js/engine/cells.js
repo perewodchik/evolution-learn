@@ -208,6 +208,7 @@ export class MorphCells {
       if (rotW > 0) { this._qb.setFromAxisAngle(new THREE.Vector3(0, 1, 0), spin * rotW); this._qa.premultiply(this._qb); }
       this._m.compose(this._p, this._qa, this._s);
       this.mesh.setMatrixAt(i, this._m);
+      if (this.hull && f < 4.98) { const m = Math.max(this._s.x, this._s.y, this._s.z); if (m > 1e-3) this.hull.add(this._p.x, this._p.y, this._p.z, m); }
       this._c.setRGB(A.c[i3] + (B.c[i3] - A.c[i3]) * k, A.c[i3 + 1] + (B.c[i3 + 1] - A.c[i3 + 1]) * k, A.c[i3 + 2] + (B.c[i3 + 2] - A.c[i3 + 2]) * k);
       this.mesh.setColorAt(i, this._c);
     }
@@ -225,5 +226,9 @@ export class MorphCells {
     this.gel.material.uniforms.uIntensity.value = 0.55 * P.wGel;
     this.gel.scale.setScalar(P.gelScale);
     this.mesh.visible = f < 4.98;
+    if (this.hull) {
+      if (this.host.visible) this.hull.add(0, 4.2, 0, 3.1 * (0.6 + 0.4 * h));
+      if (this.gel.visible) this.hull.add(0, 4.2, 0, 3.25 * P.gelScale);
+    }
   }
 }

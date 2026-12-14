@@ -54,7 +54,7 @@ function drawHud(y, real) {
   const ty = fmtYear(y);
   if (ty !== lastYear) { hud.year.textContent = ty; hud.ago.textContent = y < 0.5 ? '' : 'лет назад'; lastYear = ty; }
   if (real) {
-    const ts = `в кадре ≈ ${fmtSize(real * 1.6)}`;
+    const ts = `в кадре около ${fmtSize(real * 1.6)}`;
     if (ts !== lastScale) { hud.scale.textContent = ts; lastScale = ts; }
   }
   const p = clamp01((AGE - y) / AGE);
@@ -99,6 +99,15 @@ function sizeView(force) {
   if (!view || (!force && w === vw && h === vh) || !w || !h) return;
   vw = w; vh = h;
   view.resize(w, h);
+  // keep the plant clear of the caption strip at the bottom and the counter in the corner
+  const foot = box.querySelector('.stage-foot'), hb = box.querySelector('.hud');
+  const fh = foot ? foot.getBoundingClientRect().height : 0;
+  const hr = hb ? hb.getBoundingClientRect() : null;
+  view.safe = {
+    top: 0.03, side: 0.03,
+    bottom: Math.min(0.4, (fh + 8) / h),
+    hudW: hr ? (hr.width + 12) / w : 0, hudH: hr ? (hr.bottom - r.top + 6) / h : 0,
+  };
 }
 new ResizeObserver(() => sizeView(false)).observe(box);
 
@@ -170,9 +179,9 @@ function loop(now) {
   let real = null;
   if (view && onScreen) {
     view.frame(cur.s, t, dt, pointer);
-    real = view.P.real;
+    real = view.P.real * view.zoom;
     if (++warm > 30) adapt(dt);
-  } else if (view && view.P) real = view.P.real;
+  } else if (view && view.P) real = view.P.real * view.zoom;
   drawHud(cur.y, real);
 }
 

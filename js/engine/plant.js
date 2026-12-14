@@ -167,11 +167,14 @@ export class MorphPlant {
       this._qa.setFromAxisAngle(this._Y, ang + this.rnd[k * 8 + 2] * P.jitter * 3);
       base.q.multiply(this._qa);
       const lenScale = vis * (1 + (this.rnd[k * 8 + 3] - 0.5) * P.jitter * (k === 0 ? 0 : 1));
+      if (vis > 0) this.grow(base.p, P.r0);
       this.branch(k, 0, 0, base.p, base.q, P.len0 * lenScale, P.r0 * Math.sqrt(vis));
     }
     const ms = [this.stems, this.leaves, this.pods, this.cones, this.flowers];
     ms.forEach((m) => { m.instanceMatrix.needsUpdate = true; m.instanceColor.needsUpdate = true; });
   }
+
+  grow(p, m) { if (this.hull) this.hull.add(p.x, p.y, p.z, m); }
 
   branch(k, i, level, p0, q0, Lraw, r0) {
     const P = this.P;
@@ -234,6 +237,7 @@ export class MorphPlant {
         this.leaves.setColorAt(li, c);
       }
       pos.addScaledVector(dir, segLen);
+      if (L > 1e-4) this.grow(pos, rad + P.leafSize * lw * (vis > 0 ? Math.min(1, vis * 2) : 0));
     }
 
     // organ at the branch end: only while this branch is a tip
@@ -266,6 +270,7 @@ export class MorphPlant {
     this.flowers.setMatrixAt(oi, m);
     c.setRGB(...P.flowerColor);
     this.flowers.setColorAt(oi, c);
+    if (ow > 0) this.grow(pos, Math.max(podS * P.sporH, cs * 0.6, fs * 0.6));
 
     if (level >= LEVELS - 1) return;
     const o = P.o;

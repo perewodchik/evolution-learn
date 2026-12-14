@@ -9,29 +9,29 @@ const el = (tag, attrs = {}, text) => {
 
 // ---------------------------------------------------------------- timeline
 const EVENTS = [
-  { ma: 3500, short: 'Строматолиты', text: '<b>≈3,5 млрд лет назад.</b> Древнейшие слоистые постройки, которые многие учёные считают строматолитами микробных матов.' },
-  { ma: 2400, short: 'Кислород', text: '<b>≈2,4 млрд лет назад.</b> Великое кислородное событие: кислород от цианобактерий начинает копиться в атмосфере.' },
-  { ma: 1870, short: 'Цианобактерии', text: '<b>≈1,89–1,84 млрд лет назад.</b> Древнейшие несомненные окаменелости цианобактерий.' },
-  { ma: 1050, short: 'Красные водоросли', text: '<b>≈1,05 млрд лет назад.</b> <i>Bangiomorpha</i>: красная водоросль, значит фотосинтезирующие эукариоты с хлоропластами уже есть.' },
-  { ma: 470, short: 'Выход на сушу', text: '<b>≈461–472 млн лет назад (ордовик).</b> Споры первых наземных растений, похожих на мохообразных.' },
-  { ma: 425, short: 'Куксония', text: '<b>≈428–423 млн лет назад (силур).</b> <i>Cooksonia</i>, одно из древнейших сосудистых растений: вильчатые стебли со спорангиями.' },
-  { ma: 407, short: 'Райни', text: '<b>≈407 млн лет назад (ранний девон).</b> Райниевый кремень: целая экосистема растений, грибов и членистоногих, сохранившаяся до клеток.' },
-  { ma: 385, short: 'Первые леса', text: '<b>≈385 млн лет назад (средний девон).</b> Первые деревья и леса: <i>Wattieza</i>, <i>Archaeopteris</i>. Появляются корни и крупные листья.' },
-  { ma: 365, short: 'Семя', text: '<b>≈365 млн лет назад (поздний девон).</b> <i>Elkinsia</i>, древнейшее известное семенное растение.' },
+  { ma: 3500, short: 'Строматолиты', text: '<b>около 3,5 млрд лет назад.</b> Древнейшие слоистые постройки, которые многие учёные считают строматолитами микробных матов.' },
+  { ma: 2400, short: 'Кислород', text: '<b>около 2,4 млрд лет назад.</b> Великое кислородное событие: кислород от цианобактерий начинает копиться в атмосфере.' },
+  { ma: 1870, short: 'Цианобактерии', text: '<b>1,89–1,84 млрд лет назад.</b> Древнейшие несомненные окаменелости цианобактерий.' },
+  { ma: 1050, short: 'Красные водоросли', text: '<b>около 1,05 млрд лет назад.</b> <i>Bangiomorpha</i>: красная водоросль, значит фотосинтезирующие эукариоты с хлоропластами уже есть.' },
+  { ma: 470, short: 'Выход на сушу', text: '<b>461–472 млн лет назад (ордовик).</b> Споры первых наземных растений, похожих на мохообразных.' },
+  { ma: 425, short: 'Куксония', text: '<b>428–423 млн лет назад (силур).</b> <i>Cooksonia</i>, одно из древнейших сосудистых растений: вильчатые стебли со спорангиями.' },
+  { ma: 407, short: 'Райни', text: '<b>около 407 млн лет назад (ранний девон).</b> Райниевый кремень: целая экосистема растений, грибов и членистоногих, сохранившаяся до клеток.' },
+  { ma: 385, short: 'Первые леса', text: '<b>около 385 млн лет назад (средний девон).</b> Первые деревья и леса: <i>Wattieza</i>, <i>Archaeopteris</i>. Появляются корни и крупные листья.' },
+  { ma: 365, short: 'Семя', text: '<b>около 365 млн лет назад (поздний девон).</b> <i>Elkinsia</i>, древнейшее известное семенное растение.' },
   { ma: 320, short: 'Угольные леса', text: '<b>359–299 млн лет назад (карбон).</b> Болотные леса из лепидодендронов, каламитов и папоротников дают мировые запасы каменного угля.' },
-  { ma: 252, short: 'Вымирание', text: '<b>≈252 млн лет назад.</b> Крупнейшее вымирание на границе перми и триаса. Дальше, в мезозое, сушей правят голосеменные.' },
-  { ma: 136, short: 'Пыльца цветковых', text: '<b>≈140–133 млн лет назад (ранний мел).</b> Древнейшая достоверная пыльца цветковых растений.' },
-  { ma: 125, short: 'Археофруктус', text: '<b>≈125 млн лет назад.</b> <i>Archaefructus</i>, одно из древнейших цветковых, водное растение из Китая.' },
+  { ma: 252, short: 'Вымирание', text: '<b>около 252 млн лет назад.</b> Крупнейшее вымирание на границе перми и триаса. Дальше, в мезозое, сушей правят голосеменные.' },
+  { ma: 136, short: 'Пыльца цветковых', text: '<b>140–133 млн лет назад (ранний мел).</b> Древнейшая достоверная пыльца цветковых растений.' },
+  { ma: 125, short: 'Археофруктус', text: '<b>около 125 млн лет назад.</b> <i>Archaefructus</i>, одно из древнейших цветковых, водное растение из Китая.' },
   { ma: 66, short: 'Конец мела', text: '<b>66 млн лет назад.</b> Вымирание динозавров. Цветковые деревья становятся главными в лесах.' },
-  { ma: 7, short: 'Саванны C4', text: '<b>≈8–6 млн лет назад.</b> Широко разрастаются травянистые саванны и степи из C4-злаков.' },
-  { ma: 0.01, short: 'Земледелие', text: '<b>≈10 тысяч лет назад.</b> Люди одомашнивают пшеницу, рис, кукурузу: начинается совместная эволюция растений и человека.' },
+  { ma: 7, short: 'Саванны C4', text: '<b>8–6 млн лет назад.</b> Широко разрастаются травянистые саванны и степи из C4-злаков.' },
+  { ma: 0.01, short: 'Земледелие', text: '<b>около 10 тысяч лет назад.</b> Люди одомашнивают пшеницу, рис, кукурузу: начинается совместная эволюция растений и человека.' },
 ];
 const ERAS = [
-  { from: 4000, to: 2500, name: 'Архей', color: '#3a2c4a' },
-  { from: 2500, to: 539, name: 'Протерозой', color: '#263a52' },
-  { from: 539, to: 252, name: 'Палеозой', color: '#1f4a3a' },
-  { from: 252, to: 66, name: 'Мезозой', color: '#4a4420' },
-  { from: 66, to: 0.003, name: 'Кайнозой', color: '#4a2a32' },
+  { from: 4000, to: 2500, name: 'Архей', color: '#d9cfe0' },
+  { from: 2500, to: 539, name: 'Протерозой', color: '#cdd9e4' },
+  { from: 539, to: 252, name: 'Палеозой', color: '#cfe0cf' },
+  { from: 252, to: 66, name: 'Мезозой', color: '#e6dfbf' },
+  { from: 66, to: 0.003, name: 'Кайнозой', color: '#ead2cf' },
 ];
 
 function eraOf(ma) { return ERAS.find((e) => ma <= e.from && ma > e.to) || ERAS[ERAS.length - 1]; }
@@ -65,10 +65,10 @@ function timeline() {
     const cx = x(i);
     const up = i % 2 === 0;
     const ly = up ? axisY - 30 : axisY + 40;
-    svg.append(el('line', { x1: cx, x2: cx, y1: axisY, y2: up ? ly + 8 : ly - 22, stroke: '#a9bdb5', 'stroke-opacity': 0.3 }));
+    svg.append(el('line', { x1: cx, x2: cx, y1: axisY, y2: up ? ly + 8 : ly - 22, stroke: '#7b7669', 'stroke-opacity': 0.45 }));
     svg.append(el('text', { x: cx, y: ly, 'text-anchor': 'middle', class: 't-strong', style: 'font-size:12px' }, ev.short));
-    svg.append(el('text', { x: cx, y: up ? ly - 16 : ly + 15, 'text-anchor': 'middle', style: 'font-size:11px; fill:#f2c66d' }, fmtMa(ev.ma)));
-    const dot = el('circle', { cx, cy: axisY, r: 6.5, fill: '#7de3a8', stroke: '#050a0c', 'stroke-width': 2, class: 'tl-dot', tabindex: 0 });
+    svg.append(el('text', { x: cx, y: up ? ly - 16 : ly + 15, 'text-anchor': 'middle', style: 'font-size:11px; fill:#8c5a1e' }, fmtMa(ev.ma)));
+    const dot = el('circle', { cx, cy: axisY, r: 6.5, fill: '#2f6a3d', stroke: '#f5f1e8', 'stroke-width': 2, class: 'tl-dot', tabindex: 0 });
     dot.addEventListener('mouseenter', () => select(dot, ev));
     dot.addEventListener('click', () => select(dot, ev));
     dot.addEventListener('focus', () => select(dot, ev));
@@ -84,10 +84,10 @@ function timeline() {
     const w = lx(Math.max(e.to, 0)) - lx(e.from);
     if (w > 90) svg.append(el('text', { x: lx(e.from) + w / 2, y: by + 4, 'text-anchor': 'middle', class: 't-strong', style: 'font-size:11.5px' }, e.name));
   });
-  EVENTS.forEach((ev) => svg.append(el('line', { x1: lx(ev.ma), x2: lx(ev.ma), y1: by - 14, y2: by + 14, stroke: '#7de3a8', 'stroke-width': 1.5 })));
+  EVENTS.forEach((ev) => svg.append(el('line', { x1: lx(ev.ma), x2: lx(ev.ma), y1: by - 14, y2: by + 14, stroke: '#2f6a3d', 'stroke-width': 1.5 })));
   const land = lx(470);
-  svg.append(el('path', { d: `M${land},${by + 22} V${by + 30} H${R} V${by + 22}`, fill: 'none', stroke: '#f2c66d', 'stroke-width': 1.5 }));
-  svg.append(el('text', { x: R, y: by + 48, 'text-anchor': 'end', style: 'font-size:12px; fill:#f2c66d' }, 'растения на суше: последние ≈12% истории'));
+  svg.append(el('path', { d: `M${land},${by + 22} V${by + 30} H${R} V${by + 22}`, fill: 'none', stroke: '#8c5a1e', 'stroke-width': 1.5 }));
+  svg.append(el('text', { x: R, y: by + 48, 'text-anchor': 'end', style: 'font-size:12px; fill:#8c5a1e' }, 'растения на суше: последние около 12% истории'));
   [4000, 3000, 2000].forEach((ma) => svg.append(el('text', { x: lx(ma), y: by + 48, 'text-anchor': 'middle' }, `${ma / 1000} млрд`)));
   host.append(svg);
 }
@@ -96,30 +96,30 @@ function timeline() {
 const TREE = {
   innov: 'Хлоропласт (первичный эндосимбиоз)',
   children: [
-    { leaf: 'Глаукофиты', color: '#5aa6c8' },
+    { leaf: 'Глаукофиты', color: '#3f8fb5' },
     {
       children: [
-        { leaf: 'Красные водоросли', color: '#d86a6a' },
+        { leaf: 'Красные водоросли', color: '#c0505a' },
         {
           innov: 'Хлорофилл b, крахмал',
           children: [
-            { leaf: 'Зелёные водоросли (хлорофиты)', color: '#5ac85a' },
+            { leaf: 'Зелёные водоросли (хлорофиты)', color: '#4fa84a' },
             {
               children: [
-                { leaf: 'Харофиты (хара, зигнемовые)', color: '#4ab07a' },
+                { leaf: 'Харофиты (хара, зигнемовые)', color: '#3f9a68' },
                 {
                   innov: 'Кутикула, споры, зародыш',
                   children: [
                     {
                       children: [
-                        { children: [{ leaf: 'Печёночники', color: '#4cc38a' }, { leaf: 'Мхи', color: '#4cc38a' }] },
-                        { leaf: 'Антоцеротовые', color: '#4cc38a' },
+                        { children: [{ leaf: 'Печёночники', color: '#3aa572' }, { leaf: 'Мхи', color: '#3aa572' }] },
+                        { leaf: 'Антоцеротовые', color: '#3aa572' },
                       ],
                     },
                     {
                       innov: 'Сосуды, лигнин, корни',
                       children: [
-                        { leaf: 'Плауновидные', color: '#7fbf5a' },
+                        { leaf: 'Плауновидные', color: '#6aa548' },
                         {
                           innov: 'Крупные листья',
                           children: [
@@ -128,8 +128,8 @@ const TREE = {
                               innov: 'Семя, пыльца',
                               innovAbove: true,
                               children: [
-                                { leaf: 'Голосеменные', color: '#c9a24a' },
-                                { leaf: 'Цветковые', color: '#e8789a', innovLeaf: 'Цветок, плод' },
+                                { leaf: 'Голосеменные', color: '#b38a2e' },
+                                { leaf: 'Цветковые', color: '#d0607f', innovLeaf: 'Цветок, плод' },
                               ],
                             },
                           ],
@@ -169,25 +169,25 @@ function tree() {
   const draw = (n) => {
     if (!n.children) return;
     n.children.forEach((c) => {
-      const color = c.leaf ? c.color : '#7de3a8';
+      const color = c.leaf ? c.color : '#2f6a3d';
       svg.append(el('path', { d: `M${n.x},${n.y} V${c.y} H${c.x}`, class: 'tree-branch', stroke: color, 'stroke-opacity': c.leaf ? 0.95 : 0.55 }));
       draw(c);
     });
     if (n.innov) {
-      svg.append(el('circle', { cx: n.x, cy: n.y, r: 5, fill: '#f2c66d' }));
+      svg.append(el('circle', { cx: n.x, cy: n.y, r: 5, fill: '#c98f2e' }));
       svg.append(n.innovAbove
         ? el('text', { x: n.x + 9, y: n.y + 4, class: 'tree-innov' }, n.innov)
         : el('text', { x: n.x + 8, y: n.y + 17, class: 'tree-innov' }, n.innov));
     }
   };
   // root stem
-  svg.append(el('path', { d: `M0,${TREE.y} H${TREE.x}`, class: 'tree-branch', stroke: '#7de3a8', 'stroke-opacity': 0.55 }));
+  svg.append(el('path', { d: `M0,${TREE.y} H${TREE.x}`, class: 'tree-branch', stroke: '#2f6a3d', 'stroke-opacity': 0.55 }));
   draw(TREE);
   leaves.forEach((l) => {
     svg.append(el('circle', { cx: l.x, cy: l.y, r: 6, fill: l.color }));
     svg.append(el('text', { x: l.x + 14, y: l.y + 4, class: 't-strong', style: 'font-size:14px' }, l.leaf));
     if (l.innovLeaf) {
-      svg.append(el('circle', { cx: l.x - xStep / 2, cy: l.y, r: 5, fill: '#f2c66d' }));
+      svg.append(el('circle', { cx: l.x - xStep / 2, cy: l.y, r: 5, fill: '#c98f2e' }));
       svg.append(el('text', { x: l.x - xStep / 2 - 6, y: l.y + 18, class: 'tree-innov', 'text-anchor': 'middle' }, l.innovLeaf));
     }
   });
@@ -211,12 +211,12 @@ function cycle() {
     const y = 10 + i * rowH;
     svg.append(el('text', { x: 0, y: y + 20, class: 't-strong', style: 'font-size:14px' }, r.name));
     const gw = (barW * r.g) / 100;
-    svg.append(el('rect', { x: labelW, y: y + 4, width: gw, height: 24, rx: 5, fill: '#f2c66d' }));
+    svg.append(el('rect', { x: labelW, y: y + 4, width: gw, height: 24, rx: 5, fill: '#c98f2e' }));
     svg.append(el('rect', { x: labelW + gw, y: y + 4, width: barW - gw, height: 24, rx: 5, fill: '#2e9e6a' }));
     svg.append(el('text', { x: labelW + barW + 14, y: y + 20 }, r.note));
   });
   const ly = rows.length * rowH + 22;
-  svg.append(el('rect', { x: labelW, y: ly - 10, width: 12, height: 12, rx: 3, fill: '#f2c66d' }));
+  svg.append(el('rect', { x: labelW, y: ly - 10, width: 12, height: 12, rx: 3, fill: '#c98f2e' }));
   svg.append(el('text', { x: labelW + 18, y: ly }, 'гаметофит (n)'));
   svg.append(el('rect', { x: labelW + 150, y: ly - 10, width: 12, height: 12, rx: 3, fill: '#2e9e6a' }));
   svg.append(el('text', { x: labelW + 168, y: ly }, 'спорофит (2n)'));
@@ -229,11 +229,11 @@ function species() {
   const host = document.getElementById('species');
   if (!host) return;
   const rows = [
-    { name: 'Цветковые', n: 369434, color: '#e8789a' },
+    { name: 'Цветковые', n: 369434, color: '#d0607f' },
     { name: 'Папоротники и плауны', n: 13269, color: '#2e9e6a' },
-    { name: 'Мхи', n: 12754, color: '#4cc38a' },
-    { name: 'Печёночники и антоцеротовые', n: 7486, color: '#6fd0a0' },
-    { name: 'Голосеменные', n: 1058, color: '#c9a24a' },
+    { name: 'Мхи', n: 12754, color: '#3aa572' },
+    { name: 'Печёночники и антоцеротовые', n: 7486, color: '#58b88a' },
+    { name: 'Голосеменные', n: 1058, color: '#b38a2e' },
   ];
   const W = 1000, rowH = 40, labelW = 260, barMax = 600;
   const lo = Math.log10(100), hi = Math.log10(1e6);
@@ -242,14 +242,14 @@ function species() {
   const svg = el('svg', { viewBox: `0 0 ${W} ${H}` });
   [100, 1000, 10000, 100000, 1000000].forEach((v) => {
     const xx = labelW + w(v);
-    svg.append(el('line', { x1: xx, x2: xx, y1: 0, y2: rows.length * rowH, stroke: '#a9bdb5', 'stroke-opacity': 0.15 }));
+    svg.append(el('line', { x1: xx, x2: xx, y1: 0, y2: rows.length * rowH, stroke: '#7b7669', 'stroke-opacity': 0.25 }));
     svg.append(el('text', { x: xx, y: rows.length * rowH + 18, 'text-anchor': 'middle' }, v.toLocaleString('ru-RU')));
   });
   rows.forEach((r, i) => {
     const y = i * rowH + 6;
     svg.append(el('text', { x: labelW - 12, y: y + 18, 'text-anchor': 'end', class: 't-strong', style: 'font-size:14px' }, r.name));
     svg.append(el('rect', { x: labelW, y, width: w(r.n), height: 26, rx: 5, fill: r.color }));
-    svg.append(el('text', { x: labelW + w(r.n) + 10, y: y + 18 }, `≈ ${r.n.toLocaleString('ru-RU')}`));
+    svg.append(el('text', { x: labelW + w(r.n) + 10, y: y + 18 }, `около ${r.n.toLocaleString('ru-RU')}`));
   });
   host.append(svg);
 }

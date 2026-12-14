@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Development check: how the camera frames one moment, with the caption strip and counter drawn as boxes. -->
+<style>html,body{margin:0;height:100%;background:#000}canvas{width:100%;height:100%;display:block}
+.b{position:fixed;left:0;right:0;bottom:0;background:rgba(245,241,232,.75)}.h{position:fixed;top:0;right:0;background:rgba(245,241,232,.75)}</style>
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js","three/addons/":"../vendor/addons/"}}</script></head>
+<body><canvas id="c"></canvas><div class="b"></div><div class="h"></div><script type="module">
+import { View } from '../js/engine/view.js';
+const q = new URLSearchParams(location.search);
+const s = parseFloat(q.get('s') || '0');
+const foot = +(q.get('foot') || 130), hudW = +(q.get('hw') || 170), hudH = +(q.get('hh') || 75);
+document.querySelector('.b').style.height = foot + 'px';
+Object.assign(document.querySelector('.h').style, { width: hudW + 'px', height: hudH + 'px' });
+const c = document.getElementById('c');
+const v = new View(c, { pixelRatio: 1, bloom: false, shadows: false });
+const w = innerWidth, h = innerHeight;
+v.shiftY = +(q.get('sy') || 0.06);
+v.resize(w, h);
+v.safe = { top: 0.03, side: 0.03, bottom: (foot + 8) / h, hudW: (hudW + 12) / w, hudH: (hudH + 6) / h };
+if (q.get('nofit')) v.framing = (P) => ({ d: P.camDist, ty: P.camTarget });
+let t = 0;
+for (let i = 0; i < 2; i++) { t += 0.5; v.frame(s, t, 0); }
+window.__ready = true;
+</script></body></html>
