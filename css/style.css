@@ -71,6 +71,15 @@ h1, h2, h3, .hud-year, .stat .num, .ticker li b, .era-big b, .clock li.hot time,
   .nav-menu-btn { flex: 0 1 460px; margin-left: auto; }
 }
 
+/* switch between the three sites */
+.site-switch { display: flex; gap: 2px; font: 500 15px/1 var(--sans); }
+.site-switch a { display: inline-flex; align-items: center; min-height: 38px; padding: 0 12px; border-radius: 999px; color: var(--ink-2); text-decoration: none; }
+.site-switch a:hover { color: var(--ink); }
+.site-switch a[aria-current] { background: var(--ink); color: var(--bg); }
+#topbar .site-switch { margin-left: 18px; }
+.hero-switch { display: none; }
+.menu-switch { max-width: 980px; margin: 0 auto 16px; }
+
 /* chapter menu */
 #menu {
   position: fixed; z-index: 30; inset: var(--bar) 0 0 0; overflow-y: auto; overscroll-behavior: contain;
@@ -328,6 +337,10 @@ h1 { font: 500 clamp(46px, 6.2vw, 74px)/1.02 var(--display); letter-spacing: -0.
 
 /* ---------------------------------------------------------------- phones and narrow windows */
 @media (max-width: 900px) {
+  #topbar .site-switch { display: none; }
+  .hero-switch { display: flex; padding: 0 var(--pad); margin: -8px 0 18px; }
+  .hero-switch a { min-height: 44px; padding: 0 14px; }
+  .hero-switch a:first-child[aria-current] { margin-left: -2px; }
   :root { --bar: 52px; }
   body { font-size: 17px; }
   #topbar .brand { font-size: 15px; margin-right: 2px; }

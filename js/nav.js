@@ -1,5 +1,6 @@
 // Top bar with the chapter menu, prev/next arrows and a progress strip; pager cards at the end of a chapter.
 import { CHAPTERS } from './chapters.js';
+import { mountSiteSwitch } from '/shared/sites.js';
 
 const el = (tag, attrs = {}, html = '') => {
   const e = document.createElement(tag);
@@ -19,7 +20,16 @@ export function initNav() {
     cur ? `<span class="n">${n}.</span><span class="t">${cur.label}</span>` : '<span class="t">Главы</span>');
   const aPrev = el('a', { class: `nav-arrow prev${prev ? '' : ' off'}`, href: prev ? `${prev.id}.html` : '#', 'aria-label': prev ? `Назад: ${prev.label}` : 'Назад' }, '‹');
   const aNext = el('a', { class: `nav-arrow next${next ? '' : ' off'}`, href: next ? `${next.id}.html` : '#', 'aria-label': next ? `Дальше: ${next.label}` : 'Дальше' }, '›');
-  bar.append(btn, aPrev, aNext);
+  // the three sibling sites: plants, fungi, animals
+  const sw = el('nav', { 'aria-label': 'Летописи' });
+  mountSiteSwitch(sw, 'plants');
+  bar.append(sw, btn, aPrev, aNext);
+  const hero = document.querySelector('.hero');
+  if (hero) {
+    const hsw = el('nav', { class: 'hero-switch', 'aria-label': 'Летописи' });
+    mountSiteSwitch(hsw, 'plants');
+    hero.prepend(hsw);
+  }
 
   if (n) {
     const prog = el('div', { id: 'progress', 'aria-hidden': 'true' });
@@ -36,7 +46,9 @@ export function initNav() {
       `${c.img ? `<img src="${c.img}" alt="" loading="lazy" width="56" height="56">` : '<span class="ph"></span>'}<span><span class="m-n">Глава ${c.n}</span><span class="m-t">${c.label}</span><span class="m-w">${c.when}</span></span>`));
     ol.append(li);
   }
-  menu.append(ol, el('div', { class: 'm-more' }, '<a href="index.html">Начало</a><a href="graphics.html">Вся история на шкале</a><a href="sources.html">Источники</a>'));
+  const msw = el('nav', { class: 'menu-switch', 'aria-label': 'Летописи' });
+  mountSiteSwitch(msw, 'plants');
+  menu.append(msw, ol, el('div', { class: 'm-more' }, '<a href="index.html">Начало</a><a href="graphics.html">Вся история на шкале</a><a href="sources.html">Источники</a>'));
   document.body.append(menu);
   const setOpen = (o) => {
     menu.hidden = !o;
