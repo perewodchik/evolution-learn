@@ -80,44 +80,52 @@ main section:first-child { border-top: 0; }
 .legend li { display: inline-flex; align-items: center; gap: 8px; }
 .legend svg { width: 34px; height: 14px; flex: none; }
 
-/* svg tree */
-svg.tree { display: block; max-width: none; overflow: visible; font-family: var(--sans); }
-svg.tree text { font-size: 14px; }
-.tree .pl { font-size: 11px; font-weight: 600; fill: #1b1b1b; text-anchor: middle; }
-.tree .ax { font-size: 12px; fill: var(--muted); text-anchor: middle; font-variant-numeric: tabular-nums; }
-.tree .ax.start, .tree .ax.unit { text-anchor: start; }
-.tree .grid { stroke: var(--rule); stroke-width: 1; opacity: 0.7; }
-.tree .ext line { stroke: var(--ext); stroke-width: 1.2; stroke-dasharray: 1 5; stroke-linecap: round; opacity: 0.55; }
-.tree .ext text { font-size: 11px; fill: var(--ext); text-anchor: middle; }
-.tree .ln { fill: none; stroke: var(--c); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
-.tree .stem .ln { stroke-width: 3; opacity: 0.75; }
-.tree .gone .ln { stroke-width: 3; }
-.tree .later .ln { stroke-width: 2; stroke-dasharray: 4 5; opacity: 0.75; }
-.tree .cap { stroke: var(--c); stroke-width: 3; stroke-linecap: round; }
-.tree .st { fill: var(--bg); stroke: var(--c); stroke-width: 2.6; }
-.tree .tipdot { fill: var(--c); stroke: var(--bg); stroke-width: 2; }
-.tree .hit { fill: transparent; }
-.tree .row rect { fill: transparent; }
-.tree .row:hover rect, .tree .row:focus-visible rect { fill: var(--bg2); }
-.tree a:focus { outline: none; }
-.tree a:focus-visible .st { stroke-width: 4; }
-.tree .lb { fill: var(--ink); font-size: inherit; }
-.tree .lb.up[text-anchor] { text-anchor: start; }
-.tree .lb.up { text-anchor: end; font-weight: 500; paint-order: stroke; stroke: var(--bg); stroke-width: 5px; stroke-linejoin: round; }
-.tree .row:hover .lb.up { stroke: var(--bg2); }
-.tree .plate { fill: var(--bg); opacity: 0.88; }
-.tree .row:hover .plate { fill: var(--bg2); opacity: 1; }
-.tree .gone .lb { fill: var(--muted); }
-.tree .lb.soon { fill: var(--muted); font-style: italic; }
-.tree .nl { fill: var(--muted); font-size: 12.5px; text-anchor: end; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
-.tree .ax.unit { paint-order: stroke; stroke: var(--bg); stroke-width: 4px; }
-.tree .stop:hover .st { fill: var(--c); }
-.tree .focus .ln { stroke-width: 6; opacity: 1; }
-.tree .focus .lb, .tree .focus .nl { font-weight: 600; fill: var(--ink); }
-.tree .seg { transition: opacity 0.15s; }
-.tree.hl .seg { opacity: 0.22; }
-.tree.hl .seg.on { opacity: 1; }
-@media (max-width: 619px) { svg.tree text.lb { font-size: 13.5px; } }
+/* outline tree */
+.otbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.otbar button { font: 500 14px/1 var(--sans); color: var(--ink); background: var(--bg2); border: 1px solid var(--rule); border-radius: 999px; padding: 9px 15px; cursor: pointer; }
+.otbar button:hover { border-color: var(--muted); }
+.otree { --row: 42px; --m: 22px; --step: 22px; --w: 3px; font-family: var(--sans); }
+@media (min-width: 620px) { .otree { --row: 36px; } }
+.otree ul { list-style: none; margin: 0; padding: 0 0 0 var(--step); }
+.otree > ul { padding-left: 0; }
+.otree li { position: relative; margin: 0; padding: 0; }
+/* elbow from the parent's trunk into this row, and the trunk running on to the next sibling */
+.otree li > ul > li::before { content: ''; position: absolute; box-sizing: border-box; left: calc(var(--m) / 2 - var(--step) - var(--w) / 2); top: 0; width: calc(var(--step) - var(--m) / 2 + var(--w) / 2 + 5px); height: calc(var(--row) / 2 + var(--w) / 2); border-left: var(--w) solid var(--pc); border-bottom: var(--w) solid var(--c); border-bottom-left-radius: 10px; }
+.otree li > ul > li:not(:last-child)::after { content: ''; position: absolute; left: calc(var(--m) / 2 - var(--step) - var(--w) / 2); top: 0; bottom: 0; border-left: var(--w) solid var(--pc); }
+.otree li.has:not(.shut) > .rw::after { content: ''; position: absolute; left: calc(var(--m) / 2 - var(--w) / 2); top: calc(var(--row) / 2); bottom: 0; border-left: var(--w) solid var(--c); }
+.otree .soon::before { border-bottom-style: dashed; }
+.otree .rw { position: relative; display: flex; align-items: flex-start; gap: 8px; min-height: var(--row); padding-right: 4px; cursor: default; }
+.otree .has > .rw { cursor: pointer; }
+.otree .tg, .otree .dot { flex: none; position: relative; z-index: 1; width: var(--m); height: var(--row); display: grid; place-items: center; margin: 0; padding: 0; border: 0; background: none; color: inherit; }
+.otree .tg { cursor: pointer; border-radius: 6px; }
+.otree .tg:focus-visible { outline-offset: -2px; }
+.otree .o { position: relative; box-sizing: border-box; width: 22px; height: 22px; border-radius: 50%; border: 2.6px solid var(--c); background: var(--bg); transition: background 0.15s; }
+.otree .o::before, .otree .o::after { content: ''; position: absolute; left: 50%; top: 50%; width: 10px; height: 2.4px; margin: -1.2px 0 0 -5px; border-radius: 2px; background: var(--c); transition: transform 0.2s, background 0.15s; }
+.otree .o::after { transform: rotate(90deg) scaleX(0); }
+.otree .shut > .rw .o { background: var(--c); }
+.otree .shut > .rw .o::before, .otree .shut > .rw .o::after { background: var(--bg); }
+.otree .shut > .rw .o::after { transform: rotate(90deg); }
+.otree .tg.root .o::before, .otree .tg.root .o::after { display: none; }
+.otree .tg.root .o { background: var(--c); }
+.otree .has > .rw:hover .o { box-shadow: 0 0 0 4px var(--bg2); }
+.otree .dot::before { content: ''; box-sizing: border-box; width: 11px; height: 11px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2.5px var(--bg); }
+.otree .gone > .rw .dot::before { background: var(--bg); border: 2.5px solid var(--c); }
+.otree .soon > .rw .dot::before { width: 9px; height: 9px; background: var(--bg); border: 2px dashed var(--c); }
+.otree .nm { position: relative; z-index: 1; padding: calc((var(--row) - 1.35em) / 2) 0; line-height: 1.35; font-size: 15.5px; color: var(--ink); text-decoration: none; min-width: 0; overflow-wrap: break-word; hyphens: auto; }
+.otree a.nm:hover { text-decoration: underline; }
+.otree .key > .rw .nm { font-weight: 600; }
+.otree .gone > .rw .nm { color: var(--muted); }
+.otree .soon > .rw .nm { color: var(--muted); font-style: italic; font-size: 14.5px; }
+.otree .focus > .rw::before { content: ''; position: absolute; inset: 4px -6px 4px calc(var(--m) + 2px); background: var(--bg2); border-radius: 8px; }
+.otree .focus > .rw { width: fit-content; max-width: 100%; box-sizing: border-box; padding-right: 10px; }
+.otree .focus > .rw .nm { font-weight: 700; }
+.otree .pill { display: none; flex: none; margin-top: calc((var(--row) - 22px) / 2); height: 22px; box-sizing: border-box; padding: 0 8px; border: 1px solid var(--rule); border-radius: 999px; font-size: 12.5px; line-height: 20px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.otree .shut > .rw .pill { display: inline-block; }
+.otree .sh { display: none; }
+@media (max-width: 619px) { .otree .nm { font-size: 15px; } .otree .full { display: none; } .otree .sh { display: inline; } }
+.otree ul.in { animation: otin 0.22s ease-out; }
+@keyframes otin { from { opacity: 0; transform: translateY(-6px); } }
+@media (prefers-reduced-motion: reduce) { .otree ul.in { animation: none; } .otree .o::after, .otree .o::before { transition: none; } }
 
 /* main lines list */
 .lines { list-style: none; padding: 0; margin: 10px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 4px 40px; }
@@ -203,7 +211,7 @@ svg.tree text { font-size: 14px; }
 .src { font-size: 15px; line-height: 1.5; padding-left: 1.3em; max-width: 90ch; }
 .src li { margin-bottom: 0.5em; }
 .credits { list-style: none; padding: 0; font-size: 15px; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 6px 30px; }
-.credits li { padding: 6px 0; border-bottom: 1px solid var(--rule); min-width: 0; overflow-wrap: anywhere; }
+.credits li { padding: 6px 0; border-bottom: 1px solid var(--rule); min-width: 0; overflow-wrap: break-word; hyphens: auto; }
 
 /* chapters home */
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

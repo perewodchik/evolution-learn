@@ -3,7 +3,7 @@ import { topbar, branchUrl, photoUrl, srcset, credit, filePage, esc, BY_ID } fro
 import { drawTree } from './tree.js';
 
 topbar('tree');
-drawTree(document.getElementById('treebox'), { later: false });
+drawTree(document.getElementById('treebox'), { later: false, collapsed: ['cnidaria', 'ecdysozoa', 'spiralia', 'ambulacraria', 'gnathostomata'] });
 
 const sw = c => `<svg class="sw" viewBox="0 0 30 30" aria-hidden="true"><line x1="2" x2="28" y1="15" y2="15" stroke="${c}" stroke-width="5" stroke-linecap="round"/><circle cx="15" cy="15" r="7" fill="var(--bg)" stroke="${c}" stroke-width="3.4"/></svg>`;
 const keyIds = ['metazoa', 'porifera', 'cnidaria', 'bilateria', 'ecdysozoa', 'arthropoda', 'spiralia', 'mollusca', 'deuterostomia', 'chordata', 'vertebrata', 'gnathostomata', 'tetrapoda', 'amniota', 'dinosauria'];

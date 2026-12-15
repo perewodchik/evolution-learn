@@ -81,7 +81,7 @@ function render() {
   const rt = main.querySelector('.route');
   rt.scrollLeft = rt.scrollWidth;
   const box = document.getElementById('subtree');
-  drawTree(box, { root: treeRoot, focus: n.id, later: true, label: `Ветвь «${n.ru}» на шкале времени` });
-  if (box.dataset.later) document.getElementById('later-note').textContent = ' Пунктиром отмечены группы, которые появятся на сайте позже; их развилки нарисованы условно.';
+  drawTree(box, { root: treeRoot, focus: n.id, later: true, label: `Ветвь «${n.ru}» на древе` });
+  if (box.dataset.later) document.getElementById('later-note').textContent = ' Пунктиром отмечены группы, которые появятся на сайте позже.';
 }
 
