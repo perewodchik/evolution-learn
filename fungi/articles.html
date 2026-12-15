@@ -10,12 +10,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
 <link rel="stylesheet" href="css/f.css">
 <script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js" } }</script>
+<link rel="stylesheet" href="/shared/sitebar.css">
+<script src="/shared/sitebar.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">К тексту</a>
+<nav class="sitebar" aria-label="Сайты об эволюции"><div class="sitebar-in"><a href="/" class="sb-plants">Растения</a><a href="/fungi/" class="sb-fungi" aria-current="page">Грибы</a><a href="/animals/" class="sb-animals">Животные</a></div></nav>
 <header class="top">
   <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11.5C3.5 6.5 7.3 3.5 12 3.5s8.5 3 9.5 8c-3 1.2-6.2 1.6-9.5 1.6s-6.5-.4-9.5-1.6z" fill="#ff6a45"/><circle cx="8" cy="8.2" r="1.1" fill="#efe7d8"/><circle cx="13.5" cy="6.6" r="1" fill="#efe7d8"/><circle cx="16.8" cy="9.6" r=".9" fill="#efe7d8"/><path d="M10 13.2h4l.6 7.3h-5.2z" fill="#efe7d8"/></svg><span>Грибница</span></a>
-  <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Главы</button>
 </header>
 <nav class="menu" id="menu" hidden aria-label="Главы">

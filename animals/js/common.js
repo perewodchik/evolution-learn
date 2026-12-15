@@ -35,32 +35,17 @@ export const photo = key => PHOTOS[key];
 
 export const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-// Top bar with the switcher between the three sites.
+// Top bar of the animals site: brand and its own sections. The switch between sites is the shared .sitebar above it.
 export function topbar(active = 'home') {
   const el = document.querySelector('.top');
   if (!el) return;
   el.innerHTML = `
     <a class="brand" href="./"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 22H11M11 22V8H24M11 15H20M11 22H24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11" cy="8" r="2.6" fill="var(--bg)" stroke="currentColor" stroke-width="2"/><circle cx="11" cy="15" r="2.6" fill="var(--bg)" stroke="currentColor" stroke-width="2"/></svg><span>Ветви животных</span></a>
-    <nav class="sites" aria-label="Другие сайты">
-      <a href="/">Растения</a>
-      <a href="/fungi/" data-fungi>Грибы</a>
-      <a href="./" aria-current="page">Животные</a>
-    </nav>
     <nav class="local" aria-label="Разделы">
       <a href="./"${active === 'home' ? ' aria-current="page"' : active === 'chapter' ? ' aria-current="true"' : ''}>Главы</a>
       <a href="tree.html"${active === 'tree' ? ' aria-current="page"' : active === 'branch' ? ' aria-current="true"' : ''}>Древо</a>
       <a href="sources.html"${active === 'sources' ? ' aria-current="page"' : ''}>Источники</a>
     </nav>`;
-  // The fungi site is built separately; until it is online the link stays as plain text.
-  const f = el.querySelector('[data-fungi]');
-  fetch('/fungi/', { method: 'HEAD' }).then(r => {
-    if (!r.ok) throw 0;
-  }).catch(() => {
-    const s = document.createElement('span');
-    s.className = 'soon';
-    s.textContent = 'Грибы скоро';
-    f.replaceWith(s);
-  });
 }
 
 export function fmtMa(t) {

@@ -57,6 +57,7 @@ main section:first-child { border-top: 0; }
 .brand svg { width: 28px; height: 28px; color: #1d5fd1; }
 .sites, .local { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
 .sites { margin-right: auto; padding: 3px; border-radius: 999px; background: var(--bg2); }
+.top .local { margin-left: auto; }
 .sites a, .sites .soon {
   display: inline-flex; align-items: center; min-height: 38px; padding: 0 14px; border-radius: 999px;
   color: var(--ink); text-decoration: none; font-size: 15px;
