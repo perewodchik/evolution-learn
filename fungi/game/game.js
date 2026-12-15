@@ -32,7 +32,7 @@ try {
 renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.75));
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.0;
+renderer.toneMappingExposure = 1.15;
 
 const scene = new THREE.Scene();
 scene.background = new THREE.Color('#0d0907');
@@ -291,6 +291,9 @@ function placeCamera(dt) {
   cam.k = Math.min(1, cam.k + dt * (cam.focus ? 0.35 : 2));
   c.lerp(target, cam.focus ? cam.k * 0.08 : 1);
   const d = cam.focus ? THREE.MathUtils.lerp(cam.dist, 34, cam.k) : cam.dist;
+  // Fog follows the camera distance: the field stays clear, only the far rim fades out.
+  scene.fog.near = d * 1.25;
+  scene.fog.far = d * 2.6;
   const tilt = cam.focus ? THREE.MathUtils.lerp(0.3, 0.75, cam.k) : 0.3;
   if (cam.portrait) { camera.up.set(1, 0, 0); camera.position.set(c.x - d * tilt, d, c.z); }
   else { camera.up.set(0, 1, 0); camera.position.set(c.x, d, c.z + d * tilt); }
