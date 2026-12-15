@@ -80,6 +80,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .genome { margin: 12px 0 0; color: var(--bone-muted); font-size: 13px; }
 .nogl { position: fixed; inset: 0; display: grid; place-content: center; text-align: center; gap: 8px; padding: 20px; }
 .nogl a { color: var(--red); }
+.no-gl .hud, .no-gl .dock, .no-gl #helpBtn { display: none; }
 
 @media (max-width: 520px) {
   .g-title { font-size: 13px; }

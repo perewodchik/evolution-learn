@@ -26,6 +26,7 @@ try {
   renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
 } catch (e) {
   $('#nogl').hidden = false;
+  document.body.classList.add('no-gl');
   throw e;
 }
 renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.75));
