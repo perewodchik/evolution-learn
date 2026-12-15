@@ -91,12 +91,6 @@ def page(title, desc, body, cur=None, home=False):
 <main id="main">
 {body}
 </main>
-<footer class="foot band">
-  <div class="wrap">
-    <nav class="site-switch" data-site-switch aria-label="Сайты">{switch_html()}</nav>
-    <div class="links"><a href="./">Главная</a><a href="articles.html">Статьи</a><a href="sources.html">Источники</a></div>
-  </div>
-</footer>
 <script type="module" src="js/page.js"></script>
 </body>
 </html>

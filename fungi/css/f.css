@@ -161,12 +161,6 @@ body.menu-open { overflow: hidden; }
   .pager img { width: 88px; }
 }
 
-/* ------------------------------------------------ footer */
-.foot { background: var(--soil); color: var(--bone-muted); border-top: 1px solid #3a2e26; font-size: 15px; }
-.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; }
-.foot .site-switch { margin-left: 0; }
-.foot a { color: var(--bone); }
-.foot .links { display: flex; gap: 20px; flex-wrap: wrap; margin-left: auto; }
 
 /* ------------------------------------------------ home */
 .hero { position: relative; background: var(--soil); color: var(--bone); min-height: min(88vh, 860px); display: grid; }
