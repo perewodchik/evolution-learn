@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Подземная сеть · Грибница</title>
+<meta name="description" content="Под лесом лежит второй лес, из грибных нитей. Деревья кормят грибы сахаром, грибы отдают деревьям воду и азот. Самый большой организм на Земле — тоже гриб.">
+<meta name="theme-color" content="#221812">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/f.css">
+<script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<a class="skip" href="#main">К тексту</a>
+<header class="top">
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11.5C3.5 6.5 7.3 3.5 12 3.5s8.5 3 9.5 8c-3 1.2-6.2 1.6-9.5 1.6s-6.5-.4-9.5-1.6z" fill="#ff6a45"/><circle cx="8" cy="8.2" r="1.1" fill="#efe7d8"/><circle cx="13.5" cy="6.6" r="1" fill="#efe7d8"/><circle cx="16.8" cy="9.6" r=".9" fill="#efe7d8"/><path d="M10 13.2h4l.6 7.3h-5.2z" fill="#efe7d8"/></svg><span>Грибница</span></a>
+  <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Главы</button>
+</header>
+<nav class="menu" id="menu" hidden aria-label="Главы">
+  <div class="menu-in">
+    <ol class="trail"><li><a href="opisto.html"><span class="m-t">1. Родня животных</span><span class="m-w">Протерозой, больше миллиарда лет назад</span></a></li><li><a href="chytrid.html"><span class="m-t">2. Споры со жгутиком</span><span class="m-w">С докембрия до наших дней; надёжные ископаемые 407 млн лет</span></a></li><li><a href="hypha.html"><span class="m-t">3. Тело из нитей</span><span class="m-w">Силур и раньше; первые нити на суше 440 млн лет назад</span></a></li><li><a href="mycorrhiza.html"><span class="m-t">4. Грибы выводят растения на сушу</span><span class="m-w">Ордовик и девон, 460–400 млн лет назад</span></a></li><li><a href="prototaxites.html"><span class="m-t">5. Великан девона</span><span class="m-w">Силур и девон, 420–370 млн лет назад</span></a></li><li><a href="lichen.html"><span class="m-t">6. Лишайник: гриб с садом</span><span class="m-w">Девон и позже; древнейшие находки около 410 млн лет</span></a></li><li><a href="asco.html"><span class="m-t">7. Два ядра и мешок со спорами</span><span class="m-w">Девон и позже; первый аскомицет 400 млн лет назад</span></a></li><li><a href="rot.html"><span class="m-t">8. Кто съел каменноугольный лес</span><span class="m-w">Карбон и пермь, около 300 млн лет назад</span></a></li><li><a href="agaric.html"><span class="m-t">9. Первые шляпки</span><span class="m-w">Мел, 115 млн лет назад</span></a></li><li><a href="spike.html"><span class="m-t">10. Пир после катастрофы</span><span class="m-w">Граница мела и палеогена, 66 млн лет назад</span></a></li><li><a href="farms.html"><span class="m-t">11. Грибные фермы</span><span class="m-w">Палеоген, 60–30 млн лет назад</span></a></li><li><a href="network.html" class="cur" aria-current="page"><span class="m-t">12. Подземная сеть</span><span class="m-w">Юра, мел и до наших дней</span></a></li><li><a href="yeast.html"><span class="m-t">13. Дрожжи, пенициллин и мы</span><span class="m-w">От мела до наших дней</span></a></li></ol>
+    <div class="menu-side">
+      <p>Тринадцать глав по порядку: от одноклеточного предка до дрожжей в тесте. Каждую можно читать отдельно.</p>
+      <a href="./">Главная и древо грибов</a>
+      <a href="sources.html">Источники</a>
+      <a href="/">Сайт про растения</a>
+      <a href="/animals/">Сайт про животных</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="stage" data-model="network" aria-label="Объёмная модель: Разрез леса. Наверху деревья и грибы, внизу корни и белая сеть грибницы между ними. По нитям бегут огоньки: так условно показан обмен веществами.">
+  <canvas></canvas>
+  <img class="fallback" src="img/network.webp" alt="Разрез леса. Наверху деревья и грибы, внизу корни и белая сеть грибницы между ними. По нитям бегут огоньки: так условно показан обмен веществами." hidden>
+  <div class="stage-meta">
+    <p class="ch">Глава 12 из 13</p>
+    <p class="fig">965 га</p>
+    <p class="figsub">занимает один опёнок в Орегоне</p>
+  </div>
+  <div class="stage-ctl">
+    <p class="hint">Потяните, чтобы повернуть</p>
+    <button class="regrow" type="button">Вырастить заново</button>
+  </div>
+</section><section class="head band">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Юра, мел и до наших дней</p>
+      <h1>Подземная сеть</h1>
+    </div>
+    <div>
+      <p class="lede">Под лесом лежит второй лес, из грибных нитей. Деревья кормят грибы сахаром, грибы отдают деревьям воду и азот. Самый большой организм на Земле — тоже гриб.</p>
+    </div>
+  </div>
+</section><article class="prose band">
+  <div class="wrap"><div class="col">
+    <p class="model-note"><b>В модели.</b> Разрез леса. Наверху деревья и грибы, внизу корни и белая сеть грибницы между ними. По нитям бегут огоньки: так условно показан обмен веществами.</p>
+<p>Корни сосны, ели, дуба, берёзы обычно одеты в грибной чехол. Нити гриба оплетают кончики корней плотным <b>чехлом</b> и проникают между клетками коры, но, в отличие от арбускулярной микоризы, не внутрь клеток. Это <b>эктомикориза</b>. От чехла в почву расходятся нити на метры, иногда собранные в тяжи. Белый гриб, подосиновик, лисичка, мухомор, трюфель — плодовые тела таких грибов. Поэтому подберёзовик растёт под берёзой: без дерева он не выживет.</p>
+<aside class="note"><b>около 80 раз</b><span>эктомикориза возникала независимо в разных ветвях грибов</span></aside>
+<p>Эктомикориза появилась не однажды, а примерно 80 раз в разных ветвях грибов. Корни сосен с грибным чехлом нашли в кремнях Канады возрастом около 50 млн лет, но, судя по генам, союз грибов с сосновыми много старше. Он подходит холодным и бедным лесам: эктомикоризные грибы умеют добывать азот прямо из гниющей органики, раньше бактерий.</p>
+<h2>Сеть, которую переоценили</h2>
+<p>Одна грибница может срастись с корнями нескольких деревьев, иногда разных видов. В 1990-е опыты с мечеными атомами показали, что по таким связям может проходить углерод. Отсюда выросла популярная идея «древесного интернета»: материнские деревья будто бы подкармливают своих детей и предупреждают соседей. Обзор 2023 года показал, что доказательств этого мало. Сеть существует, вещества по ней ходят, но доказать, что деревья с её помощью целенаправленно помогают друг другу, пока не удалось.</p>
+<aside class="note"><b>2400–8650 лет</b><span>возраст опёнка из Малура по разным оценкам</span></aside>
+<p>Грибница бывает огромной. В Национальном лесу Малур в Орегоне живёт один генетический индивид опёнка тёмного (<i>Armillaria ostoyae</i>), который занимает около 965 гектаров. Это паразит: он ползёт от дерева к дереву по чёрным шнуровидным тяжам и убивает хвойные. Возраст оценивают от 2400 до 8650 лет.</p>
+  </div></div>
+</article><section class="specs band" aria-labelledby="specs-h">
+  <div class="wrap">
+    <h2 id="specs-h">Кого посмотреть</h2>
+    <p class="sub">Живые родственники героев главы. Их можно найти в определителе или в лесу.</p>
+    <ul class="spec-list"><li class="spec"><h3>Boletus edulis</h3><p class="ru">белый гриб</p><p>Эктомикоризный гриб ели, сосны, дуба, берёзы. Под шляпкой у него трубочки, а не пластинки.</p><dl><dt>Партнёры</dt><dd>десятки видов деревьев</dd></dl></li><li class="spec"><h3>Cantharellus cibarius</h3><p class="ru">лисичка</p><p>Вместо пластинок у неё складки. Эктомикоризный гриб, который почти не удаётся выращивать без леса.</p><dl><dt>Цвет</dt><dd>каротиноиды</dd></dl></li><li class="spec"><h3>Armillaria ostoyae</h3><p class="ru">опёнок тёмный</p><p>Паразит и разрушитель хвойных. Одна особь в Орегоне считается самым большим организмом Земли.</p><dl><dt>Площадь</dt><dd>около 965 га</dd><dt>Возраст</dt><dd>2400–8650 лет</dd></dl></li><li class="spec"><h3>Tuber melanosporum</h3><p class="ru">перигорский трюфель</p><p>Плодовое тело созревает под землёй, а споры разносят животные, которых привлекает запах.</p><dl><dt>Партнёры</dt><dd>дуб, лещина</dd></dl></li></ul>
+  </div>
+</section><section class="srcs band"><div class="wrap"><h2>Откуда это известно</h2><ul><li><a href="https://link.springer.com/article/10.1007/s00572-009-0274-x" rel="noopener">Tedersoo, May, Smith, 2010. Ectomycorrhizal lifestyle in fungi: global diversity, distribution, and evolution of phylogenetic lineages. Mycorrhiza 20</a></li><li><a href="https://www.nature.com/articles/s41559-023-01986-1" rel="noopener">Karst et al., 2023. Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests. Nature Ecology & Evolution 7</a></li><li><a href="https://www.oregonencyclopedia.org/articles/humongous-fungus-armillaria-ostoyae/" rel="noopener">Humongous fungus, Armillaria ostoyae. Oregon Encyclopedia</a></li></ul></div></section><nav class="pager" aria-label="Соседние главы"><a class="prev" href="farms.html"><img src="img/farms.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 11, назад</span><span class="t">Грибные фермы</span></span></a><a class="next" href="yeast.html"><img src="img/yeast.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 13, дальше</span><span class="t">Дрожжи, пенициллин и мы</span></span></a></nav>
+</main>
+<footer class="foot band">
+  <div class="wrap">
+    <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+    <div class="links"><a href="./">Главная</a><a href="sources.html">Источники</a></div>
+  </div>
+</footer>
+<script type="module" src="js/page.js"></script>
+</body>
+</html>

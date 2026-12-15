@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Кто съел каменноугольный лес · Грибница</title>
+<meta name="description" content="Древесина — самая трудная еда на суше. Около 300 млн лет назад базидиомицеты научились разбирать лигнин, и мёртвые стволы перестали копиться веками.">
+<meta name="theme-color" content="#221812">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/f.css">
+<script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<a class="skip" href="#main">К тексту</a>
+<header class="top">
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11.5C3.5 6.5 7.3 3.5 12 3.5s8.5 3 9.5 8c-3 1.2-6.2 1.6-9.5 1.6s-6.5-.4-9.5-1.6z" fill="#ff6a45"/><circle cx="8" cy="8.2" r="1.1" fill="#efe7d8"/><circle cx="13.5" cy="6.6" r="1" fill="#efe7d8"/><circle cx="16.8" cy="9.6" r=".9" fill="#efe7d8"/><path d="M10 13.2h4l.6 7.3h-5.2z" fill="#efe7d8"/></svg><span>Грибница</span></a>
+  <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Главы</button>
+</header>
+<nav class="menu" id="menu" hidden aria-label="Главы">
+  <div class="menu-in">
+    <ol class="trail"><li><a href="opisto.html"><span class="m-t">1. Родня животных</span><span class="m-w">Протерозой, больше миллиарда лет назад</span></a></li><li><a href="chytrid.html"><span class="m-t">2. Споры со жгутиком</span><span class="m-w">С докембрия до наших дней; надёжные ископаемые 407 млн лет</span></a></li><li><a href="hypha.html"><span class="m-t">3. Тело из нитей</span><span class="m-w">Силур и раньше; первые нити на суше 440 млн лет назад</span></a></li><li><a href="mycorrhiza.html"><span class="m-t">4. Грибы выводят растения на сушу</span><span class="m-w">Ордовик и девон, 460–400 млн лет назад</span></a></li><li><a href="prototaxites.html"><span class="m-t">5. Великан девона</span><span class="m-w">Силур и девон, 420–370 млн лет назад</span></a></li><li><a href="lichen.html"><span class="m-t">6. Лишайник: гриб с садом</span><span class="m-w">Девон и позже; древнейшие находки около 410 млн лет</span></a></li><li><a href="asco.html"><span class="m-t">7. Два ядра и мешок со спорами</span><span class="m-w">Девон и позже; первый аскомицет 400 млн лет назад</span></a></li><li><a href="rot.html" class="cur" aria-current="page"><span class="m-t">8. Кто съел каменноугольный лес</span><span class="m-w">Карбон и пермь, около 300 млн лет назад</span></a></li><li><a href="agaric.html"><span class="m-t">9. Первые шляпки</span><span class="m-w">Мел, 115 млн лет назад</span></a></li><li><a href="spike.html"><span class="m-t">10. Пир после катастрофы</span><span class="m-w">Граница мела и палеогена, 66 млн лет назад</span></a></li><li><a href="farms.html"><span class="m-t">11. Грибные фермы</span><span class="m-w">Палеоген, 60–30 млн лет назад</span></a></li><li><a href="network.html"><span class="m-t">12. Подземная сеть</span><span class="m-w">Юра, мел и до наших дней</span></a></li><li><a href="yeast.html"><span class="m-t">13. Дрожжи, пенициллин и мы</span><span class="m-w">От мела до наших дней</span></a></li></ol>
+    <div class="menu-side">
+      <p>Тринадцать глав по порядку: от одноклеточного предка до дрожжей в тесте. Каждую можно читать отдельно.</p>
+      <a href="./">Главная и древо грибов</a>
+      <a href="sources.html">Источники</a>
+      <a href="/">Сайт про растения</a>
+      <a href="/animals/">Сайт про животных</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="stage" data-model="rot" aria-label="Объёмная модель: Упавший ствол. По коре расползаются белые веера грибницы, сбоку растут полосатые трутовики, а на срезе видны светлые пятна белой гнили.">
+  <canvas></canvas>
+  <img class="fallback" src="img/rot.webp" alt="Упавший ствол. По коре расползаются белые веера грибницы, сбоку растут полосатые трутовики, а на срезе видны светлые пятна белой гнили." hidden>
+  <div class="stage-meta">
+    <p class="ch">Глава 8 из 13</p>
+    <p class="fig">300 млн</p>
+    <p class="figsub">лет назад: появляется белая гниль</p>
+  </div>
+  <div class="stage-ctl">
+    <p class="hint">Потяните, чтобы повернуть</p>
+    <button class="regrow" type="button">Вырастить заново</button>
+  </div>
+</section><section class="head band">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Карбон и пермь, около 300 млн лет назад</p>
+      <h1>Кто съел каменноугольный лес</h1>
+    </div>
+    <div>
+      <p class="lede">Древесина — самая трудная еда на суше. Около 300 млн лет назад базидиомицеты научились разбирать лигнин, и мёртвые стволы перестали копиться веками.</p>
+    </div>
+  </div>
+</section><article class="prose band">
+  <div class="wrap"><div class="col">
+    <p class="model-note"><b>В модели.</b> Упавший ствол. По коре расползаются белые веера грибницы, сбоку растут полосатые трутовики, а на срезе видны светлые пятна белой гнили.</p>
+<p>Дерево держит форму благодаря <b>лигнину</b>, плотному полимеру, которым пропитаны стенки клеток древесины. Целлюлозу едят многие бактерии и грибы, а лигнин почти никто: молекула огромная, нерегулярная, без повторяющихся звеньев, за которые мог бы ухватиться фермент. Справиться с ним могут грибы <b>белой гнили</b>. Они выделяют пероксидазы, которые разрывают лигнин свободными радикалами, по сути медленным холодным горением. Гнилая древесина от них светлеет и становится волокнистой.</p>
+<aside class="note"><b>295 млн лет</b><span>возраст ферментов, разрушающих лигнин, по генам 31 гриба</span></aside>
+<p>В 2012 году биологи сравнили геномы 31 гриба и по молекулярным часам оценили, когда появились эти ферменты. Вышло около 295 млн лет назад, в конце каменноугольного периода. Это примерно время, когда в Европе и Северной Америке перестали образовываться мощные угольные пласты. Отсюда смелая гипотеза: пока грибы не научились есть лигнин, мёртвые стволы копились в болотах и превращались в уголь.</p>
+<p>С гипотезой спорят. Другие исследователи показали, что уголь копился в основном там, где тектоника создавала глубокие болотистые впадины, а климат был влажным, и что лигнин частично разлагали и раньше. Скорее всего, сработало и то и другое. Бесспорно одно: после появления белой гнили лес стал полностью перерабатываемым, и углерод из мёртвой древесины стал возвращаться в воздух.</p>
+<aside class="note"><b>20–35%</b><span>массы древесины приходится на лигнин</span></aside>
+<p>Существует и <b>бурая гниль</b>: такие грибы едят целлюлозу, а лигнин только слегка изменяют. Древесина становится коричневой и трескается кубиками. Бурая гниль возникла позже, из белой, и несколько раз независимо. Пример — домовый гриб <i>Serpula lacrymans</i>, беда деревянных домов.</p>
+  </div></div>
+</article><section class="specs band" aria-labelledby="specs-h">
+  <div class="wrap">
+    <h2 id="specs-h">Кого посмотреть</h2>
+    <p class="sub">Живые родственники героев главы. Их можно найти в определителе или в лесу.</p>
+    <ul class="spec-list"><li class="spec"><h3>Trametes versicolor</h3><p class="ru">траметес разноцветный</p><p>Тонкие полосатые шляпки, черепицей на пнях и валежнике. Классический гриб белой гнили.</p><dl><dt>Шляпка</dt><dd>3–8 см</dd><dt>Гниль</dt><dd>белая</dd></dl></li><li class="spec"><h3>Fomes fomentarius</h3><p class="ru">трутовик настоящий</p><p>Копытообразный многолетний гриб на берёзах и буках. Из него делали трут для огня: такой нашли у Эци, ледяного человека.</p><dl><dt>Живёт</dt><dd>до 20–30 лет</dd></dl></li><li class="spec"><h3>Serpula lacrymans</h3><p class="ru">домовый гриб</p><p>Вызывает бурую гниль в домах. Тянет воду по тяжам на метры и «плачет» каплями.</p><dl><dt>Гниль</dt><dd>бурая</dd></dl></li></ul>
+  </div>
+</section><section class="srcs band"><div class="wrap"><h2>Откуда это известно</h2><ul><li><a href="https://science.osti.gov/ber/Highlights/2012/BER-2012-06-a" rel="noopener">Floudas et al., 2012. The Paleozoic origin of enzymatic lignin decomposition reconstructed from 31 fungal genomes. Science 336</a></li><li><a href="https://www.pnas.org/doi/10.1073/pnas.1517943113" rel="noopener">Nelsen et al., 2016. Delayed fungal evolution did not cause the Paleozoic peak in coal production. PNAS 113</a></li></ul></div></section><nav class="pager" aria-label="Соседние главы"><a class="prev" href="asco.html"><img src="img/asco.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 7, назад</span><span class="t">Два ядра и мешок со спорами</span></span></a><a class="next" href="agaric.html"><img src="img/agaric.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 9, дальше</span><span class="t">Первые шляпки</span></span></a></nav>
+</main>
+<footer class="foot band">
+  <div class="wrap">
+    <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+    <div class="links"><a href="./">Главная</a><a href="sources.html">Источники</a></div>
+  </div>
+</footer>
+<script type="module" src="js/page.js"></script>
+</body>
+</html>

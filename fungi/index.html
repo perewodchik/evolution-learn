@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Грибница: эволюция грибов</title>
+<meta name="description" content="Интерактивная история грибов за миллиард лет: 13 глав с объёмными моделями.">
+<meta name="theme-color" content="#221812">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/f.css">
+<script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<a class="skip" href="#main">К тексту</a>
+<header class="top">
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11.5C3.5 6.5 7.3 3.5 12 3.5s8.5 3 9.5 8c-3 1.2-6.2 1.6-9.5 1.6s-6.5-.4-9.5-1.6z" fill="#ff6a45"/><circle cx="8" cy="8.2" r="1.1" fill="#efe7d8"/><circle cx="13.5" cy="6.6" r="1" fill="#efe7d8"/><circle cx="16.8" cy="9.6" r=".9" fill="#efe7d8"/><path d="M10 13.2h4l.6 7.3h-5.2z" fill="#efe7d8"/></svg><span>Грибница</span></a>
+  <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Главы</button>
+</header>
+<nav class="menu" id="menu" hidden aria-label="Главы">
+  <div class="menu-in">
+    <ol class="trail"><li><a href="opisto.html"><span class="m-t">1. Родня животных</span><span class="m-w">Протерозой, больше миллиарда лет назад</span></a></li><li><a href="chytrid.html"><span class="m-t">2. Споры со жгутиком</span><span class="m-w">С докембрия до наших дней; надёжные ископаемые 407 млн лет</span></a></li><li><a href="hypha.html"><span class="m-t">3. Тело из нитей</span><span class="m-w">Силур и раньше; первые нити на суше 440 млн лет назад</span></a></li><li><a href="mycorrhiza.html"><span class="m-t">4. Грибы выводят растения на сушу</span><span class="m-w">Ордовик и девон, 460–400 млн лет назад</span></a></li><li><a href="prototaxites.html"><span class="m-t">5. Великан девона</span><span class="m-w">Силур и девон, 420–370 млн лет назад</span></a></li><li><a href="lichen.html"><span class="m-t">6. Лишайник: гриб с садом</span><span class="m-w">Девон и позже; древнейшие находки около 410 млн лет</span></a></li><li><a href="asco.html"><span class="m-t">7. Два ядра и мешок со спорами</span><span class="m-w">Девон и позже; первый аскомицет 400 млн лет назад</span></a></li><li><a href="rot.html"><span class="m-t">8. Кто съел каменноугольный лес</span><span class="m-w">Карбон и пермь, около 300 млн лет назад</span></a></li><li><a href="agaric.html"><span class="m-t">9. Первые шляпки</span><span class="m-w">Мел, 115 млн лет назад</span></a></li><li><a href="spike.html"><span class="m-t">10. Пир после катастрофы</span><span class="m-w">Граница мела и палеогена, 66 млн лет назад</span></a></li><li><a href="farms.html"><span class="m-t">11. Грибные фермы</span><span class="m-w">Палеоген, 60–30 млн лет назад</span></a></li><li><a href="network.html"><span class="m-t">12. Подземная сеть</span><span class="m-w">Юра, мел и до наших дней</span></a></li><li><a href="yeast.html"><span class="m-t">13. Дрожжи, пенициллин и мы</span><span class="m-w">От мела до наших дней</span></a></li></ol>
+    <div class="menu-side">
+      <p>Тринадцать глав по порядку: от одноклеточного предка до дрожжей в тесте. Каждую можно читать отдельно.</p>
+      <a href="./">Главная и древо грибов</a>
+      <a href="sources.html">Источники</a>
+      <a href="/">Сайт про растения</a>
+      <a href="/animals/">Сайт про животных</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="hero" data-model="hero" aria-label="Объёмная модель: грибница под лесной подстилкой и плодовые тела над ней">
+  <canvas></canvas>
+  <img class="fallback" src="img/hero.webp" alt="Грибница под лесной подстилкой и шляпки над ней" hidden>
+  <div class="hero-text">
+    <h1>Миллиард лет грибов</h1>
+    <p>Как одна плавающая клетка стала грибницей размером с город, вывела растения на сушу, переварила древние леса и научилась кормить муравьёв и нас.</p>
+    <a class="cta" href="opisto.html">Начать с первой главы</a>
+  </div>
+  <p class="scale-note">Над землёй видны только шляпки. Сам гриб состоит из нитей под ними.</p>
+  <p class="hint">Потяните, чтобы повернуть</p>
+</section>
+<section class="facts band" aria-label="Цифры">
+  <div class="wrap">
+    <p class="fact"><b>2,5 млн</b><span>видов грибов на Земле, по оценке. Описано около 155 тысяч.</span></p>
+    <p class="fact"><b>460 млн лет</b><span>назад грибы уже жили в союзе с первыми растениями суши.</span></p>
+    <p class="fact"><b>965 га</b><span>занимает один опёнок в горах Орегона. Это один из самых больших организмов.</span></p>
+    <p class="fact"><b>8 м</b><span>высота прототаксита, загадочного столба девона, который может оказаться грибом.</span></p>
+  </div>
+</section>
+<section class="band" aria-labelledby="tree-h">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 id="tree-h">Древо грибов</h2>
+      <p>Грибы ближе к животным, чем к растениям. Ветви на схеме показывают родство, а не время. Нажмите на группу, чтобы открыть её главу.</p>
+    </div>
+    <div class="tree-box"><svg class="tree wide" viewBox="0 0 720 376" role="img" aria-label="Родословное древо грибов: от общих с животными предков до сумчатых и базидиальных грибов"><path class="ln" d="M4 89.125H40.0"/><path class="ln" d="M40.0 36V142.25"/><path class="ln out" d="M40.0 36H470.0"/><path class="ln" d="M40.0 142.25H110.0"/><path class="ln" d="M110.0 86V198.5"/><path class="ln" d="M110.0 86H470.0"/><path class="ln" d="M110.0 198.5H190.0"/><path class="ln" d="M190.0 136V261.0"/><path class="ln" d="M190.0 136H470.0"/><path class="ln" d="M190.0 261.0H280.0"/><path class="ln" d="M280.0 211.0V311.0"/><path class="ln" d="M280.0 211.0H380.0"/><path class="ln" d="M280.0 311.0H380.0"/><path class="ln" d="M380.0 186V236"/><path class="ln" d="M380.0 186H470.0"/><path class="ln" d="M380.0 236H470.0"/><path class="ln" d="M380.0 286V336"/><path class="ln" d="M380.0 286H470.0"/><path class="ln" d="M380.0 336H470.0"/><circle class="nd" cx="40.0" cy="89.125" r="5"/><text class="nl" x="49.0" y="80.125">опистоконты</text><circle class="nd" cx="190.0" cy="198.5" r="5"/><text class="nl" x="199.0" y="189.5">грибы</text><circle class="nd" cx="380.0" cy="311.0" r="5"/><text class="nl" x="389.0" y="316.0">дикарии</text><a href="/animals/"><text class="lf" x="480.0" y="34">Животные</text><text class="sm" x="480.0" y="52">Metazoa, отдельный сайт</text></a><a href="opisto.html"><text class="lf" x="480.0" y="84">Нуклерии</text><text class="sm" x="480.0" y="102">Nucleariida, глава 1</text></a><a href="chytrid.html"><text class="lf" x="480.0" y="134">Хитридиевые</text><text class="sm" x="480.0" y="152">Chytridiomycota, глава 2</text></a><a href="hypha.html"><text class="lf" x="480.0" y="184">Мукоровые</text><text class="sm" x="480.0" y="202">Mucoromycota, глава 3</text></a><a href="mycorrhiza.html"><text class="lf" x="480.0" y="234">Гломеромицеты</text><text class="sm" x="480.0" y="252">Glomeromycotina, глава 4</text></a><a href="asco.html"><text class="lf" x="480.0" y="284">Сумчатые</text><text class="sm" x="480.0" y="302">Ascomycota, глава 7</text></a><a href="agaric.html"><text class="lf" x="480.0" y="334">Базидиальные</text><text class="sm" x="480.0" y="352">Basidiomycota, глава 9</text></a></svg><svg class="tree narrow" viewBox="0 0 380 376" role="img" aria-label="Родословное древо грибов: от общих с животными предков до сумчатых и базидиальных грибов"><path class="ln" d="M4 89.125H16.0"/><path class="ln" d="M16.0 36V142.25"/><path class="ln out" d="M16.0 36H188.0"/><path class="ln" d="M16.0 142.25H44.0"/><path class="ln" d="M44.0 86V198.5"/><path class="ln" d="M44.0 86H188.0"/><path class="ln" d="M44.0 198.5H76.0"/><path class="ln" d="M76.0 136V261.0"/><path class="ln" d="M76.0 136H188.0"/><path class="ln" d="M76.0 261.0H112.0"/><path class="ln" d="M112.0 211.0V311.0"/><path class="ln" d="M112.0 211.0H152.0"/><path class="ln" d="M112.0 311.0H152.0"/><path class="ln" d="M152.0 186V236"/><path class="ln" d="M152.0 186H188.0"/><path class="ln" d="M152.0 236H188.0"/><path class="ln" d="M152.0 286V336"/><path class="ln" d="M152.0 286H188.0"/><path class="ln" d="M152.0 336H188.0"/><circle class="nd" cx="16.0" cy="89.125" r="5"/><text class="nl" x="25.0" y="80.125">опистоконты</text><circle class="nd" cx="76.0" cy="198.5" r="5"/><text class="nl" x="85.0" y="189.5">грибы</text><circle class="nd" cx="152.0" cy="311.0" r="5"/><text class="nl" x="161.0" y="316.0">дикарии</text><a href="/animals/"><text class="lf" x="198.0" y="34">Животные</text><text class="sm" x="198.0" y="52">Metazoa, отдельный сайт</text></a><a href="opisto.html"><text class="lf" x="198.0" y="84">Нуклерии</text><text class="sm" x="198.0" y="102">Nucleariida, глава 1</text></a><a href="chytrid.html"><text class="lf" x="198.0" y="134">Хитридиевые</text><text class="sm" x="198.0" y="152">Chytridiomycota, глава 2</text></a><a href="hypha.html"><text class="lf" x="198.0" y="184">Мукоровые</text><text class="sm" x="198.0" y="202">Mucoromycota, глава 3</text></a><a href="mycorrhiza.html"><text class="lf" x="198.0" y="234">Гломеромицеты</text><text class="sm" x="198.0" y="252">Glomeromycotina, глава 4</text></a><a href="asco.html"><text class="lf" x="198.0" y="284">Сумчатые</text><text class="sm" x="198.0" y="302">Ascomycota, глава 7</text></a><a href="agaric.html"><text class="lf" x="198.0" y="334">Базидиальные</text><text class="sm" x="198.0" y="352">Basidiomycota, глава 9</text></a></svg></div>
+  </div>
+</section>
+<section class="band" aria-labelledby="ch-h">
+  <div class="wrap">
+    <div class="sec-h"><h2 id="ch-h">Тринадцать глав</h2><p>В каждой главе объёмная модель, которая растёт на глазах, короткий рассказ и живые родственники героев.</p></div>
+    <ol class="chap-grid"><li><a href="opisto.html"><img src="img/opisto.webp" alt="" loading="lazy" width="600" height="400"><span class="n">Глава 1</span><span class="t">Родня животных</span><span class="w">Протерозой, больше миллиарда лет назад</span></a></li><li><a href="chytrid.html"><img src="img/chytrid.webp" alt="" loading="lazy" width="600" height="400"><span class="n">Глава 2</span><span class="t">Споры со жгутиком</span><span class="w">С докембрия до наших дней; надёжные ископаемые 407 млн лет</span></a></li><li><a href="hypha.html"><img src="img/hypha.webp" alt="" loading="lazy" width="600" height="400"><span class="n">Глава 3</span><span class="t">Тело из нитей</span><span class="w">Силур и раньше; первые нити на суше 440 млн лет назад</span></a></li><li><a href="mycorrhiza.html"><img src="img/mycorrhiza.webp" alt="" loading="lazy" width="600" height="400"><span class="n">Глава 4</span><span class="t">Грибы выводят растения на сушу</span><span class="w">Ордовик и девон, 460–400 млн лет назад</span></a></li><li><a href="prototaxites.html"><img src="img/prototaxites.webp" alt="" loading="lazy" width="600" height="400"><span class="n">Глава 5</span><span class="t">Великан девона</span><span class="w">Силур и девон, 420–370 млн лет назад</span></a></li><li><a href="lichen.html"><img src="img/lichen.webp" alt="" loading="lazy" width="600" height="400"><span class="n">Глава 6</span><span class="t">Лишайник: гриб с садом</span><span class="w">Девон и позже; древнейшие находки около 410 млн лет</span></a></li><li><a href="asco.html"><img src="img/asco.webp" alt="" loading="lazy" width="600" height="400"><span class="n">Глава 7</span><span class="t">Два ядра и мешок со спорами</span><span class="w">Девон и позже; первый аскомицет 400 млн лет назад</span></a></li><li><a href="rot.html"><img src="img/rot.webp" alt="" loading="lazy" width="600" height="400"><span class="n">Глава 8</span><span class="t">Кто съел каменноугольный лес</span><span class="w">Карбон и пермь, около 300 млн лет назад</span></a></li><li><a href="agaric.html"><img src="img/agaric.webp" alt="" loading="lazy" width="600" height="400"><span class="n">Глава 9</span><span class="t">Первые шляпки</span><span class="w">Мел, 115 млн лет назад</span></a></li><li><a href="spike.html"><img src="img/spike.webp" alt="" loading="lazy" width="600" height="400"><span class="n">Глава 10</span><span class="t">Пир после катастрофы</span><span class="w">Граница мела и палеогена, 66 млн лет назад</span></a></li><li><a href="farms.html"><img src="img/farms.webp" alt="" loading="lazy" width="600" height="400"><span class="n">Глава 11</span><span class="t">Грибные фермы</span><span class="w">Палеоген, 60–30 млн лет назад</span></a></li><li><a href="network.html"><img src="img/network.webp" alt="" loading="lazy" width="600" height="400"><span class="n">Глава 12</span><span class="t">Подземная сеть</span><span class="w">Юра, мел и до наших дней</span></a></li><li><a href="yeast.html"><img src="img/yeast.webp" alt="" loading="lazy" width="600" height="400"><span class="n">Глава 13</span><span class="t">Дрожжи, пенициллин и мы</span><span class="w">От мела до наших дней</span></a></li></ol>
+  </div>
+</section>
+<section class="kingdoms band" aria-labelledby="k-h">
+  <div class="wrap">
+    <div class="sec-h"><h2 id="k-h">Три летописи жизни</h2><p>Грибы, растения и животные рассказаны на трёх отдельных сайтах. Переключиться можно в шапке любой страницы.</p></div>
+    <div class="k-list">
+      <a href="/"><span class="t">Растения</span><span class="d">От водорослей до цветов и трав.</span></a>
+      <a href="./" aria-current="page"><span class="t">Грибы</span><span class="d">От клетки со жгутиком до дрожжей.</span></a>
+      <a href="/animals/"><span class="t">Животные</span><span class="d">Главные ветви животных и как они расходились.</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot band">
+  <div class="wrap">
+    <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+    <div class="links"><a href="./">Главная</a><a href="sources.html">Источники</a></div>
+  </div>
+</footer>
+<script type="module" src="js/page.js"></script>
+</body>
+</html>

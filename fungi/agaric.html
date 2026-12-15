@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Первые шляпки · Грибница</title>
+<meta name="description" content="Привычный гриб с ножкой, шляпкой и пластинками — это плодовое тело базидиомицета. Мягкие шляпки почти не сохраняются в камне, но несколько уцелели.">
+<meta name="theme-color" content="#221812">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/f.css">
+<script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<a class="skip" href="#main">К тексту</a>
+<header class="top">
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11.5C3.5 6.5 7.3 3.5 12 3.5s8.5 3 9.5 8c-3 1.2-6.2 1.6-9.5 1.6s-6.5-.4-9.5-1.6z" fill="#ff6a45"/><circle cx="8" cy="8.2" r="1.1" fill="#efe7d8"/><circle cx="13.5" cy="6.6" r="1" fill="#efe7d8"/><circle cx="16.8" cy="9.6" r=".9" fill="#efe7d8"/><path d="M10 13.2h4l.6 7.3h-5.2z" fill="#efe7d8"/></svg><span>Грибница</span></a>
+  <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Главы</button>
+</header>
+<nav class="menu" id="menu" hidden aria-label="Главы">
+  <div class="menu-in">
+    <ol class="trail"><li><a href="opisto.html"><span class="m-t">1. Родня животных</span><span class="m-w">Протерозой, больше миллиарда лет назад</span></a></li><li><a href="chytrid.html"><span class="m-t">2. Споры со жгутиком</span><span class="m-w">С докембрия до наших дней; надёжные ископаемые 407 млн лет</span></a></li><li><a href="hypha.html"><span class="m-t">3. Тело из нитей</span><span class="m-w">Силур и раньше; первые нити на суше 440 млн лет назад</span></a></li><li><a href="mycorrhiza.html"><span class="m-t">4. Грибы выводят растения на сушу</span><span class="m-w">Ордовик и девон, 460–400 млн лет назад</span></a></li><li><a href="prototaxites.html"><span class="m-t">5. Великан девона</span><span class="m-w">Силур и девон, 420–370 млн лет назад</span></a></li><li><a href="lichen.html"><span class="m-t">6. Лишайник: гриб с садом</span><span class="m-w">Девон и позже; древнейшие находки около 410 млн лет</span></a></li><li><a href="asco.html"><span class="m-t">7. Два ядра и мешок со спорами</span><span class="m-w">Девон и позже; первый аскомицет 400 млн лет назад</span></a></li><li><a href="rot.html"><span class="m-t">8. Кто съел каменноугольный лес</span><span class="m-w">Карбон и пермь, около 300 млн лет назад</span></a></li><li><a href="agaric.html" class="cur" aria-current="page"><span class="m-t">9. Первые шляпки</span><span class="m-w">Мел, 115 млн лет назад</span></a></li><li><a href="spike.html"><span class="m-t">10. Пир после катастрофы</span><span class="m-w">Граница мела и палеогена, 66 млн лет назад</span></a></li><li><a href="farms.html"><span class="m-t">11. Грибные фермы</span><span class="m-w">Палеоген, 60–30 млн лет назад</span></a></li><li><a href="network.html"><span class="m-t">12. Подземная сеть</span><span class="m-w">Юра, мел и до наших дней</span></a></li><li><a href="yeast.html"><span class="m-t">13. Дрожжи, пенициллин и мы</span><span class="m-w">От мела до наших дней</span></a></li></ol>
+    <div class="menu-side">
+      <p>Тринадцать глав по порядку: от одноклеточного предка до дрожжей в тесте. Каждую можно читать отдельно.</p>
+      <a href="./">Главная и древо грибов</a>
+      <a href="sources.html">Источники</a>
+      <a href="/">Сайт про растения</a>
+      <a href="/animals/">Сайт про животных</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="stage" data-model="amanita" aria-label="Объёмная модель: Мухоморы выходят из лесной подстилки: сначала белое «яйцо», потом ножка вытягивается, шляпка раскрывается, под ней видны пластинки. Внизу тянется грибница.">
+  <canvas></canvas>
+  <img class="fallback" src="img/agaric.webp" alt="Мухоморы выходят из лесной подстилки: сначала белое «яйцо», потом ножка вытягивается, шляпка раскрывается, под ней видны пластинки. Внизу тянется грибница." hidden>
+  <div class="stage-meta">
+    <p class="ch">Глава 9 из 13</p>
+    <p class="fig">115 млн</p>
+    <p class="figsub">лет назад: древнейшая шляпка в камне</p>
+  </div>
+  <div class="stage-ctl">
+    <p class="hint">Потяните, чтобы повернуть</p>
+    <button class="regrow" type="button">Вырастить заново</button>
+  </div>
+</section><section class="head band">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Мел, 115 млн лет назад</p>
+      <h1>Первые шляпки</h1>
+    </div>
+    <div>
+      <p class="lede">Привычный гриб с ножкой, шляпкой и пластинками — это плодовое тело базидиомицета. Мягкие шляпки почти не сохраняются в камне, но несколько уцелели.</p>
+    </div>
+  </div>
+</section><article class="prose band">
+  <div class="wrap"><div class="col">
+    <p class="model-note"><b>В модели.</b> Мухоморы выходят из лесной подстилки: сначала белое «яйцо», потом ножка вытягивается, шляпка раскрывается, под ней видны пластинки. Внизу тянется грибница.</p>
+<p>То, что мы называем грибом, — лишь плодовое тело, орган для спор. Сам гриб — грибница в почве или древесине, она может жить сотни лет, а шляпка живёт несколько дней. У <b>базидиомицетов</b> (Basidiomycota) споры созревают не в мешках, а снаружи на булавовидных клетках, <b>базидиях</b>, обычно по четыре. Базидии выстилают пластинки или трубочки под шляпкой. Пластинки нужны, чтобы уместить больше поверхности: под шляпкой шампиньона их площадь в разы больше, чем у самой шляпки.</p>
+<aside class="note"><b>миллиарды</b><span>спор выпускает одна крупная шляпка за несколько дней</span></aside>
+<p>Каждая спора отстреливается каплей воды, которая конденсируется у её основания и, растекаясь, толкает спору. Полёт короткий, доли миллиметра: ровно столько, чтобы выйти из щели между пластинками и упасть вниз, в поток воздуха. Поэтому пластинки строго вертикальны, а ножка поднимает шляпку над землёй, где ветер подхватит споры.</p>
+<aside class="note"><b>115 млн лет</b><span>возраст Gondwanagaricites из Бразилии</span></aside>
+<p>Древнейшая окаменевшая шляпка с пластинками, <i>Gondwanagaricites magnificus</i>, найдена в известняках Крату на северо-востоке Бразилии. Ей около 115 млн лет: гриб упал в солёную лагуну и минерализовался. Чуть моложе грибы в бирманском янтаре, около 99 млн лет: в янтаре видны даже пластинки и споры. Значит, грибы с пластинками росли под ногами динозавров.</p>
+<p>Родословная базидиомицетов гораздо старше шляпок. Характерные «пряжки» на перегородках гиф, особые скобки, через которые переходят ядра, видны в окаменелостях каменноугольного периода, около 300 млн лет назад.</p>
+<p>Среди шляпочных есть и светящиеся. Шляпки <i>Mycena chlorophos</i> и грибница опёнка светятся зеленоватым светом. Свет даёт реакция люциферина с кислородом, как у светлячков, но молекулы у грибов свои. Считается, что свет приманивает насекомых, которые разносят споры.</p>
+  </div></div>
+</article><section class="specs band" aria-labelledby="specs-h">
+  <div class="wrap">
+    <h2 id="specs-h">Кого посмотреть</h2>
+    <p class="sub">Живые родственники героев главы. Их можно найти в определителе или в лесу.</p>
+    <ul class="spec-list"><li class="spec"><h3>Amanita muscaria</h3><p class="ru">мухомор красный</p><p>Красная шляпка с белыми хлопьями, остатками общего покрывала, которым гриб был укутан в детстве. Ядовит.</p><dl><dt>Партнёры</dt><dd>берёза, ель, сосна</dd><dt>Шляпка</dt><dd>8–20 см</dd></dl></li><li class="spec"><h3>Agaricus bisporus</h3><p class="ru">шампиньон</p><p>Самый выращиваемый гриб в мире. На базидиях у него по две споры, а не по четыре.</p><dl><dt>Урожай</dt><dd>миллионы тонн в год</dd></dl></li><li class="spec"><h3>Gondwanagaricites magnificus</h3><p class="ru">гондванагарицит</p><p>Древнейшая окаменевшая шляпка с пластинками. Найдена в известняках формации Крату, Бразилия.</p><dl><dt>Возраст</dt><dd>около 115 млн лет</dd><dt>Описан</dt><dd>2017</dd></dl></li></ul>
+  </div>
+</section><section class="srcs band"><div class="wrap"><h2>Откуда это известно</h2><ul><li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5462346/" rel="noopener">Heads et al., 2017. The oldest fossil mushroom. PLoS ONE 12</a></li></ul></div></section><nav class="pager" aria-label="Соседние главы"><a class="prev" href="rot.html"><img src="img/rot.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 8, назад</span><span class="t">Кто съел каменноугольный лес</span></span></a><a class="next" href="spike.html"><img src="img/spike.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 10, дальше</span><span class="t">Пир после катастрофы</span></span></a></nav>
+</main>
+<footer class="foot band">
+  <div class="wrap">
+    <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+    <div class="links"><a href="./">Главная</a><a href="sources.html">Источники</a></div>
+  </div>
+</footer>
+<script type="module" src="js/page.js"></script>
+</body>
+</html>

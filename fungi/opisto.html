@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Родня животных · Грибница</title>
+<meta name="description" content="Грибы ближе к нам, чем к растениям. Их ветвь и ветвь животных растут из одной клетки, которая плавала в древнем море.">
+<meta name="theme-color" content="#221812">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/f.css">
+<script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<a class="skip" href="#main">К тексту</a>
+<header class="top">
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11.5C3.5 6.5 7.3 3.5 12 3.5s8.5 3 9.5 8c-3 1.2-6.2 1.6-9.5 1.6s-6.5-.4-9.5-1.6z" fill="#ff6a45"/><circle cx="8" cy="8.2" r="1.1" fill="#efe7d8"/><circle cx="13.5" cy="6.6" r="1" fill="#efe7d8"/><circle cx="16.8" cy="9.6" r=".9" fill="#efe7d8"/><path d="M10 13.2h4l.6 7.3h-5.2z" fill="#efe7d8"/></svg><span>Грибница</span></a>
+  <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Главы</button>
+</header>
+<nav class="menu" id="menu" hidden aria-label="Главы">
+  <div class="menu-in">
+    <ol class="trail"><li><a href="opisto.html" class="cur" aria-current="page"><span class="m-t">1. Родня животных</span><span class="m-w">Протерозой, больше миллиарда лет назад</span></a></li><li><a href="chytrid.html"><span class="m-t">2. Споры со жгутиком</span><span class="m-w">С докембрия до наших дней; надёжные ископаемые 407 млн лет</span></a></li><li><a href="hypha.html"><span class="m-t">3. Тело из нитей</span><span class="m-w">Силур и раньше; первые нити на суше 440 млн лет назад</span></a></li><li><a href="mycorrhiza.html"><span class="m-t">4. Грибы выводят растения на сушу</span><span class="m-w">Ордовик и девон, 460–400 млн лет назад</span></a></li><li><a href="prototaxites.html"><span class="m-t">5. Великан девона</span><span class="m-w">Силур и девон, 420–370 млн лет назад</span></a></li><li><a href="lichen.html"><span class="m-t">6. Лишайник: гриб с садом</span><span class="m-w">Девон и позже; древнейшие находки около 410 млн лет</span></a></li><li><a href="asco.html"><span class="m-t">7. Два ядра и мешок со спорами</span><span class="m-w">Девон и позже; первый аскомицет 400 млн лет назад</span></a></li><li><a href="rot.html"><span class="m-t">8. Кто съел каменноугольный лес</span><span class="m-w">Карбон и пермь, около 300 млн лет назад</span></a></li><li><a href="agaric.html"><span class="m-t">9. Первые шляпки</span><span class="m-w">Мел, 115 млн лет назад</span></a></li><li><a href="spike.html"><span class="m-t">10. Пир после катастрофы</span><span class="m-w">Граница мела и палеогена, 66 млн лет назад</span></a></li><li><a href="farms.html"><span class="m-t">11. Грибные фермы</span><span class="m-w">Палеоген, 60–30 млн лет назад</span></a></li><li><a href="network.html"><span class="m-t">12. Подземная сеть</span><span class="m-w">Юра, мел и до наших дней</span></a></li><li><a href="yeast.html"><span class="m-t">13. Дрожжи, пенициллин и мы</span><span class="m-w">От мела до наших дней</span></a></li></ol>
+    <div class="menu-side">
+      <p>Тринадцать глав по порядку: от одноклеточного предка до дрожжей в тесте. Каждую можно читать отдельно.</p>
+      <a href="./">Главная и древо грибов</a>
+      <a href="sources.html">Источники</a>
+      <a href="/">Сайт про растения</a>
+      <a href="/animals/">Сайт про животных</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="stage" data-model="opisto" aria-label="Объёмная модель: Одна клетка с одним жгутиком сзади. Так, по всей видимости, выглядел общий предок грибов и животных.">
+  <canvas></canvas>
+  <img class="fallback" src="img/opisto.webp" alt="Одна клетка с одним жгутиком сзади. Так, по всей видимости, выглядел общий предок грибов и животных." hidden>
+  <div class="stage-meta">
+    <p class="ch">Глава 1 из 13</p>
+    <p class="fig">1 млрд</p>
+    <p class="figsub">лет назад и раньше</p>
+  </div>
+  <div class="stage-ctl">
+    <p class="hint">Потяните, чтобы повернуть</p>
+    <button class="regrow" type="button">Вырастить заново</button>
+  </div>
+</section><section class="head band">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Протерозой, больше миллиарда лет назад</p>
+      <h1>Родня животных</h1>
+    </div>
+    <div>
+      <p class="lede">Грибы ближе к нам, чем к растениям. Их ветвь и ветвь животных растут из одной клетки, которая плавала в древнем море.</p>
+    </div>
+  </div>
+</section><article class="prose band">
+  <div class="wrap"><div class="col">
+    <p class="model-note"><b>В модели.</b> Одна клетка с одним жгутиком сзади. Так, по всей видимости, выглядел общий предок грибов и животных.</p>
+<p>Долго грибы относили к растениям: они не ходят, растут из земли и выпускают споры. Анализ генов перевернул эту картину. Грибы, животные и несколько групп одноклеточных образуют одну большую ветвь, <b>опистоконтов</b> (Opisthokonta). Название значит «задний жгутик»: у клеток этой ветви, которые умеют плавать, единственный жгутик сидит сзади и толкает клетку вперёд. Так плывёт сперматозоид человека и спора водного гриба. У растений и большинства водорослей жгутики спереди и тянут клетку за собой.</p>
+<aside class="note"><b>хитин</b><span>один и тот же материал в стенке грибной клетки и в панцире жука</span></aside>
+<p>Сходство не только в жгутике. Грибы и животные запасают сахар в виде <b>гликогена</b>, а растения в виде крахмала. Ни те ни другие не умеют фотосинтезировать и едят готовую органику. Стенки грибных клеток сделаны из <b>хитина</b>, того же вещества, из которого состоит панцирь насекомых и раков.</p>
+<p>Когда именно ветви разошлись, точно не знают. Молекулярные часы, то есть оценки по скорости накопления мутаций, дают от миллиарда до полутора миллиардов лет. Ближайшие живые родственники грибов — <b>нуклеарии</b>, мелкие амёбы с тонкими ложноножками, которые едят водоросли и бактерии. Ближайшие родственники животных — <b>хоанофлагелляты</b>, одиночные клетки с воротничком вокруг жгутика.</p>
+<aside class="note"><b>1010–890 млн лет</b><span>возраст сланцев с Ourasphaira, самой древней находки, похожей на гриб</span></aside>
+<p>Ископаемых от тех времён почти нет. В 2019 году в сланцах арктической Канады нашли микроскопические шарики и ветвящиеся нити возрастом от 1010 до 890 млн лет и назвали их <i>Ourasphaira giraldae</i>. В их стенках нашли следы хитина. Если это действительно гриб, грибы появились на полмиллиарда лет раньше, чем считалось. Но доказать, что хитин в таких древних клетках не посторонний, трудно, и часть палеонтологов сомневается.</p>
+<p>Ранние грибы жили в воде и были одноклеточными. Самые простые из ныне живущих, вроде <i>Rozella</i>, до сих пор такие: клетка без твёрдой стенки забирается внутрь другой клетки и ест её изнутри. Отсюда и начнётся всё остальное.</p>
+  </div></div>
+</article><section class="specs band" aria-labelledby="specs-h">
+  <div class="wrap">
+    <h2 id="specs-h">Кого посмотреть</h2>
+    <p class="sub">Живые родственники героев главы. Их можно найти в определителе или в лесу.</p>
+    <ul class="spec-list"><li class="spec"><h3>Nuclearia</h3><p class="ru">нуклерия</p><p>Амёба с тонкими лучами-ложноножками. Самый близкий к грибам живой организм, который сам грибом не считается.</p><dl><dt>Размер</dt><dd>около 0,02–0,05 мм</dd><dt>Где</dt><dd>пресные водоёмы, ил</dd></dl></li><li class="spec"><h3>Rozella</h3><p class="ru">розелла</p><p>Паразит внутри других грибов и водорослей. Пока ест, живёт без клеточной стенки, а для спор строит толстую оболочку.</p><dl><dt>Группа</dt><dd>криптомикоты, самая ранняя ветвь грибов</dd></dl></li><li class="spec"><h3>Ourasphaira giraldae</h3><p class="ru">урасфера</p><p>Шарики и нити из сланцев Канады. Возможный самый древний гриб, но с оговорками.</p><dl><dt>Возраст</dt><dd>1010–890 млн лет</dd><dt>Описана</dt><dd>2019</dd></dl></li></ul>
+  </div>
+</section><section class="srcs band"><div class="wrap"><h2>Откуда это известно</h2><ul><li><a href="https://en.wikipedia.org/wiki/Ourasphaira_giraldae" rel="noopener">Loron et al., 2019. Early fungi from the Proterozoic era in Arctic Canada. Nature 570</a></li></ul></div></section><nav class="pager" aria-label="Соседние главы"><a class="next solo" href="chytrid.html"><img src="img/chytrid.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 2, дальше</span><span class="t">Споры со жгутиком</span></span></a></nav>
+</main>
+<footer class="foot band">
+  <div class="wrap">
+    <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+    <div class="links"><a href="./">Главная</a><a href="sources.html">Источники</a></div>
+  </div>
+</footer>
+<script type="module" src="js/page.js"></script>
+</body>
+</html>

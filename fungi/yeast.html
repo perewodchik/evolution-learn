@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Дрожжи, пенициллин и мы · Грибница</title>
+<meta name="description" content="Некоторые грибы вернулись к жизни одной клеткой и научились бродить. С ними люди пекут хлеб, варят пиво и лечат инфекции.">
+<meta name="theme-color" content="#221812">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/f.css">
+<script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<a class="skip" href="#main">К тексту</a>
+<header class="top">
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11.5C3.5 6.5 7.3 3.5 12 3.5s8.5 3 9.5 8c-3 1.2-6.2 1.6-9.5 1.6s-6.5-.4-9.5-1.6z" fill="#ff6a45"/><circle cx="8" cy="8.2" r="1.1" fill="#efe7d8"/><circle cx="13.5" cy="6.6" r="1" fill="#efe7d8"/><circle cx="16.8" cy="9.6" r=".9" fill="#efe7d8"/><path d="M10 13.2h4l.6 7.3h-5.2z" fill="#efe7d8"/></svg><span>Грибница</span></a>
+  <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Главы</button>
+</header>
+<nav class="menu" id="menu" hidden aria-label="Главы">
+  <div class="menu-in">
+    <ol class="trail"><li><a href="opisto.html"><span class="m-t">1. Родня животных</span><span class="m-w">Протерозой, больше миллиарда лет назад</span></a></li><li><a href="chytrid.html"><span class="m-t">2. Споры со жгутиком</span><span class="m-w">С докембрия до наших дней; надёжные ископаемые 407 млн лет</span></a></li><li><a href="hypha.html"><span class="m-t">3. Тело из нитей</span><span class="m-w">Силур и раньше; первые нити на суше 440 млн лет назад</span></a></li><li><a href="mycorrhiza.html"><span class="m-t">4. Грибы выводят растения на сушу</span><span class="m-w">Ордовик и девон, 460–400 млн лет назад</span></a></li><li><a href="prototaxites.html"><span class="m-t">5. Великан девона</span><span class="m-w">Силур и девон, 420–370 млн лет назад</span></a></li><li><a href="lichen.html"><span class="m-t">6. Лишайник: гриб с садом</span><span class="m-w">Девон и позже; древнейшие находки около 410 млн лет</span></a></li><li><a href="asco.html"><span class="m-t">7. Два ядра и мешок со спорами</span><span class="m-w">Девон и позже; первый аскомицет 400 млн лет назад</span></a></li><li><a href="rot.html"><span class="m-t">8. Кто съел каменноугольный лес</span><span class="m-w">Карбон и пермь, около 300 млн лет назад</span></a></li><li><a href="agaric.html"><span class="m-t">9. Первые шляпки</span><span class="m-w">Мел, 115 млн лет назад</span></a></li><li><a href="spike.html"><span class="m-t">10. Пир после катастрофы</span><span class="m-w">Граница мела и палеогена, 66 млн лет назад</span></a></li><li><a href="farms.html"><span class="m-t">11. Грибные фермы</span><span class="m-w">Палеоген, 60–30 млн лет назад</span></a></li><li><a href="network.html"><span class="m-t">12. Подземная сеть</span><span class="m-w">Юра, мел и до наших дней</span></a></li><li><a href="yeast.html" class="cur" aria-current="page"><span class="m-t">13. Дрожжи, пенициллин и мы</span><span class="m-w">От мела до наших дней</span></a></li></ol>
+    <div class="menu-side">
+      <p>Тринадцать глав по порядку: от одноклеточного предка до дрожжей в тесте. Каждую можно читать отдельно.</p>
+      <a href="./">Главная и древо грибов</a>
+      <a href="sources.html">Источники</a>
+      <a href="/">Сайт про растения</a>
+      <a href="/animals/">Сайт про животных</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="stage" data-model="yeast" aria-label="Объёмная модель: Дрожжевые клетки в бродящем сусле. Почки на клетках растут и отделяются, вверх поднимаются пузырьки углекислого газа.">
+  <canvas></canvas>
+  <img class="fallback" src="img/yeast.webp" alt="Дрожжевые клетки в бродящем сусле. Почки на клетках растут и отделяются, вверх поднимаются пузырьки углекислого газа." hidden>
+  <div class="stage-meta">
+    <p class="ch">Глава 13 из 13</p>
+    <p class="fig">2,5 млн</p>
+    <p class="figsub">видов грибов, по оценке; описано около 155 тысяч</p>
+  </div>
+  <div class="stage-ctl">
+    <p class="hint">Потяните, чтобы повернуть</p>
+    <button class="regrow" type="button">Вырастить заново</button>
+  </div>
+</section><section class="head band">
+  <div class="wrap">
+    <div>
+      <p class="kicker">От мела до наших дней</p>
+      <h1>Дрожжи, пенициллин и мы</h1>
+    </div>
+    <div>
+      <p class="lede">Некоторые грибы вернулись к жизни одной клеткой и научились бродить. С ними люди пекут хлеб, варят пиво и лечат инфекции.</p>
+    </div>
+  </div>
+</section><article class="prose band">
+  <div class="wrap"><div class="col">
+    <p class="model-note"><b>В модели.</b> Дрожжевые клетки в бродящем сусле. Почки на клетках растут и отделяются, вверх поднимаются пузырьки углекислого газа.</p>
+<p><b>Дрожжи</b> — грибы, которые снова стали одноклеточными. Это не одна ветвь: такая жизнь возникала много раз и у аскомицетов, и у базидиомицетов. Самые известные, пекарские и пивные дрожжи <i>Saccharomyces cerevisiae</i>, размножаются почкованием: на клетке вздувается почка, растёт и отделяется. На клетке остаётся шрам, и по шрамам можно посчитать, сколько раз она делилась.</p>
+<aside class="note"><b>около 100 млн лет</b><span>назад предок пивных дрожжей удвоил геном</span></aside>
+<p>Около 100 млн лет назад у предка этих дрожжей удвоился весь геном. Лишние копии генов пошли на новое. Считается, что именно после этого дрожжи стали сбраживать сахар в спирт даже при наличии кислорода. Спирт отравляет конкурентов, и это пригодилось как раз тогда, когда цветковые растения начали давать сладкие сочные плоды.</p>
+<aside class="note"><b>9000 лет</b><span>возраст следов бродившего напитка из риса, мёда и фруктов в Цзяху, Китай</span></aside>
+<p>Люди стали пользоваться дрожжами задолго до того, как узнали о них. В Цзяху в Китае на черепках возрастом около 9000 лет нашли следы напитка из риса, мёда и фруктов, который явно бродил. Пекарские и пивные дрожжи — одомашненные породы: их геномы заметно отличаются от диких родственников, живущих на коре дуба. Из плесневых грибов в Японии вывели <i>Aspergillus oryzae</i>, на котором делают соевый соус, мисо и сакэ.</p>
+<h2>Лекарство из плесени</h2>
+<p>В 1928 году Александр Флеминг заметил, что вокруг случайно попавшей плесени пеницилла бактерии в чашке не растут. Грибы и бактерии миллионы лет воюют за одну и ту же еду, и у грибов накопился арсенал химического оружия. Пенициллин, а за ним цефалоспорины, циклоспорин для пересадки органов, статины первыми выделены из грибов.</p>
+<aside class="note"><b>около 155 000</b><span>видов грибов описано; оценки общего числа от 2 до 4 млн</span></aside>
+<p>Описано около 155 тысяч видов грибов. Оценки по анализу ДНК из почвы и воды дают около 2,5 млн видов, а некоторые и больше. Значит, известно меньше десятой части. Каждый год описывают ещё по две-три тысячи. Эволюция грибов продолжается рядом с нами: появляются новые болезни растений и животных, в том числе устойчивые к лекарствам, а грибы осваивают пластик и радиоактивные развалины Чернобыля.</p>
+  </div></div>
+</article><section class="specs band" aria-labelledby="specs-h">
+  <div class="wrap">
+    <h2 id="specs-h">Кого посмотреть</h2>
+    <p class="sub">Живые родственники героев главы. Их можно найти в определителе или в лесу.</p>
+    <ul class="spec-list"><li class="spec"><h3>Saccharomyces cerevisiae</h3><p class="ru">пекарские дрожжи</p><p>Одна клетка, почкование, брожение. Первый эукариот, чей геном полностью прочитали (1996).</p><dl><dt>Клетка</dt><dd>около 0,005 мм</dd><dt>Генов</dt><dd>около 6000</dd></dl></li><li class="spec"><h3>Penicillium rubens</h3><p class="ru">пеницилл</p><p>Сизо-зелёная плесень. Штамм Флеминга оказался именно этим видом, а не P. notatum, как думали раньше.</p><dl><dt>Открыт</dt><dd>1928</dd></dl></li><li class="spec"><h3>Aspergillus oryzae</h3><p class="ru">кодзи</p><p>Одомашненная плесень Восточной Азии. Разлагает крахмал и белки риса и сои для соуса, мисо и сакэ.</p><dl><dt>Используют</dt><dd>много веков</dd></dl></li></ul>
+  </div>
+</section><section class="srcs band"><div class="wrap"><h2>Откуда это известно</h2><ul><li><a href="https://www.nature.com/articles/42711" rel="noopener">Wolfe, Shields, 1997. Molecular evidence for an ancient duplication of the entire yeast genome. Nature 387</a></li><li><a href="https://www.pnas.org/doi/10.1073/pnas.0407921102" rel="noopener">McGovern et al., 2004. Fermented beverages of pre- and proto-historic China. PNAS 101</a></li><li><a href="https://phys.org/news/2023-10-state-world-fungi-undescribed-species.html" rel="noopener">Antonelli et al., 2023. State of the World’s Plants and Fungi 2023. Kew</a></li></ul></div></section><nav class="pager" aria-label="Соседние главы"><a class="prev" href="network.html"><img src="img/network.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 12, назад</span><span class="t">Подземная сеть</span></span></a><a class="next" href="./"><img src="img/hero.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Конец книги</span><span class="t">К древу грибов</span></span></a></nav>
+</main>
+<footer class="foot band">
+  <div class="wrap">
+    <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+    <div class="links"><a href="./">Главная</a><a href="sources.html">Источники</a></div>
+  </div>
+</footer>
+<script type="module" src="js/page.js"></script>
+</body>
+</html>

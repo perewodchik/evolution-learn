@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Пир после катастрофы · Грибница</title>
+<meta name="description" content="Когда астероид погасил солнце и леса погибли, наступило время тех, кто ест мёртвое. В тонком слое породы сразу после катастрофы почти одни грибные споры.">
+<meta name="theme-color" content="#221812">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/f.css">
+<script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<a class="skip" href="#main">К тексту</a>
+<header class="top">
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11.5C3.5 6.5 7.3 3.5 12 3.5s8.5 3 9.5 8c-3 1.2-6.2 1.6-9.5 1.6s-6.5-.4-9.5-1.6z" fill="#ff6a45"/><circle cx="8" cy="8.2" r="1.1" fill="#efe7d8"/><circle cx="13.5" cy="6.6" r="1" fill="#efe7d8"/><circle cx="16.8" cy="9.6" r=".9" fill="#efe7d8"/><path d="M10 13.2h4l.6 7.3h-5.2z" fill="#efe7d8"/></svg><span>Грибница</span></a>
+  <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Главы</button>
+</header>
+<nav class="menu" id="menu" hidden aria-label="Главы">
+  <div class="menu-in">
+    <ol class="trail"><li><a href="opisto.html"><span class="m-t">1. Родня животных</span><span class="m-w">Протерозой, больше миллиарда лет назад</span></a></li><li><a href="chytrid.html"><span class="m-t">2. Споры со жгутиком</span><span class="m-w">С докембрия до наших дней; надёжные ископаемые 407 млн лет</span></a></li><li><a href="hypha.html"><span class="m-t">3. Тело из нитей</span><span class="m-w">Силур и раньше; первые нити на суше 440 млн лет назад</span></a></li><li><a href="mycorrhiza.html"><span class="m-t">4. Грибы выводят растения на сушу</span><span class="m-w">Ордовик и девон, 460–400 млн лет назад</span></a></li><li><a href="prototaxites.html"><span class="m-t">5. Великан девона</span><span class="m-w">Силур и девон, 420–370 млн лет назад</span></a></li><li><a href="lichen.html"><span class="m-t">6. Лишайник: гриб с садом</span><span class="m-w">Девон и позже; древнейшие находки около 410 млн лет</span></a></li><li><a href="asco.html"><span class="m-t">7. Два ядра и мешок со спорами</span><span class="m-w">Девон и позже; первый аскомицет 400 млн лет назад</span></a></li><li><a href="rot.html"><span class="m-t">8. Кто съел каменноугольный лес</span><span class="m-w">Карбон и пермь, около 300 млн лет назад</span></a></li><li><a href="agaric.html"><span class="m-t">9. Первые шляпки</span><span class="m-w">Мел, 115 млн лет назад</span></a></li><li><a href="spike.html" class="cur" aria-current="page"><span class="m-t">10. Пир после катастрофы</span><span class="m-w">Граница мела и палеогена, 66 млн лет назад</span></a></li><li><a href="farms.html"><span class="m-t">11. Грибные фермы</span><span class="m-w">Палеоген, 60–30 млн лет назад</span></a></li><li><a href="network.html"><span class="m-t">12. Подземная сеть</span><span class="m-w">Юра, мел и до наших дней</span></a></li><li><a href="yeast.html"><span class="m-t">13. Дрожжи, пенициллин и мы</span><span class="m-w">От мела до наших дней</span></a></li></ol>
+    <div class="menu-side">
+      <p>Тринадцать глав по порядку: от одноклеточного предка до дрожжей в тесте. Каждую можно читать отдельно.</p>
+      <a href="./">Главная и древо грибов</a>
+      <a href="sources.html">Источники</a>
+      <a href="/">Сайт про растения</a>
+      <a href="/animals/">Сайт про животных</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="stage" data-model="spike" aria-label="Объёмная модель: Мёртвый лес после катастрофы: стволы без крон, пни, тусклое небо. Повсюду из земли и древесины поднимаются мелкие грибы, воздух полон спор.">
+  <canvas></canvas>
+  <img class="fallback" src="img/spike.webp" alt="Мёртвый лес после катастрофы: стволы без крон, пни, тусклое небо. Повсюду из земли и древесины поднимаются мелкие грибы, воздух полон спор." hidden>
+  <div class="stage-meta">
+    <p class="ch">Глава 10 из 13</p>
+    <p class="fig">66 млн</p>
+    <p class="figsub">лет назад: грибной всплеск после астероида</p>
+  </div>
+  <div class="stage-ctl">
+    <p class="hint">Потяните, чтобы повернуть</p>
+    <button class="regrow" type="button">Вырастить заново</button>
+  </div>
+</section><section class="head band">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Граница мела и палеогена, 66 млн лет назад</p>
+      <h1>Пир после катастрофы</h1>
+    </div>
+    <div>
+      <p class="lede">Когда астероид погасил солнце и леса погибли, наступило время тех, кто ест мёртвое. В тонком слое породы сразу после катастрофы почти одни грибные споры.</p>
+    </div>
+  </div>
+</section><article class="prose band">
+  <div class="wrap"><div class="col">
+    <p class="model-note"><b>В модели.</b> Мёртвый лес после катастрофы: стволы без крон, пни, тусклое небо. Повсюду из земли и древесины поднимаются мелкие грибы, воздух полон спор.</p>
+<p>Палеонтологи изучают границу мела и палеогена по пыльце и спорам: каждая порода хранит их тысячами, и по ним видно, какие растения росли вокруг. В Новой Зеландии в 2004 году нашли странный слой прямо над следами удара астероида. Пыльца растений в нём почти исчезла, а споры и нити грибов преобладали.</p>
+<aside class="note"><b>почти без пыльцы</b><span>слой над границей в Новой Зеландии: вместо пыльцы грибные споры и нити</span></aside>
+<p>Картина понятная. Пыль и сажа от удара на месяцы закрыли солнце. Растения, которым нужен свет, погибли, а с ними и всё, что ими питалось. Мёртвой древесины и листвы стало столько, сколько не было никогда. Грибы, которым свет не нужен, получили неограниченную еду. Позже, когда небо прояснилось, в тех же породах снова появляются папоротники, а потом и цветковые.</p>
+<p>Похожий «грибной всплеск» описан и на границе перми и триаса, 252 млн лет назад, при самом тяжёлом вымирании в истории. Там его оспаривают: нити, которые считали грибными, некоторые исследователи относят к водорослям. Но общий принцип вымираний остаётся: когда гибнет живое, разлагающие процветают.</p>
+<h2>Еда из мёртвого</h2>
+<p>Разложение — основная работа грибов на Земле. Вместе с бактериями они возвращают в почву и воздух углерод, азот и фосфор из мёртвых тел. Без них лесная подстилка копилась бы метрами. Некоторые разлагающие идут дальше и охотятся: вешенка, разрушая древесину, ловит и переваривает почвенных червей-нематод, получая недостающий азот.</p>
+  </div></div>
+</article><section class="specs band" aria-labelledby="specs-h">
+  <div class="wrap">
+    <h2 id="specs-h">Кого посмотреть</h2>
+    <p class="sub">Живые родственники героев главы. Их можно найти в определителе или в лесу.</p>
+    <ul class="spec-list"><li class="spec"><h3>Pleurotus ostreatus</h3><p class="ru">вешенка обыкновенная</p><p>Растёт на мёртвой древесине. Парализует нематод ядом и переваривает их, добывая азот.</p><dl><dt>Гниль</dt><dd>белая</dd></dl></li><li class="spec"><h3>Coprinus comatus</h3><p class="ru">навозник белый</p><p>После созревания шляпка растворяет сама себя в чёрную «чернильную» жидкость со спорами.</p><dl><dt>Шляпка живёт</dt><dd>1–2 дня</dd></dl></li><li class="spec"><h3>Phallus impudicus</h3><p class="ru">весёлка обыкновенная</p><p>Вырастает из «яйца» за несколько часов. Споры в зловонной слизи разносят мухи.</p><dl><dt>Рост</dt><dd>несколько мм в минуту</dd></dl></li></ul>
+  </div>
+</section><section class="srcs band"><div class="wrap"><h2>Откуда это известно</h2><ul><li><a href="https://www.sciencedaily.com/releases/2004/03/040308071720.htm" rel="noopener">Vajda, McLoughlin, 2004. Fungal proliferation at the Cretaceous-Tertiary boundary. Science 303</a></li></ul></div></section><nav class="pager" aria-label="Соседние главы"><a class="prev" href="agaric.html"><img src="img/agaric.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 9, назад</span><span class="t">Первые шляпки</span></span></a><a class="next" href="farms.html"><img src="img/farms.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 11, дальше</span><span class="t">Грибные фермы</span></span></a></nav>
+</main>
+<footer class="foot band">
+  <div class="wrap">
+    <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+    <div class="links"><a href="./">Главная</a><a href="sources.html">Источники</a></div>
+  </div>
+</footer>
+<script type="module" src="js/page.js"></script>
+</body>
+</html>

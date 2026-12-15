@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Споры со жгутиком · Грибница</title>
+<meta name="description" content="Хитридиомицеты так и остались в воде. Это единственные грибы, чьи споры до сих пор плавают со жгутиком, как у общего предка.">
+<meta name="theme-color" content="#221812">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/f.css">
+<script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<a class="skip" href="#main">К тексту</a>
+<header class="top">
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11.5C3.5 6.5 7.3 3.5 12 3.5s8.5 3 9.5 8c-3 1.2-6.2 1.6-9.5 1.6s-6.5-.4-9.5-1.6z" fill="#ff6a45"/><circle cx="8" cy="8.2" r="1.1" fill="#efe7d8"/><circle cx="13.5" cy="6.6" r="1" fill="#efe7d8"/><circle cx="16.8" cy="9.6" r=".9" fill="#efe7d8"/><path d="M10 13.2h4l.6 7.3h-5.2z" fill="#efe7d8"/></svg><span>Грибница</span></a>
+  <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Главы</button>
+</header>
+<nav class="menu" id="menu" hidden aria-label="Главы">
+  <div class="menu-in">
+    <ol class="trail"><li><a href="opisto.html"><span class="m-t">1. Родня животных</span><span class="m-w">Протерозой, больше миллиарда лет назад</span></a></li><li><a href="chytrid.html" class="cur" aria-current="page"><span class="m-t">2. Споры со жгутиком</span><span class="m-w">С докембрия до наших дней; надёжные ископаемые 407 млн лет</span></a></li><li><a href="hypha.html"><span class="m-t">3. Тело из нитей</span><span class="m-w">Силур и раньше; первые нити на суше 440 млн лет назад</span></a></li><li><a href="mycorrhiza.html"><span class="m-t">4. Грибы выводят растения на сушу</span><span class="m-w">Ордовик и девон, 460–400 млн лет назад</span></a></li><li><a href="prototaxites.html"><span class="m-t">5. Великан девона</span><span class="m-w">Силур и девон, 420–370 млн лет назад</span></a></li><li><a href="lichen.html"><span class="m-t">6. Лишайник: гриб с садом</span><span class="m-w">Девон и позже; древнейшие находки около 410 млн лет</span></a></li><li><a href="asco.html"><span class="m-t">7. Два ядра и мешок со спорами</span><span class="m-w">Девон и позже; первый аскомицет 400 млн лет назад</span></a></li><li><a href="rot.html"><span class="m-t">8. Кто съел каменноугольный лес</span><span class="m-w">Карбон и пермь, около 300 млн лет назад</span></a></li><li><a href="agaric.html"><span class="m-t">9. Первые шляпки</span><span class="m-w">Мел, 115 млн лет назад</span></a></li><li><a href="spike.html"><span class="m-t">10. Пир после катастрофы</span><span class="m-w">Граница мела и палеогена, 66 млн лет назад</span></a></li><li><a href="farms.html"><span class="m-t">11. Грибные фермы</span><span class="m-w">Палеоген, 60–30 млн лет назад</span></a></li><li><a href="network.html"><span class="m-t">12. Подземная сеть</span><span class="m-w">Юра, мел и до наших дней</span></a></li><li><a href="yeast.html"><span class="m-t">13. Дрожжи, пенициллин и мы</span><span class="m-w">От мела до наших дней</span></a></li></ol>
+    <div class="menu-side">
+      <p>Тринадцать глав по порядку: от одноклеточного предка до дрожжей в тесте. Каждую можно читать отдельно.</p>
+      <a href="./">Главная и древо грибов</a>
+      <a href="sources.html">Источники</a>
+      <a href="/">Сайт про растения</a>
+      <a href="/animals/">Сайт про животных</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="stage" data-model="chytrid" aria-label="Объёмная модель: Пыльцевое зерно в воде. На нём сидят хитриды: шарик-спорангий снаружи, тонкие нити-ризоиды внутри. Созрев, спорангий выпускает плавающие споры.">
+  <canvas></canvas>
+  <img class="fallback" src="img/chytrid.webp" alt="Пыльцевое зерно в воде. На нём сидят хитриды: шарик-спорангий снаружи, тонкие нити-ризоиды внутри. Созрев, спорангий выпускает плавающие споры." hidden>
+  <div class="stage-meta">
+    <p class="ch">Глава 2 из 13</p>
+    <p class="fig">407 млн</p>
+    <p class="figsub">лет назад: хитриды в камне Райни</p>
+  </div>
+  <div class="stage-ctl">
+    <p class="hint">Потяните, чтобы повернуть</p>
+    <button class="regrow" type="button">Вырастить заново</button>
+  </div>
+</section><section class="head band">
+  <div class="wrap">
+    <div>
+      <p class="kicker">С докембрия до наших дней; надёжные ископаемые 407 млн лет</p>
+      <h1>Споры со жгутиком</h1>
+    </div>
+    <div>
+      <p class="lede">Хитридиомицеты так и остались в воде. Это единственные грибы, чьи споры до сих пор плавают со жгутиком, как у общего предка.</p>
+    </div>
+  </div>
+</section><article class="prose band">
+  <div class="wrap"><div class="col">
+    <p class="model-note"><b>В модели.</b> Пыльцевое зерно в воде. На нём сидят хитриды: шарик-спорангий снаружи, тонкие нити-ризоиды внутри. Созрев, спорангий выпускает плавающие споры.</p>
+<p>Большинство грибов давно потеряли жгутик. Хитридиомицеты (Chytridiomycota) его сохранили: их споры, <b>зооспоры</b>, плывут, загребая одним задним жгутиком. Плыть они могут недолго, несколько часов, и только в плёнке воды. Найдя пыльцевое зерно, кусочек листа или водоросль, спора оседает и прорастает.</p>
+<p>Тело хитрида — один шарик, <b>спорангий</b>, на поверхности пищи. Внутрь пищи он запускает тонкие ветвящиеся нити, <b>ризоиды</b>. Ризоиды выделяют ферменты, которые разлагают пищу прямо в ней, а потом всасывают готовые сахара и аминокислоты. Это главный приём всех грибов: переварить еду снаружи и впитать результат. Животные делают то же самое, только у себя в кишечнике.</p>
+<aside class="note"><b>около 1000</b><span>описанных видов хитридиомицетов</span></aside>
+<p>Хитриды живут в прудах, лужах, почве, морских осадках. Анаэробные родственники хитридов живут в рубце коров и овец и помогают им переваривать траву: без кислорода они разрывают волокна, с которыми не справляются бактерии.</p>
+<h2>Гриб, который убивает лягушек</h2>
+<p>Один хитрид прославился плохо. <i>Batrachochytrium dendrobatidis</i> селится в коже лягушек, жаб и саламандр, а кожа у амфибий нужна для дыхания и водного баланса. Болезнь, хитридиомикоз, разнеслась по миру с торговлей животными. По обзору 2019 года, она сократила численность не меньше 501 вида амфибий, а 90 видов, вероятно, исчезли совсем.</p>
+<aside class="note"><b>501 вид</b><span>амфибий пострадал от хитридиомикоза, около 90 исчезли</span></aside>
+<p>Самые надёжные древние хитриды найдены в <b>камне Райни</b> в Шотландии, окаменевшем горячем источнике возрастом около 407 млн лет. Кремнезём законсервировал его вместе с растениями, водорослями и грибами так тонко, что под микроскопом видны отдельные клетки. Там хитриды сидят на спорах растений и водорослях, точь-в-точь как сегодня.</p>
+  </div></div>
+</article><section class="specs band" aria-labelledby="specs-h">
+  <div class="wrap">
+    <h2 id="specs-h">Кого посмотреть</h2>
+    <p class="sub">Живые родственники героев главы. Их можно найти в определителе или в лесу.</p>
+    <ul class="spec-list"><li class="spec"><h3>Batrachochytrium dendrobatidis</h3><p class="ru">возбудитель хитридиомикоза</p><p>Живёт в коже амфибий. Одна из самых разрушительных болезней диких животных из известных.</p><dl><dt>Пострадало</dt><dd>не меньше 501 вида</dd><dt>Родина</dt><dd>вероятно, Восточная Азия</dd></dl></li><li class="spec"><h3>Synchytrium endobioticum</h3><p class="ru">рак картофеля</p><p>Вызывает тёмные наросты на клубнях. В большинстве стран это карантинный организм: споры живут в почве десятилетиями.</p><dl><dt>Хозяин</dt><dd>картофель</dd></dl></li><li class="spec"><h3>Neocallimastix</h3><p class="ru">неокалимастикс</p><p>Живёт в рубце коров без кислорода и расщепляет волокна травы. Хозяин без него переваривал бы корм хуже.</p><dl><dt>Где</dt><dd>пищеварительный тракт жвачных</dd></dl></li></ul>
+  </div>
+</section><section class="srcs band"><div class="wrap"><h2>Откуда это известно</h2><ul><li><a href="https://www.science.org/doi/10.1126/science.aav0379" rel="noopener">Scheele et al., 2019. Amphibian fungal panzootic causes catastrophic and ongoing loss of biodiversity. Science 363</a></li></ul></div></section><nav class="pager" aria-label="Соседние главы"><a class="prev" href="opisto.html"><img src="img/opisto.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 1, назад</span><span class="t">Родня животных</span></span></a><a class="next" href="hypha.html"><img src="img/hypha.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 3, дальше</span><span class="t">Тело из нитей</span></span></a></nav>
+</main>
+<footer class="foot band">
+  <div class="wrap">
+    <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+    <div class="links"><a href="./">Главная</a><a href="sources.html">Источники</a></div>
+  </div>
+</footer>
+<script type="module" src="js/page.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Тело из нитей · Грибница</title>
+<meta name="description" content="Главное изобретение грибов — гифа, тонкая нить, которая растёт кончиком. Из таких нитей сплетено всё грибное тело.">
+<meta name="theme-color" content="#221812">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/f.css">
+<script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<a class="skip" href="#main">К тексту</a>
+<header class="top">
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11.5C3.5 6.5 7.3 3.5 12 3.5s8.5 3 9.5 8c-3 1.2-6.2 1.6-9.5 1.6s-6.5-.4-9.5-1.6z" fill="#ff6a45"/><circle cx="8" cy="8.2" r="1.1" fill="#efe7d8"/><circle cx="13.5" cy="6.6" r="1" fill="#efe7d8"/><circle cx="16.8" cy="9.6" r=".9" fill="#efe7d8"/><path d="M10 13.2h4l.6 7.3h-5.2z" fill="#efe7d8"/></svg><span>Грибница</span></a>
+  <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Главы</button>
+</header>
+<nav class="menu" id="menu" hidden aria-label="Главы">
+  <div class="menu-in">
+    <ol class="trail"><li><a href="opisto.html"><span class="m-t">1. Родня животных</span><span class="m-w">Протерозой, больше миллиарда лет назад</span></a></li><li><a href="chytrid.html"><span class="m-t">2. Споры со жгутиком</span><span class="m-w">С докембрия до наших дней; надёжные ископаемые 407 млн лет</span></a></li><li><a href="hypha.html" class="cur" aria-current="page"><span class="m-t">3. Тело из нитей</span><span class="m-w">Силур и раньше; первые нити на суше 440 млн лет назад</span></a></li><li><a href="mycorrhiza.html"><span class="m-t">4. Грибы выводят растения на сушу</span><span class="m-w">Ордовик и девон, 460–400 млн лет назад</span></a></li><li><a href="prototaxites.html"><span class="m-t">5. Великан девона</span><span class="m-w">Силур и девон, 420–370 млн лет назад</span></a></li><li><a href="lichen.html"><span class="m-t">6. Лишайник: гриб с садом</span><span class="m-w">Девон и позже; древнейшие находки около 410 млн лет</span></a></li><li><a href="asco.html"><span class="m-t">7. Два ядра и мешок со спорами</span><span class="m-w">Девон и позже; первый аскомицет 400 млн лет назад</span></a></li><li><a href="rot.html"><span class="m-t">8. Кто съел каменноугольный лес</span><span class="m-w">Карбон и пермь, около 300 млн лет назад</span></a></li><li><a href="agaric.html"><span class="m-t">9. Первые шляпки</span><span class="m-w">Мел, 115 млн лет назад</span></a></li><li><a href="spike.html"><span class="m-t">10. Пир после катастрофы</span><span class="m-w">Граница мела и палеогена, 66 млн лет назад</span></a></li><li><a href="farms.html"><span class="m-t">11. Грибные фермы</span><span class="m-w">Палеоген, 60–30 млн лет назад</span></a></li><li><a href="network.html"><span class="m-t">12. Подземная сеть</span><span class="m-w">Юра, мел и до наших дней</span></a></li><li><a href="yeast.html"><span class="m-t">13. Дрожжи, пенициллин и мы</span><span class="m-w">От мела до наших дней</span></a></li></ol>
+    <div class="menu-side">
+      <p>Тринадцать глав по порядку: от одноклеточного предка до дрожжей в тесте. Каждую можно читать отдельно.</p>
+      <a href="./">Главная и древо грибов</a>
+      <a href="sources.html">Источники</a>
+      <a href="/">Сайт про растения</a>
+      <a href="/animals/">Сайт про животных</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="stage" data-model="mucor" aria-label="Объёмная модель: Кусок хлеба. По нему расползается белая грибница мукора, потом поднимаются ножки со спорангиями, которые чернеют, когда созревают споры.">
+  <canvas></canvas>
+  <img class="fallback" src="img/hypha.webp" alt="Кусок хлеба. По нему расползается белая грибница мукора, потом поднимаются ножки со спорангиями, которые чернеют, когда созревают споры." hidden>
+  <div class="stage-meta">
+    <p class="ch">Глава 3 из 13</p>
+    <p class="fig">440 млн</p>
+    <p class="figsub">лет назад: грибные нити на суше</p>
+  </div>
+  <div class="stage-ctl">
+    <p class="hint">Потяните, чтобы повернуть</p>
+    <button class="regrow" type="button">Вырастить заново</button>
+  </div>
+</section><section class="head band">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Силур и раньше; первые нити на суше 440 млн лет назад</p>
+      <h1>Тело из нитей</h1>
+    </div>
+    <div>
+      <p class="lede">Главное изобретение грибов — гифа, тонкая нить, которая растёт кончиком. Из таких нитей сплетено всё грибное тело.</p>
+    </div>
+  </div>
+</section><article class="prose band">
+  <div class="wrap"><div class="col">
+    <p class="model-note"><b>В модели.</b> Кусок хлеба. По нему расползается белая грибница мукора, потом поднимаются ножки со спорангиями, которые чернеют, когда созревают споры.</p>
+<p>Клетка хитрида сидит на одном месте и съедает то, до чего дотянется. Следующие ветви грибов нашли выход: тело стало нитью. <b>Гифа</b> — трубка толщиной в несколько тысячных миллиметра, которая растёт только кончиком. Кончик пробивает дорогу через почву или древесину, за ним тянется трубка с цитоплазмой. Нить ветвится, ветви снова ветвятся, и получается <b>мицелий</b>, грибница.</p>
+<p>Такое тело почти всё состоит из поверхности. Каждый участок нити касается пищи, выделяет ферменты и всасывает. Если еда кончилась, гриб не стоит на месте, а тянет нити дальше, к новой. Перекачивая цитоплазму, мицелий может перемещать вещества на метры.</p>
+<aside class="note"><b>440 млн лет</b><span>возраст тортотубуса, нитей, сплетённых в тяжи</span></aside>
+<p>Самые старые нити, похожие на грибные, нашли в отложениях силура: <i>Tortotubus</i> жил около 440 млн лет назад. Его нити сплетались в тяжи, как у современных грибов, которые ползут по почве. Растений на суше тогда почти не было, только мхоподобные плёнки. Грибы, видимо, вышли на сушу одновременно с ними или даже раньше.</p>
+<h2>Плесень на хлебе</h2>
+<p>Хорошо знакомый пример нитяного гриба — <b>мукор</b> и его родня, белая и серая плесень на хлебе и фруктах. Их нити почти без перегородок: одна длинная клетка со множеством ядер. Через сутки-двое из грибницы поднимаются ножки с чёрными шариками-спорангиями, в каждом тысячи спор. Когда две совместимые нити встречаются, они сливаются и образуют толстостенную <b>зигоспору</b>, которая может годами ждать хороших условий.</p>
+<aside class="note"><b>до 2,5 м</b><span>на столько метров выстреливает спорангий гриба Pilobolus</span></aside>
+<p>Среди мукоровых есть стрелок. <i>Pilobolus</i> растёт на навозе травоядных. Его ножка с линзой на верхушке поворачивается к свету и выстреливает спорангий на два с лишним метра, с ускорением порядка 20 000 g. Спорангий прилипает к траве, корова съедает траву, и гриб снова оказывается в навозе.</p>
+  </div></div>
+</article><section class="specs band" aria-labelledby="specs-h">
+  <div class="wrap">
+    <h2 id="specs-h">Кого посмотреть</h2>
+    <p class="sub">Живые родственники героев главы. Их можно найти в определителе или в лесу.</p>
+    <ul class="spec-list"><li class="spec"><h3>Mucor</h3><p class="ru">мукор, белая плесень</p><p>Пушистая белая плесень на хлебе и в почве. Нити без перегородок, спорангии сначала белые, потом тёмные.</p><dl><dt>Растёт</dt><dd>за 1–2 дня</dd><dt>Где</dt><dd>почва, хлеб, фрукты</dd></dl></li><li class="spec"><h3>Rhizopus stolonifer</h3><p class="ru">ризопус, хлебная плесень</p><p>Тянет по поверхности «усы»-столоны и цепляется к хлебу пучками ризоидов. Его родственника используют, чтобы делать индонезийский темпе.</p><dl><dt>Споры</dt><dd>чёрные</dd></dl></li><li class="spec"><h3>Pilobolus</h3><p class="ru">пилоболус</p><p>Гриб-стрелок с навоза. Целится по свету и бросает спорангий так, чтобы он попал на траву.</p><dl><dt>Дальность</dt><dd>до 2,5 м</dd><dt>Ускорение</dt><dd>порядка 20 000 g</dd></dl></li></ul>
+  </div>
+</section><section class="srcs band"><div class="wrap"><h2>Откуда это известно</h2><ul><li><a href="https://en.wikipedia.org/wiki/Tortotubus" rel="noopener">Smith, 2016. Cord-forming Palaeozoic fungi in terrestrial assemblages. Botanical Journal of the Linnean Society 180</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2528943" rel="noopener">Yafetto et al., 2008. The fastest flights in nature: high-speed spore discharge mechanisms among fungi. PLoS ONE 3</a></li></ul></div></section><nav class="pager" aria-label="Соседние главы"><a class="prev" href="chytrid.html"><img src="img/chytrid.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 2, назад</span><span class="t">Споры со жгутиком</span></span></a><a class="next" href="mycorrhiza.html"><img src="img/mycorrhiza.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 4, дальше</span><span class="t">Грибы выводят растения на сушу</span></span></a></nav>
+</main>
+<footer class="foot band">
+  <div class="wrap">
+    <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+    <div class="links"><a href="./">Главная</a><a href="sources.html">Источники</a></div>
+  </div>
+</footer>
+<script type="module" src="js/page.js"></script>
+</body>
+</html>

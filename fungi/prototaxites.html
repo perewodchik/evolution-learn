@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Великан девона · Грибница</title>
+<meta name="description" content="Над первыми растениями высотой по щиколотку стояли столбы до восьми метров. Полтора века учёные спорят, что это было.">
+<meta name="theme-color" content="#221812">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/f.css">
+<script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<a class="skip" href="#main">К тексту</a>
+<header class="top">
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 11.5C3.5 6.5 7.3 3.5 12 3.5s8.5 3 9.5 8c-3 1.2-6.2 1.6-9.5 1.6s-6.5-.4-9.5-1.6z" fill="#ff6a45"/><circle cx="8" cy="8.2" r="1.1" fill="#efe7d8"/><circle cx="13.5" cy="6.6" r="1" fill="#efe7d8"/><circle cx="16.8" cy="9.6" r=".9" fill="#efe7d8"/><path d="M10 13.2h4l.6 7.3h-5.2z" fill="#efe7d8"/></svg><span>Грибница</span></a>
+  <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Главы</button>
+</header>
+<nav class="menu" id="menu" hidden aria-label="Главы">
+  <div class="menu-in">
+    <ol class="trail"><li><a href="opisto.html"><span class="m-t">1. Родня животных</span><span class="m-w">Протерозой, больше миллиарда лет назад</span></a></li><li><a href="chytrid.html"><span class="m-t">2. Споры со жгутиком</span><span class="m-w">С докембрия до наших дней; надёжные ископаемые 407 млн лет</span></a></li><li><a href="hypha.html"><span class="m-t">3. Тело из нитей</span><span class="m-w">Силур и раньше; первые нити на суше 440 млн лет назад</span></a></li><li><a href="mycorrhiza.html"><span class="m-t">4. Грибы выводят растения на сушу</span><span class="m-w">Ордовик и девон, 460–400 млн лет назад</span></a></li><li><a href="prototaxites.html" class="cur" aria-current="page"><span class="m-t">5. Великан девона</span><span class="m-w">Силур и девон, 420–370 млн лет назад</span></a></li><li><a href="lichen.html"><span class="m-t">6. Лишайник: гриб с садом</span><span class="m-w">Девон и позже; древнейшие находки около 410 млн лет</span></a></li><li><a href="asco.html"><span class="m-t">7. Два ядра и мешок со спорами</span><span class="m-w">Девон и позже; первый аскомицет 400 млн лет назад</span></a></li><li><a href="rot.html"><span class="m-t">8. Кто съел каменноугольный лес</span><span class="m-w">Карбон и пермь, около 300 млн лет назад</span></a></li><li><a href="agaric.html"><span class="m-t">9. Первые шляпки</span><span class="m-w">Мел, 115 млн лет назад</span></a></li><li><a href="spike.html"><span class="m-t">10. Пир после катастрофы</span><span class="m-w">Граница мела и палеогена, 66 млн лет назад</span></a></li><li><a href="farms.html"><span class="m-t">11. Грибные фермы</span><span class="m-w">Палеоген, 60–30 млн лет назад</span></a></li><li><a href="network.html"><span class="m-t">12. Подземная сеть</span><span class="m-w">Юра, мел и до наших дней</span></a></li><li><a href="yeast.html"><span class="m-t">13. Дрожжи, пенициллин и мы</span><span class="m-w">От мела до наших дней</span></a></li></ol>
+    <div class="menu-side">
+      <p>Тринадцать глав по порядку: от одноклеточного предка до дрожжей в тесте. Каждую можно читать отдельно.</p>
+      <a href="./">Главная и древо грибов</a>
+      <a href="sources.html">Источники</a>
+      <a href="/">Сайт про растения</a>
+      <a href="/animals/">Сайт про животных</a>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="stage" data-model="prototaxites" aria-label="Объёмная модель: Девонская равнина, низкие кустики первых растений и стволы прототаксита. Человек рядом только для масштаба: люди появятся через 400 млн лет.">
+  <canvas></canvas>
+  <img class="fallback" src="img/prototaxites.webp" alt="Девонская равнина, низкие кустики первых растений и стволы прототаксита. Человек рядом только для масштаба: люди появятся через 400 млн лет." hidden>
+  <div class="stage-meta">
+    <p class="ch">Глава 5 из 13</p>
+    <p class="fig">8 м</p>
+    <p class="figsub">высота прототаксита, когда деревьев ещё не было</p>
+  </div>
+  <div class="stage-ctl">
+    <p class="hint">Потяните, чтобы повернуть</p>
+    <button class="regrow" type="button">Вырастить заново</button>
+  </div>
+</section><section class="head band">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Силур и девон, 420–370 млн лет назад</p>
+      <h1>Великан девона</h1>
+    </div>
+    <div>
+      <p class="lede">Над первыми растениями высотой по щиколотку стояли столбы до восьми метров. Полтора века учёные спорят, что это было.</p>
+    </div>
+  </div>
+</section><article class="prose band">
+  <div class="wrap"><div class="col">
+    <p class="model-note"><b>В модели.</b> Девонская равнина, низкие кустики первых растений и стволы прототаксита. Человек рядом только для масштаба: люди появятся через 400 млн лет.</p>
+<p>В 1859 году канадский геолог Джон Доусон описал окаменевшие стволы и решил, что это древние хвойные. Он назвал их <i>Prototaxites</i>, «первый тис». Под микроскопом оказалось, что стволы сложены не из клеток древесины, а из переплетения тонких трубок, как грибное тело. Крупнейшие находки достигают метра в диаметре и восьми метров в длину. Для сравнения: самые высокие растения той поры едва доставали до колена.</p>
+<aside class="note"><b>около 1 м</b><span>диаметр крупнейших стволов прототаксита</span></aside>
+<p>В XX веке победила грибная версия: изотопы углерода показывали, что прототаксит не фотосинтезировал, а питался готовой органикой, а трубки разного диаметра напоминали гифы. Его рисовали гигантским грибом, иногда вместе с водорослями, то есть чем-то вроде лишайника.</p>
+<h2>Новая загадка</h2>
+<p>В 2026 году группа учёных из Эдинбурга изучила прототакситов из камня Райни, где сохранилась даже химия клеток. Их строение и химический состав оказались не похожи ни на один известный гриб, ни ископаемый, ни живой, хотя настоящие грибы из той же породы сохранили свои обычные химические следы. Авторы считают, что прототаксит может быть отдельной вымершей ветвью сложных организмов. Вопрос открыт, и мы оставили великана в этой истории, потому что полтора века его считали грибом.</p>
+<aside class="note"><b>2026</b><span>исследование, по которому прототаксит может быть вовсе не грибом</span></aside>
+<p>Что бы это ни было, прототаксит вымер, когда появились настоящие деревья. К концу девона леса археоптериса затенили равнины, и столбы исчезли.</p>
+  </div></div>
+</article><section class="specs band" aria-labelledby="specs-h">
+  <div class="wrap">
+    <h2 id="specs-h">Кого посмотреть</h2>
+    <p class="sub">Живые родственники героев главы. Их можно найти в определителе или в лесу.</p>
+    <ul class="spec-list"><li class="spec"><h3>Prototaxites loganii</h3><p class="ru">прототаксит</p><p>Окаменевшие стволы из переплетённых трубок. Находки в Канаде, США, Европе, Саудовской Аравии.</p><dl><dt>Высота</dt><dd>до 8 м</dd><dt>Жил</dt><dd>420–370 млн лет назад</dd></dl></li><li class="spec"><h3>Камень Райни</h3><p class="ru">Шотландия</p><p>Окаменевший горячий источник с целой экосистемой: растения, грибы, водоросли, членистоногие. Главный источник знаний о грибах девона.</p><dl><dt>Возраст</dt><dd>около 407 млн лет</dd></dl></li></ul>
+  </div>
+</section><section class="srcs band"><div class="wrap"><h2>Откуда это известно</h2><ul><li><a href="https://www.smithsonianmag.com/smart-news/this-mysterious-407-million-year-old-fossil-may-represent-a-previously-unknown-branch-of-life-180988052/" rel="noopener">Loron et al., 2026. Prototaxites fossils are structurally and chemically distinct from extinct and extant Fungi. Science Advances</a></li><li><a href="https://en.wikipedia.org/wiki/Prototaxites" rel="noopener">Boyce et al., 2007. Devonian landscape heterogeneity recorded by a giant fungus. Geology 35</a></li></ul></div></section><nav class="pager" aria-label="Соседние главы"><a class="prev" href="mycorrhiza.html"><img src="img/mycorrhiza.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 4, назад</span><span class="t">Грибы выводят растения на сушу</span></span></a><a class="next" href="lichen.html"><img src="img/lichen.webp" alt="" loading="lazy" width="120" height="80"><span><span class="dir">Глава 6, дальше</span><span class="t">Лишайник: гриб с садом</span></span></a></nav>
+</main>
+<footer class="foot band">
+  <div class="wrap">
+    <nav class="site-switch" data-site-switch aria-label="Сайты"><a href="/">Растения</a><a href="/fungi/" aria-current="page">Грибы</a><a href="/animals/">Животные</a></nav>
+    <div class="links"><a href="./">Главная</a><a href="sources.html">Источники</a></div>
+  </div>
+</footer>
+<script type="module" src="js/page.js"></script>
+</body>
+</html>
