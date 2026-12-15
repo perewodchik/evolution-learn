@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ветви животных: как разветвлялось древо животных за 800 миллионов лет</title>
-<meta name="description" content="Карта главных ветвей животных на шкале времени: от губок и гребневиков до птиц и млекопитающих, с фото, датами и пятью великими вымираниями.">
+<title>Ветви животных: как появились и менялись животные</title>
+<meta name="description" content="Тринадцать глав об эволюции животных по порядку: от первой колонии клеток до динозавров, птиц и великих вымираний. С фото окаменелостей и анимациями, а потом древо со статьями по веткам.">
 <meta name="theme-color" content="#f3f4f1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111315" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,54 +17,28 @@
 <header class="top"></header>
 <main class="wrap">
   <section class="hero">
-    <h1>Как ветвились животные</h1>
-    <p class="lead">За 800 миллионов лет одна ветвь одноклеточных разошлась на губок, медуз, червей, насекомых, моллюсков, рыб и нас. Здесь главные развилки этой истории нарисованы как схема метро на шкале времени.</p>
+    <h1>Как появились и менялись животные</h1>
+    <p class="lead">Тринадцать глав по порядку: от одной клетки с воротничком до птиц и зверей. В каждой одна большая идея, настоящие окаменелости и, где это помогает, анимация. Читать можно подряд, по главе за раз.</p>
   </section>
 
-  <section id="tree" aria-labelledby="tree-h">
-    <h2 id="tree-h">Древо</h2>
-    <p class="measure muted">Время идёт слева направо, к сегодняшнему дню. Кружок на развилке это общий предок двух ветвей, на него можно нажать. Наведите на ветвь, чтобы увидеть её путь от корня.</p>
-    <div class="figure"><div class="treebox" id="treebox"></div></div>
-    <ul class="legend" aria-label="Обозначения">
-      <li><svg viewBox="0 0 34 14" aria-hidden="true"><line x1="2" x2="26" y1="7" y2="7" stroke="#1d5fd1" stroke-width="4" stroke-linecap="round"/><circle cx="26" cy="7" r="4" fill="var(--bg)" stroke="#1d5fd1" stroke-width="2.6"/></svg>живёт сейчас</li>
-      <li><svg viewBox="0 0 34 14" aria-hidden="true"><line x1="2" x2="26" y1="7" y2="7" stroke="#7a48cc" stroke-width="3" stroke-linecap="round"/><line x1="26" x2="26" y1="1" y2="13" stroke="#7a48cc" stroke-width="3" stroke-linecap="round"/></svg>вымерла †</li>
-      <li><svg viewBox="0 0 34 14" aria-hidden="true"><line x1="17" x2="17" y1="0" y2="14" stroke="var(--ext)" stroke-width="1.4" stroke-dasharray="2 4"/></svg>великое вымирание</li>
-      <li><svg viewBox="0 0 34 14" aria-hidden="true"><rect x="0" y="2" width="11" height="10" fill="#7fa056"/><rect x="11" y="2" width="11" height="10" fill="#009270"/><rect x="22" y="2" width="12" height="10" fill="#b3e1b6"/></svg>геологические периоды</li>
-    </ul>
-    <p class="measure muted" style="margin-top:14px;font-size:15px">Шкала неравномерная: древняя часть, где ветви расходились чаще всего, растянута. Даты развилок приблизительные, по молекулярным часам и окаменелостям.</p>
+  <section aria-labelledby="ch-h">
+    <h2 id="ch-h" class="vh">Главы</h2>
+    <ol class="chlist" id="chlist"></ol>
   </section>
 
-  <section id="lines" aria-labelledby="lines-h">
-    <h2 id="lines-h">Главные ветви</h2>
-    <p class="measure">Пятнадцать развилок, с которых удобно начинать. Цвет такой же, как у линии на древе.</p>
-    <ul class="lines" id="lines-list"></ul>
-  </section>
-
-  <section aria-labelledby="w-h">
-    <h2 id="w-h">Свидетели развилок</h2>
-    <p class="measure">Окаменелости, по которым видно, как выглядели животные рядом с важными развилками.</p>
-    <div class="strip" id="strip"></div>
-  </section>
-
-  <section aria-labelledby="ext-h">
-    <h2 id="ext-h">Пять великих вымираний</h2>
-    <p class="measure">Пять раз за последние полмиллиарда лет вымирала большая часть видов. После каждого раза выжившие ветви разрастались на освободившемся месте.</p>
-    <ul class="ext-list" id="ext-list"></ul>
-  </section>
-
-  <section aria-labelledby="how-h">
-    <h2 id="how-h">Как читать и что будет дальше</h2>
-    <ol class="howto">
-      <li>Каждая линия это ветвь животных. Где линия раздваивается, жил общий предок двух групп.</li>
-      <li>Порядок сверху вниз ничего не значит, его можно поменять на любой развилке. Важно только, где ветви сходятся.</li>
-      <li>Длина линии показывает время, а не сложность: губка прошла ровно столько же лет эволюции, сколько человек.</li>
-      <li>Сайт сделан так, чтобы древо можно было растить. На страницах веток пунктиром отмечены группы, которые будут нарисованы позже: пауки, жуки, приматы и другие.</li>
-    </ol>
+  <section class="totree" aria-labelledby="tree-h">
+    <div>
+      <h2 id="tree-h">Древо со статьями по веткам</h2>
+      <p class="measure">Когда главы прочитаны, удобно посмотреть на всё сразу. На древе 74 ветви, от губок до птиц, на шкале времени и с пятью великими вымираниями. У каждой ветви своя статья: когда отделилась, что на ней появилось и кто на ней живёт.</p>
+      <p><a class="btn" href="tree.html">Открыть древо</a></p>
+      <p class="muted" style="margin-top:22px">Или сразу к ветви:</p>
+      <ul class="chips" id="chips"></ul>
+    </div>
   </section>
 </main>
 <footer class="wrap">
   <p>Ветви животных из серии сайтов об эволюции: <a href="/">растения</a>, <a href="/fungi/">грибы</a> и животные. Фото с Викисклада, авторы и лицензии на каждой странице и в <a href="sources.html">источниках</a>.</p>
 </footer>
-<script type="module" src="js/home.js"></script>
+<script type="module" src="js/index.js"></script>
 </body>
 </html>

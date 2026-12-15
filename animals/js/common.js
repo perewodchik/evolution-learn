@@ -9,6 +9,7 @@ export function path(id) {
   return out;
 }
 export const branchUrl = id => `branch.html?b=${encodeURIComponent(id)}`;
+export const chapterUrl = id => `chapter.html?c=${encodeURIComponent(id)}`;
 
 const BASE = 'https://upload.wikimedia.org/wikipedia/commons';
 const enc = s => encodeURIComponent(s).replace(/%2C/g, ',');
@@ -46,8 +47,8 @@ export function topbar(active = 'home') {
       <a href="./" aria-current="page">Животные</a>
     </nav>
     <nav class="local" aria-label="Разделы">
-      <a href="./#tree"${active === 'tree' ? ' aria-current="page"' : ''}>Древо</a>
-      <a href="./#lines">Главные ветви</a>
+      <a href="./"${active === 'home' ? ' aria-current="page"' : active === 'chapter' ? ' aria-current="true"' : ''}>Главы</a>
+      <a href="tree.html"${active === 'tree' ? ' aria-current="page"' : active === 'branch' ? ' aria-current="true"' : ''}>Древо</a>
       <a href="sources.html"${active === 'sources' ? ' aria-current="page"' : ''}>Источники</a>
     </nav>`;
   // The fungi site is built separately; until it is online the link stays as plain text.

@@ -42,3 +42,30 @@ tiktaalik | Tiktaalik roseae (fish to amphibian transitional fossil) (Fram Forma
 archaeopteryx | Archaeopteryx lithographica (Berlin specimen).jpg | 1888 | H. Raab (User: Vesta) | CC BY-SA 3.0
 haikouichthys | Haikouichthys NT.jpg | 567 | Nobu Tamura | CC BY-SA 3.0
 kimberella | Kimberella quadrata fossil.JPG | 3264 | Eduard Solà Vázquez (Esv) | CC BY 3.0
+anomalocaris | Anomalocaris canadensis fossil 1.jpg | 1367 | Ghedoghedo | CC BY-SA 3.0
+opabinia | Opabinia smithsonian.JPG | 1378 | Jstuby at English Wikipedia | Public domain
+hallucigenia | HallucigeniaSparsa-ROM-June11-10.jpg | 2303 | Captmondo | CC BY-SA 3.0
+burgess | WalcottQuarry080509.jpg | 3000 | Mark A. Wilson (Wilson44691) | Public domain
+charnia | Charnia.JPG | 969 | Smith609 at English Wikipedia | CC BY 2.5
+spriggina | Spriggina floundersi (TMP 1993.140.0010), Royal Tyrrell Museum, Drumheller, Alberta, 2025-07-13.jpg | 4080 | Chris Woodrich | CC BY-SA 4.0
+nematocyst | Nematocyst1.jpg | 1347 | David D. Brand (Dbrand at English Wikipedia) | Public domain
+molt | Cicada Molting.jpg | 1600 | Brian1442 | Public domain
+eurypterid | Eurypterus remipes 001.jpg | 1830 | H. Zell | CC BY-SA 3.0
+nautilus | Nautilus-JB-01.jpg | 1920 | J. Baecker | Public domain
+sectioned_nautilus | NautilusCutawayLogarithmicSpiral.jpg | 2240 | Chris 73 / Wikimedia Commons | CC BY-SA 3.0
+lungfish | Neoceratodus forsteri, 2014-09-19.JPG | 2418 | Mitch Ames | CC BY-SA 4.0
+acanthostega | Acanthostega gunnari enclosed.JPG | 1356 | Ghedoghedo | CC BY-SA 3.0
+eusthenopteron | Eusthenopteron foordi (fossil fish) (Upper Devonian; Gaspe Peninsula, Quebec, Canada) 1 (34371180310).jpg | 3851 | James St. John | CC BY 2.0
+dimetrodon | Dimetrodon Royal Tyrrell Museum.jpg | 4032 | Cherrysweetdeal | CC BY 2.0
+feathered_dino | Sinosauropteryx prima slab.jpg | 897 | James St. John | CC BY 2.0
+platypus | Platypus BrokenRiver QLD Australia.jpg | 1981 | Peter Scheunis | CC BY 1.0
+kpg | K-T-boundary.JPG | 2274 | Eurico Zimbres | CC BY-SA 3.0
+lamprey_mouth | Lamprey mouth.jpg | 2970 | U.S. Environmental Protection Agency (Great Lakes Image Collection) | Public domain
+planarian | Dugesia subtentaculata 1.jpg | 978 | Eduard Solà | CC BY-SA 3.0
+eye_scallop | Les yeux du pétoncle noir (Mimachlamys varia) (Ifremer 00664-77622 - 35198).jpg | 8256 | Olivier Dugornay (Ifremer) | CC BY 4.0
+amphioxus_anatomy | Branchiostoma lanceolatum.jpg | 1024 | Hans Hillewaert | CC BY-SA 4.0
+sponge_spicules | Spicules of sponge (SEM).JPG | 1280 | Berezovska | CC BY-SA 4.0
+jelly_polyp | Aurelia Strobila.jpg | 1024 | Circa24 | CC BY-SA 3.0
+sharks_teeth | BC-095-Great-White-Jaw-r2-Lo.jpg | 2298 | Bone Clones | CC BY-SA 3.0
+trilobite_eye | Trilobites Schizochroal Eye.JPG | 2048 | Tomleetaiwan | Public domain
+turtle_hatch | Cagle's map turtle (Graptemys caglei) hatching.jpg | 2513 | Mokele | CC BY 3.0

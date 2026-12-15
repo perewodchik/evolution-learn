@@ -1,15 +1,16 @@
 import { NODES, LINES, SOURCES } from './data.js';
-import { topbar, BY_ID, kids, path, branchUrl, photoUrl, srcset, credit, filePage, esc, photo } from './common.js';
+import { topbar, chapterUrl, BY_ID, kids, path, branchUrl, photoUrl, srcset, credit, filePage, esc, photo } from './common.js';
 import { drawTree } from './tree.js';
+import { CHAPTERS } from './chapters.js';
 
-topbar();
+topbar('branch');
 const main = document.getElementById('main');
 const id = new URLSearchParams(location.search).get('b');
 const n = BY_ID[id];
 
 if (!n) {
   document.title = 'Ветвь не найдена · Ветви животных';
-  main.innerHTML = `<section class="hero"><h1>Такой ветви нет</h1><p class="lead">Возможно, ссылка устарела. <a href="./">Открыть всё древо</a></p></section>`;
+  main.innerHTML = `<section class="hero"><h1>Такой ветви нет</h1><p class="lead">Возможно, ссылка устарела. <a href="tree.html">Открыть всё древо</a></p></section>`;
 } else {
   render();
 }
@@ -43,9 +44,10 @@ function render() {
   else if (n.n) facts.push(['Видов сейчас', n.n]);
   if (n.first) facts.push(['Первые находки', n.first]);
   const ph = (n.ph || []).filter(k => photo(k));
+  const inCh = CHAPTERS.filter(c => c.branches.includes(n.id));
 
   const head = `<header class="bhead${ph.length ? '' : ' nophoto'}">
-    <div><div class="bar"></div><h1>${esc(n.ru)}${n.end ? ' †' : ''}</h1><p class="lat">${esc(n.lat)}</p><p class="lead">${esc(n.lead)}</p>
+    <div><div class="bar"></div><h1>${esc(n.ru)}${n.end ? ' †' : ''}</h1><p class="lat">${esc(n.lat)}</p><p class="lead">${esc(n.lead)}</p>${inCh.length ? `<p class="inch">Подробнее в ${inCh.length > 1 ? 'главах' : 'главе'} ${inCh.map(c => `<a href="${chapterUrl(c.id)}">«${esc(c.title)}»</a>`).join(', ')}</p>` : ''}
     <dl class="facts">${facts.map(([a, b, c]) => `<div><dt>${a}</dt><dd${c ? ` class="${c}"` : ''}>${esc(b)}</dd></div>`).join('')}</dl></div>
     ${ph.length ? fig(ph[0], 'hero') : ''}
   </header>`;

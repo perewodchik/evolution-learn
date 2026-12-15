@@ -300,5 +300,194 @@ export const PHOTOS = {
   "w": 3264,
   "author": "Eduard Solà Vázquez (Esv)",
   "lic": "CC BY 3.0"
+ },
+ "anomalocaris": {
+  "file": "Anomalocaris_canadensis_fossil_1.jpg",
+  "path": "4/4f",
+  "w": 1367,
+  "author": "Ghedoghedo",
+  "lic": "CC BY-SA 3.0"
+ },
+ "opabinia": {
+  "file": "Opabinia_smithsonian.JPG",
+  "path": "5/50",
+  "w": 1378,
+  "author": "Jstuby at English Wikipedia",
+  "lic": "Public domain"
+ },
+ "hallucigenia": {
+  "file": "HallucigeniaSparsa-ROM-June11-10.jpg",
+  "path": "2/2e",
+  "w": 2303,
+  "author": "Captmondo",
+  "lic": "CC BY-SA 3.0"
+ },
+ "burgess": {
+  "file": "WalcottQuarry080509.jpg",
+  "path": "f/f7",
+  "w": 3000,
+  "author": "Mark A. Wilson (Wilson44691)",
+  "lic": "Public domain"
+ },
+ "charnia": {
+  "file": "Charnia.JPG",
+  "path": "f/fd",
+  "w": 969,
+  "author": "Smith609 at English Wikipedia",
+  "lic": "CC BY 2.5"
+ },
+ "spriggina": {
+  "file": "Spriggina_floundersi_(TMP_1993.140.0010),_Royal_Tyrrell_Museum,_Drumheller,_Alberta,_2025-07-13.jpg",
+  "path": "8/8e",
+  "w": 4080,
+  "author": "Chris Woodrich",
+  "lic": "CC BY-SA 4.0"
+ },
+ "nematocyst": {
+  "file": "Nematocyst1.jpg",
+  "path": "7/79",
+  "w": 1347,
+  "author": "David D. Brand (Dbrand at English Wikipedia)",
+  "lic": "Public domain"
+ },
+ "molt": {
+  "file": "Cicada_Molting.jpg",
+  "path": "e/eb",
+  "w": 1600,
+  "author": "Brian1442",
+  "lic": "Public domain"
+ },
+ "eurypterid": {
+  "file": "Eurypterus_remipes_001.jpg",
+  "path": "b/ba",
+  "w": 1830,
+  "author": "H. Zell",
+  "lic": "CC BY-SA 3.0"
+ },
+ "nautilus": {
+  "file": "Nautilus-JB-01.jpg",
+  "path": "a/ad",
+  "w": 1920,
+  "author": "J. Baecker",
+  "lic": "Public domain"
+ },
+ "sectioned_nautilus": {
+  "file": "NautilusCutawayLogarithmicSpiral.jpg",
+  "path": "0/08",
+  "w": 2240,
+  "author": "Chris 73 / Wikimedia Commons",
+  "lic": "CC BY-SA 3.0"
+ },
+ "lungfish": {
+  "file": "Neoceratodus_forsteri,_2014-09-19.JPG",
+  "path": "1/1f",
+  "w": 2418,
+  "author": "Mitch Ames",
+  "lic": "CC BY-SA 4.0"
+ },
+ "acanthostega": {
+  "file": "Acanthostega_gunnari_enclosed.JPG",
+  "path": "b/b9",
+  "w": 1356,
+  "author": "Ghedoghedo",
+  "lic": "CC BY-SA 3.0"
+ },
+ "eusthenopteron": {
+  "file": "Eusthenopteron_foordi_(fossil_fish)_(Upper_Devonian;_Gaspe_Peninsula,_Quebec,_Canada)_1_(34371180310).jpg",
+  "path": "d/dc",
+  "w": 3851,
+  "author": "James St. John",
+  "lic": "CC BY 2.0"
+ },
+ "dimetrodon": {
+  "file": "Dimetrodon_Royal_Tyrrell_Museum.jpg",
+  "path": "6/60",
+  "w": 4032,
+  "author": "Cherrysweetdeal",
+  "lic": "CC BY 2.0"
+ },
+ "feathered_dino": {
+  "file": "Sinosauropteryx_prima_slab.jpg",
+  "path": "a/a2",
+  "w": 897,
+  "author": "James St. John",
+  "lic": "CC BY 2.0"
+ },
+ "platypus": {
+  "file": "Platypus_BrokenRiver_QLD_Australia.jpg",
+  "path": "f/f2",
+  "w": 1981,
+  "author": "Peter Scheunis",
+  "lic": "CC BY 1.0"
+ },
+ "kpg": {
+  "file": "K-T-boundary.JPG",
+  "path": "d/d6",
+  "w": 2274,
+  "author": "Eurico Zimbres",
+  "lic": "CC BY-SA 3.0"
+ },
+ "lamprey_mouth": {
+  "file": "Lamprey_mouth.jpg",
+  "path": "5/59",
+  "w": 2970,
+  "author": "U.S. Environmental Protection Agency (Great Lakes Image Collection)",
+  "lic": "Public domain"
+ },
+ "planarian": {
+  "file": "Dugesia_subtentaculata_1.jpg",
+  "path": "a/ac",
+  "w": 978,
+  "author": "Eduard Solà",
+  "lic": "CC BY-SA 3.0"
+ },
+ "eye_scallop": {
+  "file": "Les_yeux_du_pétoncle_noir_(Mimachlamys_varia)_(Ifremer_00664-77622_-_35198).jpg",
+  "path": "d/d1",
+  "w": 8256,
+  "author": "Olivier Dugornay (Ifremer)",
+  "lic": "CC BY 4.0"
+ },
+ "amphioxus_anatomy": {
+  "file": "Branchiostoma_lanceolatum.jpg",
+  "path": "4/47",
+  "w": 1024,
+  "author": "Hans Hillewaert",
+  "lic": "CC BY-SA 4.0"
+ },
+ "sponge_spicules": {
+  "file": "Spicules_of_sponge_(SEM).JPG",
+  "path": "b/ba",
+  "w": 1280,
+  "author": "Berezovska",
+  "lic": "CC BY-SA 4.0"
+ },
+ "jelly_polyp": {
+  "file": "Aurelia_Strobila.jpg",
+  "path": "6/6d",
+  "w": 1024,
+  "author": "Circa24",
+  "lic": "CC BY-SA 3.0"
+ },
+ "sharks_teeth": {
+  "file": "BC-095-Great-White-Jaw-r2-Lo.jpg",
+  "path": "d/d9",
+  "w": 2298,
+  "author": "Bone Clones",
+  "lic": "CC BY-SA 3.0"
+ },
+ "trilobite_eye": {
+  "file": "Trilobites_Schizochroal_Eye.JPG",
+  "path": "0/08",
+  "w": 2048,
+  "author": "Tomleetaiwan",
+  "lic": "Public domain"
+ },
+ "turtle_hatch": {
+  "file": "Cagle's_map_turtle_(Graptemys_caglei)_hatching.jpg",
+  "path": "e/e9",
+  "w": 2513,
+  "author": "Mokele",
+  "lic": "CC BY 3.0"
  }
 };
