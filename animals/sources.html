@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Источники и фото · Ветви животных</title>
+<meta name="description" content="Научные статьи, на которых построено древо животных, и авторы фотографий с Викисклада.">
+<meta name="theme-color" content="#f3f4f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111315" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/v.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M4 22H11M11 22V8H24M11 15H20M11 22H24' fill='none' stroke='%231d5fd1' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top"></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Источники и фото</h1>
+    <p class="lead">Древо собрано по обзорным статьям о родстве животных. Даты развилок приблизительные: молекулярные часы и окаменелости часто расходятся на десятки миллионов лет.</p>
+  </section>
+  <section aria-labelledby="t-h">
+    <h2 id="t-h">Что спорно</h2>
+    <ul class="howto">
+      <li>Кто отделился первым, гребневики или губки. Здесь первыми нарисованы гребневики, по работе 2023 года о порядке генов на хромосомах.</li>
+      <li>Где место бескишечных турбеллярий: у основания двусторонних или рядом с иглокожими.</li>
+      <li>Дата появления первых животных: от 800 до 650 миллионов лет назад в разных оценках.</li>
+      <li>Ракообразные нарисованы одной линией, хотя насекомые выросли из их середины.</li>
+    </ul>
+  </section>
+  <section aria-labelledby="s-h">
+    <h2 id="s-h">Статьи и справочники</h2>
+    <ol class="src" id="src"></ol>
+  </section>
+  <section aria-labelledby="p-h">
+    <h2 id="p-h">Фотографии</h2>
+    <p class="measure">Все фото загружаются с Викисклада. Нажмите на подпись, чтобы открыть страницу файла с полной лицензией.</p>
+    <ul class="credits" id="credits"></ul>
+  </section>
+</main>
+<footer class="wrap"><p><a href="./">Вернуться к древу</a></p></footer>
+<script type="module">
+import { SOURCES, NODES } from './js/data.js';
+import { PHOTOS } from './js/photos.js';
+import { topbar, filePage, esc, branchUrl } from './js/common.js';
+topbar('sources');
+document.getElementById('src').innerHTML = Object.values(SOURCES).sort((a, b) => a.localeCompare(b)).map(s => `<li>${esc(s)}</li>`).join('');
+document.getElementById('credits').innerHTML = Object.entries(PHOTOS).map(([k, p]) => {
+  const n = NODES.find(x => (x.ph || []).includes(k));
+  return `<li>${n ? `<a href="${branchUrl(n.id)}">${esc(n.ru)}</a>: ` : ''}<a href="${filePage(k)}">${esc(p.file.replace(/_/g, ' '))}</a>. ${esc(p.author)}, ${esc(p.lic)}</li>`;
+}).join('');
+</script>
+</body>
+</html>

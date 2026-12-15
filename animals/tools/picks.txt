@@ -1,0 +1,44 @@
+# key | file (exact Commons name) | width | author | license
+dickinsonia | Dickinsonia costata Ediacara.JPG | 3455 | Ghedoghedo | CC BY-SA 3.0
+ctenophora | Mnemiopsis leidyi.jpg | 990 | Parveson | Public domain
+placozoa | Trichoplax adhaerens photograph.png | 1307 | Bernd Schierwater (Eitel et al. 2013, PLoS ONE) | CC BY 4.0
+porifera | Barrel sponge (Xestospongia testudinaria).jpg | 3032 | Albert Kok | CC BY-SA 3.0
+choano | Sphaeroeca-colony.jpg | 600 | Dhzanette | Public domain
+anthozoa | Amphiprion perideraion (Pink anemonefish) in Heteractis magnifica (Magnificent sea anemone).jpg | 1500 | Nick Hobgood | CC BY-SA 3.0
+medusozoa | Purple-striped jelly.jpg | 1000 | Julia Sumangil | CC BY-SA 4.0
+xenacoela | Symsagittifera roscoffensis (Ver de Roscoff) Porzh Karn (29) 03-05-2020 (1).jpg | 4000 | Benjamin Guichard | CC BY-SA 4.0
+nematoda | Adult Caenorhabditis elegans.jpg | 6424 | Zeynep F. Altun (WormAtlas) | CC BY-SA 2.5
+tardigrada | Adult tardigrade.jpg | 432 | Goldstein lab - tardigrades | CC BY-SA 2.0
+trilobita | ElrathiakingiUtahWheelerCambrian.jpg | 2892 | Mark A. Wilson (Wilson44691) | Public domain
+chelicerata | Phidippus audax male.jpg | 1280 | Opoterser | CC BY-SA 3.0
+myriapoda | Scolopendra cingulata - D7-08-2283.JPG | 1024 | Eran Finkle | CC BY-SA 3.0
+crustacea | Odontodactylus scyllarus Réunion.jpg | 5290 | Cédric Péneau | CC BY-SA 4.0
+insecta | CrocothemisErythraeaMale.jpg | 2598 | ejatgc | Public domain
+platyhelminthes | Pseudobiceros bedfordi.jpg | 1024 | Richard Ling | CC BY-SA 2.0
+annelida | Christmas Tree Worm.jpg | 1024 | Richard Ling | CC BY-SA 2.0
+gastropoda | Chromodoris africana.jpg | 2028 | Chad Ordelheide | CC BY-SA 3.0
+bivalvia | Large Giant Clam (Tridacna maxima) (6059116842).jpg | 4416 | Bernard DUPONT | CC BY-SA 2.0
+cephalopoda | Pulpo común (Octopus vulgaris), Parque natural de la Arrábida, Portugal, 2020-07-21, DD 46.jpg | 4843 | Diego Delso | CC BY-SA 4.0
+ammonoidea | Asteroceras sp., Early Early Jurassic, Frodingham Ironstone Formation, Scunthorpe, England - Houston Museum of Natural Science - DSC01894.JPG | 4320 | Daderot | CC0
+echinodermata | Red-knobbed.starfish.arp.jpg | 1800 | Adrian Pingstone | Public domain
+hemichordata | Saccoglossus kowalevskii 162559812.jpg | 1438 | Zihao Wang | CC BY 4.0
+cephalochordata | Branchiostoma lanceolatum.jpg | 1024 | Hans Hillewaert | CC BY-SA 4.0
+tunicata | Sea Squirts (Polycarpa aurata) (8470388307).jpg | 2486 | Bernard DUPONT | CC BY-SA 2.0
+cyclostomata | Petromyzon marinus.002 - Aquarium Finisterrae.JPG | 1280 | Fernando Losada Rodríguez | CC BY-SA 4.0
+placodermi | Dunkleosteus terelli - placoderm fish skull - Smithsonian Museum of Natural History - 2012-05-17.jpg | 2500 | Tim Evanson | CC BY-SA 2.0
+chondrichthyes | Guadalupe Island Great White Shark Underwater.jpg | 4641 | Sharkcrew | CC BY-SA 4.0
+actinopterygii | Synchiropus splendidus 2 Luc Viatour.jpg | 3098 | Luc Viatour | CC BY-SA 3.0
+sarcopterygii | Latimeria Paris.jpg | 1024 | sybarite48 | CC BY 2.0
+amphibia | Red eyed tree frog edit2.jpg | 2293 | Carey James Balboa (Careyjamesbalboa) | Public domain
+mammalia | Bengal tiger (Panthera tigris tigris) female 3.jpg | 5100 | Charles J. Sharp | CC BY-SA 4.0
+lepidosauria | Panther chameleon (Furcifer pardalis) male Nosy Be.jpg | 4355 | Charles J. Sharp | CC BY-SA 4.0
+testudines | Total internal reflection of Chelonia mydas.jpg | 2000 | Brocken Inaglory | CC BY-SA 4.0
+crocodylia | Cocodrilo del Nilo (Crocodylus niloticus), reserva natural Masái Mara, Kenia, 2024-05-20, DD 70.jpg | 8688 | Diego Delso | CC BY-SA 4.0
+pterosauria | Pterodactylus sp., Late Jurassic, Solnhofen Lithographic Limestone, Eichstatt-Wintershof Quarry, Solnhofen, Germany - Houston Museum of Natural Science - DSC01997.JPG | 4320 | Daderot | CC0
+dinosauria | Tyrannosaurus Rex skeleton is on display in the Dinosaurs hall at the Smithsonian's National Museum of Natural History in Washington, D.C..jpg | 2500 | John Gibbons, Smithsonian (Flickr: USDAgov) | CC BY 2.0
+aves | Common Kingfisher, Alcedo atthis, Eisvogel.jpg | 2177 | Sonja Pauen (Flickr; EXIF names Roland van Stokkom) | CC BY 2.0
+marrella | Marrella from Burgess Shale Fossils.jpg | 566 | Ryan Somma | CC BY 2.0
+tiktaalik | Tiktaalik roseae (fish to amphibian transitional fossil) (Fram Formation, Upper Devonian; Ellesmere Island, Arctic Canada) 1 (49755118288).jpg | 2834 | James St. John | CC BY 2.0
+archaeopteryx | Archaeopteryx lithographica (Berlin specimen).jpg | 1888 | H. Raab (User: Vesta) | CC BY-SA 3.0
+haikouichthys | Haikouichthys NT.jpg | 567 | Nobu Tamura | CC BY-SA 3.0
+kimberella | Kimberella quadrata fossil.JPG | 3264 | Eduard Solà Vázquez (Esv) | CC BY 3.0
