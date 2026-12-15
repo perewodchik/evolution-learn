@@ -82,34 +82,42 @@ main section:first-child { border-top: 0; }
 
 /* svg tree */
 svg.tree { display: block; max-width: none; overflow: visible; font-family: var(--sans); }
-.tree .pl { font-size: 11px; fill: #1b1b1b; text-anchor: middle; }
-.tree .ax { font-size: 12px; fill: var(--muted); text-anchor: middle; }
-.tree .ax.start { text-anchor: start; }
-.tree .grid { stroke: var(--rule); stroke-width: 1; }
-.tree .ext line { stroke: var(--ext); stroke-width: 1.2; stroke-dasharray: 2 4; opacity: 0.7; }
+svg.tree text { font-size: 14px; }
+.tree .pl { font-size: 11px; font-weight: 600; fill: #1b1b1b; text-anchor: middle; }
+.tree .ax { font-size: 12px; fill: var(--muted); text-anchor: middle; font-variant-numeric: tabular-nums; }
+.tree .ax.start, .tree .ax.unit { text-anchor: start; }
+.tree .grid { stroke: var(--rule); stroke-width: 1; opacity: 0.7; }
+.tree .ext line { stroke: var(--ext); stroke-width: 1.2; stroke-dasharray: 1 5; stroke-linecap: round; opacity: 0.55; }
 .tree .ext text { font-size: 11px; fill: var(--ext); text-anchor: middle; }
-.tree .ln { stroke: var(--c); stroke-width: 4; stroke-linecap: round; }
+.tree .ln { fill: none; stroke: var(--c); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.tree .stem .ln { stroke-width: 3; opacity: 0.75; }
 .tree .gone .ln { stroke-width: 3; }
 .tree .later .ln { stroke-width: 2; stroke-dasharray: 4 5; opacity: 0.75; }
 .tree .cap { stroke: var(--c); stroke-width: 3; stroke-linecap: round; }
 .tree .st { fill: var(--bg); stroke: var(--c); stroke-width: 2.6; }
+.tree .tipdot { fill: var(--c); stroke: var(--bg); stroke-width: 2; }
 .tree .hit { fill: transparent; }
 .tree .row rect { fill: transparent; }
 .tree .row:hover rect, .tree .row:focus-visible rect { fill: var(--bg2); }
 .tree a:focus { outline: none; }
 .tree a:focus-visible .st { stroke-width: 4; }
 .tree .lb { fill: var(--ink); font-size: inherit; }
+.tree .lb.up[text-anchor] { text-anchor: start; }
+.tree .lb.up { text-anchor: end; font-weight: 500; paint-order: stroke; stroke: var(--bg); stroke-width: 5px; stroke-linejoin: round; }
+.tree .row:hover .lb.up { stroke: var(--bg2); }
+.tree .plate { fill: var(--bg); opacity: 0.88; }
+.tree .row:hover .plate { fill: var(--bg2); opacity: 1; }
 .tree .gone .lb { fill: var(--muted); }
 .tree .lb.soon { fill: var(--muted); font-style: italic; }
 .tree .nl { fill: var(--muted); font-size: 12.5px; text-anchor: end; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
+.tree .ax.unit { paint-order: stroke; stroke: var(--bg); stroke-width: 4px; }
 .tree .stop:hover .st { fill: var(--c); }
-.tree .focus .ln { stroke-width: 6; }
+.tree .focus .ln { stroke-width: 6; opacity: 1; }
 .tree .focus .lb, .tree .focus .nl { font-weight: 600; fill: var(--ink); }
 .tree .seg { transition: opacity 0.15s; }
 .tree.hl .seg { opacity: 0.22; }
 .tree.hl .seg.on { opacity: 1; }
-svg.tree text { font-size: 14px; }
-@media (max-width: 619px) { svg.tree text.lb { font-size: 13px; } }
+@media (max-width: 619px) { svg.tree text.lb { font-size: 13.5px; } }
 
 /* main lines list */
 .lines { list-style: none; padding: 0; margin: 10px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 4px 40px; }
