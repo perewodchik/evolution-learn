@@ -243,3 +243,30 @@ body.menu-open { overflow: hidden; }
   .hero-text { align-self: center; padding-top: 24px; padding-bottom: 80px; max-width: 44%; }
   .hero h1 { font-size: clamp(40px, 5vw, 72px); }
 }
+
+/* ------------------------------------------------ articles */
+.art-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr)); gap: 0 clamp(20px, 3vw, 44px); }
+.art-grid a { display: grid; grid-template-columns: minmax(0, 200px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 20px; text-decoration: none; padding: 20px 0; border-top: 1px solid var(--rule); }
+.art-grid img { grid-row: 1 / 4; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--soil2); }
+.art-grid .n { font-size: 14px; color: var(--red); }
+.art-grid .t { font-family: var(--display); font-size: clamp(19px, 1.8vw, 23px); line-height: 1.15; margin-top: 4px; }
+.art-grid .w { font-size: 15px; color: var(--muted); margin-top: 8px; line-height: 1.45; }
+.art-grid a:hover .t { color: var(--red); }
+.art-grid.three { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
+.art-grid.three a { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+.art-grid.three img { grid-row: auto; aspect-ratio: 3 / 2; margin-bottom: 12px; }
+@media (max-width: 520px) {
+  .art-grid a { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+  .art-grid img { grid-row: auto; aspect-ratio: 3 / 2; margin-bottom: 12px; }
+}
+.sec-h p a { color: var(--ink); }
+
+.art-photo { background: var(--soil); padding: clamp(16px, 2.4vw, 32px) var(--gut) clamp(12px, 1.6vw, 20px); }
+.art-photo figure { margin: 0 auto; max-width: 1240px; }
+.art-photo img { width: 100%; height: min(72vh, 720px, 75vw); object-fit: contain; margin: 0 auto; }
+.art-photo.tall img { height: min(80vh, 760px, 130vw); }
+.art-photo .credit { font-size: 12px; line-height: 1.4; color: var(--bone-muted); margin-top: 8px; }
+.art-photo .credit a { color: inherit; text-underline-offset: 2px; }
+.see-ch { margin-top: 2em !important; padding-top: 14px; border-top: 1px solid var(--rule); font-size: 15px; color: var(--muted); }
+.see-ch a { color: var(--ink); }
+.more-art { border-top: 1px solid var(--rule); }

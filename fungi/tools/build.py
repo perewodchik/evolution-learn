@@ -14,6 +14,7 @@ ROOT = os.path.dirname(HERE)  # fungi/
 sys.path.insert(0, HERE)
 from content import CHAPTERS  # noqa: E402
 from photos import PHOTOS  # noqa: E402
+from articles import ARTICLES  # noqa: E402
 from urllib.parse import quote  # noqa: E402
 
 SITES = [  # same order and paths as /shared/sites.js
@@ -54,6 +55,7 @@ def menu_html(cur):
     <div class="menu-side">
       <p>Тринадцать глав по порядку: от одноклеточного предка до дрожжей в тесте. Каждую можно читать отдельно.</p>
       <a href="./">Главная и древо грибов</a>
+      <a href="articles.html">Статьи: как грибы общаются и управляют другими</a>
       <a href="sources.html">Источники</a>
       <a href="/">Сайт про растения</a>
       <a href="/animals/">Сайт про животных</a>
@@ -91,7 +93,7 @@ def page(title, desc, body, cur=None, home=False):
 <footer class="foot band">
   <div class="wrap">
     <nav class="site-switch" data-site-switch aria-label="Сайты">{switch_html()}</nav>
-    <div class="links"><a href="./">Главная</a><a href="sources.html">Источники</a></div>
+    <div class="links"><a href="./">Главная</a><a href="articles.html">Статьи</a><a href="sources.html">Источники</a></div>
   </div>
 </footer>
 <script type="module" src="js/page.js"></script>
@@ -204,6 +206,73 @@ def chapter(i, ch):
     return page(ch['title'], strip(ch['lede']), body, cur=ch['id'])
 
 
+# ------------------------------------------------------------------ articles
+def commons_src(path, name, width, w):
+    q = quote(name)
+    return f'{COMMONS}/{path}/{q}' if width <= w else f'{COMMONS}/thumb/{path}/{q}/{w}px-{q}'
+
+
+def art_thumb(a):
+    name, path, author, lic, width, alt, shape = a['photo']
+    return (f'<img src="{commons_src(path, name, width, 500)}" alt="" loading="lazy" decoding="async" width="500" height="333">')
+
+
+def art_cards(items, cls='art-grid'):
+    li = ''.join(f'<li><a href="{a["id"]}.html">{art_thumb(a)}<span class="n">{E(a["topic"])}</span>'
+                 f'<span class="t">{E(a["title"])}</span><span class="w">{strip(a["lede"]).split(". ")[0].rstrip(".")}.</span></a></li>'
+                 for a in items)
+    return f'<ul class="{cls}">{li}</ul>'
+
+
+def article(i, a):
+    name, path, author, lic, width, alt, shape = a['photo']
+    q = quote(name)
+    sizes = [500, 960, 1280]
+    srcset = ', '.join(f'{commons_src(path, name, width, w)} {min(w, width)}w' for w in sizes if w <= width or w == sizes[0])
+    big = 960 if shape == 'tall' else 1280
+    photo = f'''<section class="art-photo {shape}" aria-label="Фотография">
+  <figure>
+    <img src="{commons_src(path, name, width, big)}" srcset="{srcset}" sizes="(min-width: 1240px) 1200px, 100vw" alt="{E(alt)}" decoding="async">
+    <figcaption class="credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:{q}" rel="noopener">{E(author)}, {E(lic)}</a></figcaption>
+  </figure>
+</section>'''
+    head = f'''<section class="head band">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Статья {i + 1} из {len(ARTICLES)} · {E(a['topic'])}</p>
+      <h1>{E(a['title'])}</h1>
+    </div>
+    <div>
+      <p class="lede">{a['lede']}</p>
+    </div>
+  </div>
+</section>'''
+    cid, ctitle = a['chapter']
+    n = next(k for k, c in enumerate(CHAPTERS, 1) if c['id'] == cid)
+    prose = f'''<article class="prose band">
+  <div class="wrap"><div class="col">
+{body_html(a['body'])}
+    <p class="see-ch">Связанная глава: <a href="{cid}.html">{n}. {E(ctitle)}</a></p>
+  </div></div>
+</article>'''
+    others = [b for b in ARTICLES if b['id'] != a['id']]
+    more = f'''<section class="more-art band" aria-labelledby="more-h">
+  <div class="wrap">
+    <div class="sec-h"><h2 id="more-h">Другие статьи</h2><p><a href="articles.html">Все статьи</a></p></div>
+    {art_cards(others, 'art-grid three')}
+  </div>
+</section>'''
+    body = head + photo + prose + sources_html(a) + more
+    return page(a['title'], strip(a['lede']), body)
+
+
+def articles_page():
+    body = f'''<section class="head band"><div class="wrap"><div><p class="kicker">{len(ARTICLES)} статьи</p><h1>Как грибы общаются и управляют другими</h1></div>
+<div><p class="lede">Отдельные истории в стороне от главной линии эволюции: про грибы, которые водят муравьёв, накачивают цикад веществами, рисуют ложные цветы и, возможно, переговариваются импульсами.</p></div></div></section>
+<section class="band art-index"><div class="wrap">{art_cards(ARTICLES)}</div></section>'''
+    return page('Статьи', 'Статьи о том, как грибы общаются и управляют насекомыми и растениями.', body)
+
+
 # ------------------------------------------------------------------ home
 def tree_svg(sx=1.0, width=720, cls='wide'):
     ch = {c['id']: (i + 1, c) for i, c in enumerate(CHAPTERS)}
@@ -296,6 +365,12 @@ def home():
     <ol class="chap-grid">{cards}</ol>
   </div>
 </section>
+<section class="band" aria-labelledby="art-h">
+  <div class="wrap">
+    <div class="sec-h"><h2 id="art-h">Статьи</h2><p>Как грибы общаются, обманывают и управляют насекомыми и растениями. <a href="articles.html">Все статьи</a></p></div>
+    {art_cards(ARTICLES)}
+  </div>
+</section>
 <section class="kingdoms band" aria-labelledby="k-h">
   <div class="wrap">
     <div class="sec-h"><h2 id="k-h">Три летописи жизни</h2><p>Грибы, растения и животные рассказаны на трёх отдельных сайтах. Переключиться можно в шапке любой страницы.</p></div>
@@ -317,6 +392,8 @@ def sources_page():
     body = f'''<section class="head band"><div class="wrap"><div><h1>Источники</h1></div>
 <div><p class="lede">Научные статьи и обзоры, на которых держатся главы. Где учёные спорят, это сказано в тексте главы.</p></div></div></section>
 <section class="src-page band"><div class="wrap">{''.join(blocks)}
+{''.join(f'<h2><a href="{a["id"]}.html">Статья: {E(a["title"])}</a></h2><ul>' + ''.join(f'<li><a href="{E(u)}" rel="noopener">{t}</a></li>' for t, u in a['sources']) + '</ul>' for a in ARTICLES)}
+<h2>Фотографии</h2><p>Фотографии взяты с Wikimedia Commons. Автор и лицензия указаны под каждой фотографией, там же ссылка на её страницу.</p>
 <h2>Объёмные модели</h2><p>Модели нарисованы для этого сайта и упрощены: они показывают устройство, а не точный облик.</p></div></section>'''
     return page('Источники', 'Список источников для сайта об эволюции грибов.', body)
 
@@ -329,7 +406,10 @@ def main():
     for i, ch in enumerate(CHAPTERS):
         w(f'{ch["id"]}.html', chapter(i, ch))
     w('sources.html', sources_page())
-    print('built', len(CHAPTERS) + 2, 'pages')
+    for i, a in enumerate(ARTICLES):
+        w(f'{a["id"]}.html', article(i, a))
+    w('articles.html', articles_page())
+    print('built', len(CHAPTERS) + 3 + len(ARTICLES), 'pages')
 
 
 if __name__ == '__main__':
