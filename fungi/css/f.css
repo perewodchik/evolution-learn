@@ -123,7 +123,8 @@ body.menu-open { overflow: hidden; }
 .specs .sub { color: var(--bone-muted); margin: 0 0 24px; max-width: 60ch; }
 .spec-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 0 clamp(20px, 3vw, 44px); }
 .spec { padding: 20px 0 24px; border-top: 1px solid #4a3b30; }
-.spec .ph { aspect-ratio: 4 / 3; background: #3a2c22; margin-bottom: 14px; overflow: hidden; }
+.spec .ph-wrap { margin: 0 0 14px; }
+.spec .ph { aspect-ratio: 4 / 3; background: #3a2c22; overflow: hidden; }
 .spec .ph img { width: 100%; height: 100%; object-fit: cover; }
 .spec h3 { font-family: var(--body); font-weight: 600; font-size: 21px; line-height: 1.25; font-style: italic; }
 .spec .ru { margin: 2px 0 10px; color: var(--bone-muted); font-size: 15px; }
@@ -131,7 +132,8 @@ body.menu-open { overflow: hidden; }
 .spec dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 14px; font-size: 14px; }
 .spec dt { color: var(--bone-muted); }
 .spec dd { margin: 0; }
-.spec .credit { font-size: 12px; color: var(--bone-muted); margin-top: 6px; }
+.spec .credit { font-size: 12px; line-height: 1.4; color: var(--bone-muted); margin-top: 6px; }
+.spec .credit a { color: inherit; text-underline-offset: 2px; }
 
 /* ------------------------------------------------ sources line */
 .srcs { font-size: 14px; color: var(--muted); }

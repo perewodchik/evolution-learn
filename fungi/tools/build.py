@@ -13,6 +13,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)  # fungi/
 sys.path.insert(0, HERE)
 from content import CHAPTERS  # noqa: E402
+from photos import PHOTOS  # noqa: E402
+from urllib.parse import quote  # noqa: E402
 
 SITES = [  # same order and paths as /shared/sites.js
     ('plants', '/', 'Растения'),
@@ -110,11 +112,30 @@ def body_html(items):
     return '\n'.join(out)
 
 
+COMMONS = 'https://upload.wikimedia.org/wikipedia/commons'
+
+
+def photo_html(latin, ru):
+    key = re.sub(r'<[^>]+>', '', latin).strip()
+    if key not in PHOTOS:
+        return ''
+    name, path, author, lic, width = PHOTOS[key]
+    q = quote(name)
+
+    def src(w):
+        return f'{COMMONS}/{path}/{q}' if width <= w else f'{COMMONS}/thumb/{path}/{q}/{w}px-{q}'
+    return (f'<figure class="ph-wrap"><div class="ph"><img src="{src(500)}" '
+            f'srcset="{src(500)} 500w, {src(960)} 960w" sizes="(min-width: 900px) 30vw, 92vw" '
+            f'alt="{E(ru)}" loading="lazy" decoding="async" width="500" height="375"></div>'
+            f'<figcaption class="credit">Фото: <a href="https://commons.wikimedia.org/wiki/File:{q}" rel="noopener">'
+            f'{E(author)}, {E(lic)}</a></figcaption></figure>')
+
+
 def specs_html(ch):
     rows = []
     for latin, ru, text, facts in ch['specs']:
         dl = ''.join(f'<dt>{E(k)}</dt><dd>{E(v)}</dd>' for k, v in facts)
-        rows.append(f'<li class="spec"><h3>{latin}</h3><p class="ru">{E(ru)}</p><p>{text}</p><dl>{dl}</dl></li>')
+        rows.append(f'<li class="spec">{photo_html(latin, ru)}<h3>{latin}</h3><p class="ru">{E(ru)}</p><p>{text}</p><dl>{dl}</dl></li>')
     return f'''<section class="specs band" aria-labelledby="specs-h">
   <div class="wrap">
     <h2 id="specs-h">Кого посмотреть</h2>
