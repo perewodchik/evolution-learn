@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Игра: стань грибницей</title>
+<meta name="description" content="Браузерная игра за гриб: растите грибницу, меняйте азот на сахар с деревом, отгоняйте коллембол и выпускайте споры.">
+<meta name="theme-color" content="#0d0907">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="game.css">
+<script type="importmap">{ "imports": { "three": "/vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<canvas id="scene" aria-label="Лесная подстилка сверху: грибница, листья, жуки, дерево и коллемболы"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="g-top">
+  <a class="back" href="../">← Грибы</a>
+  <p class="g-title">Стань грибницей <span id="gen">поколение 1</span></p>
+  <button type="button" class="ghost" id="helpBtn">Как играть</button>
+</header>
+
+<div class="hud" aria-live="off">
+  <p class="stat sugar"><span>Сахар</span><b id="sSugar">0</b></p>
+  <p class="stat nitro"><span>Азот</span><b id="sN">0</b></p>
+  <p class="stat net"><span>Сеть</span><b id="sNet">0</b></p>
+  <p class="stat time"><span>До заморозков</span><b id="sTime">6:00</b></p>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<div class="dock">
+  <div class="trade" id="trade" hidden>
+    <span class="t-l">Азот дереву</span>
+    <button type="button" class="step" id="rateDown" aria-label="Отдавать меньше азота">−</button>
+    <b id="rate">1</b><span class="t-u">/с</span>
+    <button type="button" class="step" id="rateUp" aria-label="Отдавать больше азота">+</button>
+    <span class="t-info" id="tradeInfo"></span>
+  </div>
+  <div class="row">
+    <button type="button" class="ghost" id="restBtn" aria-pressed="false">Копить сахар</button>
+    <button type="button" class="fruit" id="fruitBtn" disabled>
+      <span>Вырастить гриб</span>
+      <span class="need"><i data-k="net"></i><i data-k="sugar"></i><i data-k="n"></i></span>
+    </button>
+  </div>
+</div>
+
+<section class="overlay" id="intro" hidden>
+  <div class="card">
+    <h1>Ты грибница</h1>
+    <p class="lead">Гриб — это не шляпка, а сеть тонких нитей в почве. Вырасти её, накорми и успей выпустить споры до заморозков.</p>
+    <ul class="how">
+      <li><b>Нажми на землю:</b> ближайший кончик нити потянется туда.</li>
+      <li><b>Листья</b> дают сахар, <b>мёртвые жуки</b> дают азот.</li>
+      <li><b>Дерево:</b> дорасти до его корней и меняй азот на сахар.</li>
+      <li><b>Коллемболы</b> объедают кончики. Нажми на коллемболу, чтобы отпугнуть.</li>
+      <li><b>Копить сахар:</b> останавливает рост, когда сеть уже большая.</li>
+      <li><b>Гриб:</b> набери сеть, сахар и азот, и вырасти шляпку. Её споры начнут следующее поколение с новой мутацией.</li>
+    </ul>
+    <div class="btns">
+      <button type="button" class="primary" id="startBtn">Прорасти</button>
+      <button type="button" class="ghost" id="resetBtn" hidden>Начать эволюцию заново</button>
+    </div>
+  </div>
+</section>
+
+<section class="overlay" id="win" hidden>
+  <div class="card">
+    <p class="kicker" id="winGen"></p>
+    <h2 id="winTitle">Споры улетели</h2>
+    <p class="lead" id="winText"></p>
+    <p class="pick-h">Выбери спору для следующего поколения. У каждой своя мутация.</p>
+    <div class="picks" id="picks"></div>
+    <p class="genome" id="genome"></p>
+  </div>
+</section>
+
+<section class="overlay" id="lose" hidden>
+  <div class="card">
+    <h2 id="loseTitle">Грибница погибла</h2>
+    <p class="lead" id="loseText"></p>
+    <div class="btns"><button type="button" class="primary" id="againBtn">Ещё раз</button></div>
+  </div>
+</section>
+
+<div class="nogl" id="nogl" hidden><p>Для игры нужен браузер с поддержкой WebGL.</p><a href="../">Вернуться на сайт про грибы</a></div>
+
+<script type="module" src="game.js"></script>
+</body>
+</html>
