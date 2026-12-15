@@ -79,6 +79,8 @@ h1, h2, h3, .hud-year, .stat .num, .ticker li b, .era-big b, .clock li.hot time,
 #topbar .site-switch { margin-left: 18px; }
 .hero-switch { display: none; }
 .menu-switch { max-width: 980px; margin: 0 auto 16px; }
+#menu .menu-switch a { display: inline-flex; grid-template-columns: none; gap: 0; padding: 0 14px; min-height: 44px; border-bottom: 0; color: var(--ink-2); }
+#menu .menu-switch a[aria-current] { color: var(--bg); }
 
 /* chapter menu */
 #menu {
